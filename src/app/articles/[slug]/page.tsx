@@ -7,6 +7,7 @@ import ArticleReactions from '@/components/reactions/ArticleReactions';
 import CommentSection from '@/components/comments/CommentSection';
 import CopyableArticleBody from '@/components/CopyableArticleBody';
 import { marked } from 'marked';
+import RelativeTime from '@/components/RelativeTime';
 
 // Define the expected params for Next.js App Router
 type Props = {
@@ -67,7 +68,7 @@ async function getArticle(slug: string) {
 
       const { data: likeCount } = await supabase.rpc('article_like_count', { p_slug: data.slug });
       const contentLength = htmlContent.length;
-      const readMins = Math.max(3, Math.ceil(contentLength / 1200));
+      const readMins = Math.max(1, Math.ceil(htmlContent.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length / 200));
       // Extract a text-only description for meta tags
       const plainTextContent = htmlContent.replace(/<[^>]+>/g, '').trim();
       const metaDescription = plainTextContent.substring(0, 150) + '...';
@@ -233,7 +234,7 @@ export default async function ArticlePage({ params }: Props) {
             <div className={styles.authorAvatar}></div>
             <span>{article.author}</span>
           </div>
-          <span>📅 {article.date}</span>
+          <span>📅 <RelativeTime iso={article.isoDate} /></span>
           <span>⏱️ {article.readTime}</span>
         </div>
       </header>
