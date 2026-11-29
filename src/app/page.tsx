@@ -19,11 +19,11 @@ interface Article {
 export const revalidate = 60;
 
 export const metadata: Metadata = {
-  title: 'Technify | Premium Editorial & Global News',
-  description: 'A premier digital magazine delivering expert-curated news, insights, and analysis across technology, business, and health tailored for the modern professional.',
+  title: 'Technify | Software, IT Support and Security Guides',
+  description: 'Practical, original guides on software, IT support and security, plus tech and AI news.',
   openGraph: {
-    title: 'Technify | Premium Editorial Excellence',
-    description: 'Expert-curated global news and technology insights.',
+    title: 'Technify | Practical Tech Guides',
+    description: 'Original guides on software, IT support and security.',
     url: 'https://technify.space',
     siteName: 'Technify',
     images: [
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Technify | Premium Editorial',
-    description: 'A premier digital magazine delivering expert-curated analysis and insights.',
+    title: 'Technify | Practical Tech Guides',
+    description: 'Original guides on software, IT support and security.',
     images: ['https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1200&h=630&q=80'],
   },
 };
@@ -108,13 +108,13 @@ export default async function Home() {
       <section className={styles.hero}>
         <div className={styles.heroBackground}></div>
         <div className={styles.heroContent}>
-          <div className={styles.badge}>✨ Premium Editorial Excellence</div>
+          <div className={styles.badge}>Software, IT and Security Guides</div>
           <h1 className={styles.title}>
-            Uncovering Truth <br />
+            Fix it right, <br />
             with <span className={styles.titleHighlight}>Technify</span>
           </h1>
           <p className={styles.subtitle}>
-            A premium editorial magazine delivering expert-curated analysis, global news, and deep insights across technology, business, and health tailored for the modern professional.
+            Plain-language guides for fixing real problems with Windows, email, networks and security, plus tech and AI news with sources named.
           </p>
           <div className={styles.ctaGroup}>
             <Link href="/articles" className="btn btn-primary">
@@ -124,59 +124,35 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Stats Section */}
-      <section className={styles.statsSection}>
-        <div className="container">
-          <div className={styles.statsGrid}>
-            <div className={styles.statCard}>
-              <span className={styles.statNumber}>342+</span>
-              <span className={styles.statLabel}>Published Features</span>
-            </div>
-            <div className={styles.statCard}>
-              <span className={styles.statNumber}>1.2M</span>
-              <span className={styles.statLabel}>Monthly Readers</span>
-            </div>
-            <div className={styles.statCard}>
-              <span className={styles.statNumber}>100%</span>
-              <span className={styles.statLabel}>Original Analysis</span>
-            </div>
-            <div className={styles.statCard}>
-              <span className={styles.statNumber}>24/7</span>
-              <span className={styles.statLabel}>Global Coverage</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* How it Works / Editorial Process */}
       <section className={styles.featuresSection}>
         <div className={styles.sectionHeader}>
-          <h2 className={styles.sectionTitle}>Our Editorial Process</h2>
-          <p className={styles.subtitle}>Three steps to delivering unparalleled quality journalism</p>
+          <h2 className={styles.sectionTitle}>How we write</h2>
+          <p className={styles.subtitle}>Three rules every article follows</p>
         </div>
         
         <div className={styles.grid}>
           <div className={styles.card}>
             <div className={styles.cardIcon}>1</div>
-            <h3 className={styles.cardTitle}>Global Sourcing</h3>
+            <h3 className={styles.cardTitle}>Tested or sourced</h3>
             <p className={styles.cardDesc}>
-              Our research network monitors top global sources around the clock to bring you the most critical stories before they go mainstream.
+              How-to steps come from vendor documentation or hands-on checks. News names its sources, and rumors are labeled as rumors.
             </p>
           </div>
           
           <div className={styles.card}>
             <div className={styles.cardIcon}>2</div>
-            <h3 className={styles.cardTitle}>Expert Curation</h3>
+            <h3 className={styles.cardTitle}>Written in our own words</h3>
             <p className={styles.cardDesc}>
-              Our senior editors carefully analyze and synthesize complex information, stripping away the noise to uncover actionable insights.
+              We do not copy other sites. Each article is written for readers and credits its images.
             </p>
           </div>
           
           <div className={styles.card}>
             <div className={styles.cardIcon}>3</div>
-            <h3 className={styles.cardTitle}>Daily Publishing</h3>
+            <h3 className={styles.cardTitle}>Updated when things change</h3>
             <p className={styles.cardDesc}>
-              We publish fresh, objective analysis every day, tailored specifically for professionals who need to stay ahead of the curve.
+              When a guide goes out of date, we fix it and say so.
             </p>
           </div>
         </div>
@@ -185,8 +161,8 @@ export default async function Home() {
       {/* Latest Articles */}
       <section className={styles.articlesSection}>
         <div className={styles.sectionHeader}>
-          <h2 className={styles.sectionTitle}>Latest Editorial Insights</h2>
-          <p className={styles.subtitle}>Premium content published daily to keep you informed</p>
+          <h2 className={styles.sectionTitle}>Latest articles</h2>
+          <p className={styles.subtitle}>New guides and news as we publish them</p>
         </div>
         <div className={styles.grid}>
           {latestArticles.map((article) => (
