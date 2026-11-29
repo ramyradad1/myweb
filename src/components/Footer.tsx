@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import styles from './Footer.module.css';
+import NewsletterForm from './NewsletterForm';
 
 export default function Footer() {
   return (
@@ -12,7 +13,7 @@ export default function Footer() {
               <span className={styles.brandIcon}>⚡</span> Technify
             </h3>
             <p className={styles.brandDesc}>
-              A premium editorial magazine delivering expert-curated analysis, global news, and deep insights across technology, business, and health.
+              Practical guides on software, IT support and security, plus tech and AI news with sources named.
             </p>
           </div>
 
@@ -21,8 +22,10 @@ export default function Footer() {
             <h4 className={styles.columnTitle}>Quick Links</h4>
             <ul className={styles.linkList}>
               <li><Link href="/">Home</Link></li>
-              <li><Link href="/articles">Latest News</Link></li>
-              <li><Link href="/about">About Us</Link></li>
+              <li><Link href="/articles">Latest articles</Link></li>
+              <li><Link href="/about">About</Link></li>
+              <li><Link href="/contact">Contact</Link></li>
+              <li><Link href="/search">Search</Link></li>
             </ul>
           </div>
 
@@ -30,36 +33,24 @@ export default function Footer() {
           <div>
             <h4 className={styles.columnTitle}>Categories</h4>
             <ul className={styles.linkList}>
-              <li><Link href="/category/Technology">Technology</Link></li>
-              <li><Link href="/category/Business">Business</Link></li>
-              <li><Link href="/category/Health">Health</Link></li>
-              <li><Link href="/category/Marketing">Marketing</Link></li>
+              <li><Link href="/category/IT%20Support">IT Support</Link></li>
+              <li><Link href="/category/Security%20%26%20Privacy">Security &amp; Privacy</Link></li>
+              <li><Link href="/privacy">Privacy Policy</Link></li>
+              <li><Link href="/terms">Terms</Link></li>
             </ul>
           </div>
 
           {/* Newsletter */}
           <div>
             <h4 className={styles.columnTitle}>Newsletter</h4>
-            <p className={styles.newsletterDesc}>Subscribe for our premium daily insights.</p>
-            <form className={styles.newsletterForm}>
-              <input
-                type="email"
-                placeholder="Your email address..."
-                className={styles.emailInput}
-                dir="ltr"
-              />
-              <button type="submit" className={styles.subscribeBtn}>Subscribe</button>
-            </form>
+            <p className={styles.newsletterDesc}>New guides by email. No spam, unsubscribe any time.</p>
+            <NewsletterForm />
           </div>
         </div>
 
         <div className={styles.bottom}>
-          <p>© {new Date().getFullYear()} Technify — All rights reserved.</p>
-          <div className={styles.socialLinks}>
-            <a href="#" aria-label="Twitter">𝕏</a>
-            <a href="#" aria-label="Facebook">f</a>
-            <a href="#" aria-label="LinkedIn">in</a>
-          </div>
+          <p>© {new Date().getFullYear()} Technify </p>
+
         </div>
       </div>
     </footer>
