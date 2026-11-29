@@ -14,7 +14,7 @@ export default function PrivacyPolicyPage() {
     <div className={styles.container}>
       <header className={styles.header}>
         <h1 className={styles.title}>Privacy Policy</h1>
-        <p className={styles.subtitle}>Last updated: March 24, 2026</p>
+        <p className={styles.subtitle}>Last updated: November 29, 2026</p>
       </header>
 
       <div className={styles.content}>
@@ -39,6 +39,11 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className={styles.section}>
+          <h2>2a. Comments, Newsletter and Contact Messages</h2>
+          <p>If you post a comment, we store the name you enter, the comment text, and a one-way hash of your IP address that we use only to limit spam. If you subscribe to the newsletter or send a message through the contact page, we store your email address and message. We do not sell this data. You can ask us to delete it through the contact page. We use Supabase to store this data and Google Analytics to measure visits.</p>
+        </section>
+
+        <section className={styles.section}>
           <h2>3. Cookies and Web Beacons</h2>
           <p>
             Like any other website, Technify uses &apos;cookies&apos;. These cookies are used to store information including 
@@ -50,7 +55,7 @@ export default function PrivacyPolicyPage() {
         <section className={styles.section}>
           <h2>4. Google DoubleClick DART Cookie</h2>
           <p>
-            Google is one of a third-party vendor on our site. It also uses cookies, known as DART cookies, to serve ads to our site visitors based upon their visit to www.website.com and other sites on the internet. However, visitors may choose to decline the use of DART cookies by visiting the Google ad and content network Privacy Policy at the following URL – <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/ads</a>
+            Google is one of a third-party vendor on our site. It also uses cookies, known as DART cookies, to serve ads to our site visitors based upon their visit to this site and other sites on the internet. However, visitors may choose to decline the use of DART cookies by visiting the Google ad and content network Privacy Policy at the following URL – <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/ads</a>
           </p>
         </section>
 
@@ -106,7 +111,7 @@ export default function PrivacyPolicyPage() {
 
         <section className={styles.section}>
           <h2>9. Contact Us</h2>
-          <p>If you have any questions or concerns about our Privacy Policy, please contact us at <a href="mailto:privacy@technify.space">privacy@technify.space</a>.</p>
+          <p>If you have any questions or concerns about our Privacy Policy, please use the <a href="/contact">contact page</a>.</p>
         </section>
       </div>
     </div>
