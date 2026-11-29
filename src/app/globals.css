@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light dark;
   --background: #ffffff;
   --background-secondary: #f4f6f9;
   --background-tertiary: #e9edf3;
@@ -30,7 +31,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
   /* Softer Dark Mode — easy on the eyes */
   --background: #0f1117;
   --background-secondary: #161922;
@@ -72,6 +73,48 @@
   --shadow-glow-accent: 0 0 24px rgba(129, 140, 248, 0.25);
   }
 }
+:root[data-theme="dark"] {
+  /* Softer Dark Mode — easy on the eyes */
+  --background: #0f1117;
+  --background-secondary: #161922;
+  --background-tertiary: #1c1f2e;
+  --background-glass: rgba(255, 255, 255, 0.04);
+  --background-glass-hover: rgba(255, 255, 255, 0.07);
+  
+  /* Text Colors — reduced harsh contrast */
+  --foreground: #e4e4e7;
+  --foreground-secondary: #9ca3af;
+  --foreground-muted: #6b7280;
+  --text-muted: #6b7280;
+  
+  /* Refined Teal / Indigo Accent Palette */
+  --primary: #38bdf8;
+  --primary-hover: #7dd3fc;
+  --accent: #818cf8;
+  --accent-hover: #a5b4fc;
+  --success: #34d399;
+  --danger: #f87171;
+  --warning: #fbbf24;
+  
+  /* Elegant Borders */
+  --border: rgba(255, 255, 255, 0.07);
+  --border-light: rgba(255, 255, 255, 0.12);
+  --border-primary: rgba(56, 189, 248, 0.35);
+  
+  /* Refined Border Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+  
+  /* Subtle Shadows & Glows */
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.15);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.35);
+  --shadow-glow: 0 0 20px rgba(56, 189, 248, 0.2);
+  --shadow-glow-accent: 0 0 24px rgba(129, 140, 248, 0.25);
+  }
+
 
 * {
   box-sizing: border-box;
