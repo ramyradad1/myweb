@@ -1,22 +1,32 @@
 'use client';
 
 import { useState } from 'react';
+import CommentForm from './CommentForm';
 import { voteComment } from '@/app/actions/comments';
 import styles from './comments.module.css';
 
 export interface CommentType {
-  id: string | number;
+  id: number;
+  parent_id: number | null;
   author_name: string;
   content: string;
   likes: number;
   dislikes: number;
   created_at: string;
+  replies?: CommentType[];
 }
 
-export default function CommentItem({ comment }: { comment: CommentType }) {
+interface Props {
+  comment: CommentType;
+  depth?: number;
+  onReplySubmit: (parentId: number, name: string, content: string) => Promise<boolean>;
+}
+
+export default function CommentItem({ comment, depth = 0, onReplySubmit }: Props) {
   const [likes, setLikes] = useState(comment.likes);
   const [dislikes, setDislikes] = useState(comment.dislikes);
   const [busy, setBusy] = useState(false);
+  const [isReplying, setIsReplying] = useState(false);
 
   const vote = async (value: 1 | -1) => {
     if (busy) return;
@@ -51,7 +61,34 @@ export default function CommentItem({ comment }: { comment: CommentType }) {
           <button onClick={() => vote(-1)} className={styles.actionBtn} disabled={busy} aria-label="Dislike comment">
             <span className={styles.icon}>👎</span> {dislikes}
           </button>
+          {depth < 3 && (
+            <button onClick={() => setIsReplying(!isReplying)} className={styles.actionBtn}>
+              Reply
+            </button>
+          )}
         </div>
+
+        {isReplying && (
+          <div className={styles.replyBox}>
+            <CommentForm
+              isReply={true}
+              onCancel={() => setIsReplying(false)}
+              onSubmit={async (name, content) => {
+                const ok = await onReplySubmit(comment.id, name, content);
+                if (ok) setIsReplying(false);
+                return ok;
+              }}
+            />
+          </div>
+        )}
+
+        {comment.replies && comment.replies.length > 0 && (
+          <div className={styles.repliesContainer}>
+            {comment.replies.map((r) => (
+              <CommentItem key={r.id} comment={r} depth={depth + 1} onReplySubmit={onReplySubmit} />
+            ))}
+          </div>
+        )}
       </div>
     </div>
   );
