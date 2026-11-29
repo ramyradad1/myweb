@@ -14,7 +14,7 @@ export default function TermsPage() {
     <div className={styles.container}>
       <header className={styles.header}>
         <h1 className={styles.title}>Terms of Service</h1>
-        <p className={styles.subtitle}>Last updated: March 24, 2026</p>
+        <p className={styles.subtitle}>Last updated: November 29, 2026</p>
       </header>
 
       <div className={styles.content}>
@@ -44,20 +44,19 @@ export default function TermsPage() {
         </section>
 
         <section className={styles.section}>
-          <h2>3. Artificial Intelligence Disclaimer</h2>
+          <h2>3. Accuracy and No Professional Advice</h2>
           <p>
-            Technify utilizes artificial intelligence (AI) systems to assist in the curation, summarization, and generation of 
-            content. While we strive for accuracy, the information provided is for general informational purposes only. We make no 
-            representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, 
-            or availability with respect to the website or the information, products, services, or related graphics contained on the website.
+            Our guides are written to be useful, and we check steps against vendor documentation before publishing. Software changes often, 
+            so some steps may differ on your version. The content is general information, not professional IT, legal or security advice. 
+            Back up your data before changing system settings, and use the information at your own risk. If you find an error, please tell us through the contact page.
           </p>
         </section>
 
         <section className={styles.section}>
           <h2>4. User Comments and Content</h2>
           <p>
-            Parts of this website may offer an opportunity for users to post and exchange opinions and information. Technify does not 
-            filter, edit, publish, or review Comments prior to their presence on the website. Comments do not reflect the views and opinions 
+            Parts of this website may offer an opportunity for users to post and exchange opinions and information. Comments appear immediately unless they contain links, 
+            in which case they are held for review. We remove spam, abuse and anything unlawful, and may block repeat offenders. Comments do not reflect the views and opinions 
             of Technify, its agents, and/or affiliates. Comments reflect the views and opinions of the person who posts their views and opinions.
           </p>
         </section>
@@ -113,7 +112,7 @@ export default function TermsPage() {
 
         <section className={styles.section}>
           <h2>10. Contact Us</h2>
-          <p>If you have any questions about these Terms, please contact us at <a href="mailto:legal@technify.space">legal@technify.space</a>.</p>
+          <p>If you have any questions about these Terms, please use the <a href="/contact">contact page</a>.</p>
         </section>
       </div>
     </div>
