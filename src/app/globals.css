@@ -1,14 +1,14 @@
 :root {
   color-scheme: light dark;
-  --background: #ffffff;
-  --background-secondary: #f4f6f9;
-  --background-tertiary: #e9edf3;
-  --background-glass: rgba(255, 255, 255, 0.92);
-  --background-glass-hover: #f4f6f9;
-  --foreground: #14181f;
-  --foreground-secondary: #3d4654;
-  --foreground-muted: #6b7380;
-  --text-muted: #6b7380;
+  --background: #faf7f2;
+  --background-secondary: #f3eee6;
+  --background-tertiary: #ebe5da;
+  --background-glass: rgba(255, 253, 249, 0.95);
+  --background-glass-hover: #f3eee6;
+  --foreground: #1f1c18;
+  --foreground-secondary: #4a443b;
+  --foreground-muted: #6a6256;
+  --text-muted: #6a6256;
   --primary: #0b66d6;
   --primary-hover: #084ea6;
   --accent: #5b5bd6;
@@ -16,8 +16,8 @@
   --success: #12805c;
   --danger: #c4362f;
   --warning: #b7791f;
-  --border: #e3e7ee;
-  --border-light: #d3d9e3;
+  --border: #e6dfd2;
+  --border-light: #d9d0c0;
   --border-primary: rgba(11, 102, 214, 0.35);
   --radius-sm: 6px;
   --radius-md: 10px;
