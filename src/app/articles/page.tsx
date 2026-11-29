@@ -37,10 +37,10 @@ async function getAllArticles(): Promise<Article[]> {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       return snapshot.map((data: any) => {
         const pubDate = data.publishedAt ? new Date(data.publishedAt) : null;
-        const dateStr = pubDate ? pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }) : 'Recent';
+        const dateStr = pubDate ? pubDate.toISOString() : '';
         const contentStr = typeof data.content === 'string' ? data.content : '';
         const contentLength = contentStr.length;
-        const readMins = Math.max(3, Math.ceil(contentLength / 1200));
+        const readMins = Math.max(1, Math.ceil(contentLength / 1100));
         const excerpt = data.metaDescription || contentStr.replace(/<[^>]*>/g, '').substring(0, 160) + '...' || data.title;
 
         return {
