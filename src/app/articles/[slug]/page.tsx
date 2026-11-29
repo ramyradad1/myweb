@@ -65,6 +65,7 @@ async function getArticle(slug: string) {
         }
       }
 
+      const { data: likeCount } = await supabase.rpc('article_like_count', { p_slug: data.slug });
       const contentLength = htmlContent.length;
       const readMins = Math.max(3, Math.ceil(contentLength / 1200));
       // Extract a text-only description for meta tags
@@ -72,7 +73,7 @@ async function getArticle(slug: string) {
       const metaDescription = plainTextContent.substring(0, 150) + '...';
 
       return {
-        id: data.id,
+        id: data.slug as string,
         title: data.title || 'Untitled',
         category: data.category || 'Technology',
         author: data.author || 'Technify Editorial',
@@ -84,9 +85,7 @@ async function getArticle(slug: string) {
         tags: data.tags || [data.category || 'Technology'],
         isoDate: isoStr,
         wordCount: plainTextContent.split(/\s+/).length,
-        reaction_like: data.reaction_like || 0,
-        reaction_love: data.reaction_love || 0,
-        reaction_mindblown: data.reaction_mindblown || 0
+        reaction_like: Number(likeCount) || 0
       };
     }
   } catch (error) {
@@ -145,7 +144,6 @@ export async function generateMetadata(
       title: article.title,
       description: article.metaDescription,
       images: [article.imageUrl],
-      creator: '@technify',
     },
   };
 }
@@ -171,14 +169,13 @@ export default async function ArticlePage({ params }: Props) {
     author: {
       '@type': 'Person', // More accurate than Organization for individuals
       name: article.author,
-      url: `https://technify.space/author/${encodeURIComponent(article.author.toLowerCase().replace(/\\s+/g, '-'))}`
     },
     publisher: {
       '@type': 'Organization',
       name: 'Technify',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://technify.space/logo.png'
+        url: 'https://technify.space/favicon.ico'
       }
     },
     mainEntityOfPage: {
@@ -263,15 +260,10 @@ export default async function ArticlePage({ params }: Props) {
 
       <ArticleReactions 
         articleId={article.id} 
-        initialCounts={{
-          like: article.reaction_like,
-          love: article.reaction_love,
-          mindblown: article.reaction_mindblown
-        }} 
+        initialCount={article.reaction_like}
       />
 
       <CommentSection articleId={article.id} />
     </article>
   );
 }
-
