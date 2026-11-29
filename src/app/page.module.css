@@ -355,3 +355,5 @@
 .heroCompactTitle { font-size: clamp(1.6rem, 4vw, 2.4rem); line-height: 1.15; margin: 0 0 0.5rem; letter-spacing: -0.02em; }
 .heroCompactSub { font-size: 1rem; color: var(--foreground-secondary); margin: 0 auto; max-width: 600px; line-height: 1.5; }
 .articlesSection { padding: 1.5rem 1.25rem 2.5rem; }
+
+.sectionHeader { margin-bottom: 1.25rem; }
