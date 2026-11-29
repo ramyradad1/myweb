@@ -46,7 +46,7 @@ async function getCategoryArticles(categoryName: string): Promise<Article[]> {
     const { data, error } = await supabase
       .from('articles')
       .select('*')
-      .eq('category', decodedName)
+      .ilike('category', decodedName)
       .order('publishedAt', { ascending: false });
 
     if (error) throw error;
