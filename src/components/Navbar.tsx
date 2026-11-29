@@ -5,7 +5,7 @@ import { usePathname } from 'next/navigation';
 import styles from './Navbar.module.css';
 import ThemeToggle from './ThemeToggle';
 
-const CATEGORIES = ['Security & Privacy', 'IT Support', 'Software'];
+const CATEGORIES = ['Security & Privacy', 'IT Support', 'Software', 'Cloud', 'AI Tools'];
 
 export default function Navbar() {
   const pathname = usePathname();
