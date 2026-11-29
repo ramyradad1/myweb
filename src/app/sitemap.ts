@@ -1,8 +1,8 @@
 import { MetadataRoute } from 'next';
 import { supabase } from '@/lib/supabase';
 
-// Revalidate sitemap every 3600 seconds (1 hour) to reduce unnecessary re-crawls
-export const revalidate = 3600;
+// Revalidate sitemap every 600 seconds (10 minutes) to reduce unnecessary re-crawls
+export const revalidate = 600;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://technify.space';
