@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   },
   description: "Practical, original guides on software, IT support and security, plus tech and AI news.",
   alternates: {
+    canonical: '/',
   },
   robots: {
     index: true,
@@ -49,14 +50,30 @@ export default function RootLayout({
   // WebSite schema for sitelinks search box and organization identity
   const organizationJsonLd = {
     '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': 'https://technify.space/#organization',
+        name: 'Technify',
+        alternateName: ['Technify Space', 'technify.space'],
+        url: 'https://technify.space',
+        description: 'Technify publishes original guides on software, IT support and security.',
+      },
+      {
     '@type': 'WebSite',
+    '@id': 'https://technify.space/#website',
     name: 'Technify',
+    alternateName: ['Technify Space', 'technify.space'],
     url: 'https://technify.space',
+    publisher: { '@id': 'https://technify.space/#organization' },
+    inLanguage: 'en',
     potentialAction: {
       '@type': 'SearchAction',
       target: 'https://technify.space/search?q={search_term_string}',
       'query-input': 'required name=search_term_string'
     }
+      },
+    ],
   };
 
   return (
