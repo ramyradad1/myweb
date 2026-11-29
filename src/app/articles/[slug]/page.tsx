@@ -8,6 +8,7 @@ import CommentSection from '@/components/comments/CommentSection';
 import CopyableArticleBody from '@/components/CopyableArticleBody';
 import { marked } from 'marked';
 import RelativeTime from '@/components/RelativeTime';
+import ArticleCard from '@/components/ArticleCard';
 
 // Define the expected params for Next.js App Router
 type Props = {
@@ -66,6 +67,14 @@ async function getArticle(slug: string) {
         }
       }
 
+      const toc: { id: string; text: string }[] = [];
+      htmlContent = htmlContent.replace(/<h2>([\s\S]*?)<\/h2>/g, (_m: string, inner: string) => {
+        const text = inner.replace(/<[^>]+>/g, '').trim();
+        const id = text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60) || `s${toc.length + 1}`;
+        toc.push({ id, text });
+        return `<h2 id="${id}">${inner}</h2>`;
+      });
+
       const { data: likeCount } = await supabase.rpc('article_like_count', { p_slug: data.slug });
       const contentLength = htmlContent.length;
       const readMins = Math.max(1, Math.ceil(htmlContent.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length / 200));
@@ -84,6 +93,7 @@ async function getArticle(slug: string) {
         content: htmlContent || '<p>Content is being prepared...</p>',
         metaDescription,
         tags: data.tags || [data.category || 'Technology'],
+        toc,
         isoDate: isoStr,
         wordCount: plainTextContent.split(/\s+/).length,
         reaction_like: Number(likeCount) || 0
@@ -158,6 +168,15 @@ export default async function ArticlePage({ params }: Props) {
     notFound();
   }
 
+  const { data: relRows } = await supabase
+    .from('articles')
+    .select('id,slug,title,category,heroImage,publishedAt,metaDescription')
+    .neq('slug', slug)
+    .order('publishedAt', { ascending: false })
+    .limit(30);
+  const rel = (relRows || []) as any[]; // eslint-disable-line @typescript-eslint/no-explicit-any
+  const related = [...rel.filter((r) => r.category === article.category), ...rel.filter((r) => r.category !== article.category)].slice(0, 3);
+
   // Enhanced JSON-LD Schema (AdSense Ready)
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -203,7 +222,7 @@ export default async function ArticlePage({ params }: Props) {
         '@type': 'ListItem',
         'position': 2,
         'name': article.category,
-        'item': `https://technify.space/category/${encodeURIComponent(article.category.toLowerCase().replace(/\s+/g, '-'))}`
+        'item': `https://technify.space/category/${encodeURIComponent(article.category)}`
       },
       {
         '@type': 'ListItem',
@@ -244,6 +263,17 @@ export default async function ArticlePage({ params }: Props) {
         <img src={article.imageUrl} alt={article.title} className={styles.heroImage} />
       </div>
 
+      {article.toc.length >= 3 && (
+        <nav className={styles.toc} aria-label="Table of contents">
+          <strong>In this guide</strong>
+          <ol>
+            {article.toc.map((t: { id: string; text: string }) => (
+              <li key={t.id}><a href={`#${t.id}`}>{t.text}</a></li>
+            ))}
+          </ol>
+        </nav>
+      )}
+
       <CopyableArticleBody content={article.content} />
 
       <div className={styles.tagsContainer}>
@@ -263,6 +293,27 @@ export default async function ArticlePage({ params }: Props) {
         articleId={article.id} 
         initialCount={article.reaction_like}
       />
+
+      {related.length > 0 && (
+        <section className={styles.related}>
+          <h2>Keep reading</h2>
+          <div className={styles.relatedGrid}>
+            {related.map((r) => (
+              <ArticleCard
+                key={r.slug}
+                id={r.id}
+                slug={r.slug}
+                title={r.title}
+                excerpt={r.metaDescription || ''}
+                imageUrl={r.heroImage || 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=500&q=80'}
+                category={r.category}
+                date={r.publishedAt || ''}
+                readTime=""
+              />
+            ))}
+          </div>
+        </section>
+      )}
 
       <CommentSection articleId={article.id} />
     </article>
