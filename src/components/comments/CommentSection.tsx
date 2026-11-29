@@ -1,96 +1,53 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import CommentForm from './CommentForm';
 import CommentItem, { CommentType } from './CommentItem';
 import { getComments, addComment } from '@/app/actions/comments';
 import styles from './comments.module.css';
 
-interface Props {
-  articleId: string;
-}
-
-export default function CommentSection({ articleId }: Props) {
+export default function CommentSection({ articleId }: { articleId: string }) {
   const [comments, setComments] = useState<CommentType[]>([]);
   const [isLoading, setIsLoading] = useState(true);
+  const [notice, setNotice] = useState('');
 
-  const fetchComments = async () => {
-    setIsLoading(true);
+  const load = useCallback(async () => {
     const res = await getComments(articleId);
-    if (res.success) {
-      // Build a tree from the flat list
-      const allComments = res.comments;
-      const commentMap = new Map<string, CommentType>();
-      const roots: CommentType[] = [];
-
-      allComments.forEach((c: CommentType) => {
-        commentMap.set(c.id, { ...c, replies: [] });
-      });
-
-      allComments.forEach((c: CommentType) => {
-        const comment = commentMap.get(c.id)!;
-        if (c.parent_id) {
-          const parent = commentMap.get(c.parent_id);
-          if (parent) {
-            parent.replies!.push(comment);
-          } else {
-            // Parent missing, just put at root
-            roots.push(comment);
-          }
-        } else {
-          roots.push(comment);
-        }
-      });
-
-      setComments(roots);
-    }
+    if (res.success) setComments(res.comments as unknown as CommentType[]);
     setIsLoading(false);
-  };
-
-  useEffect(() => {
-    fetchComments();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [articleId]);
 
-  const handleTopLevelSubmit = async (name: string, content: string) => {
+  useEffect(() => {
+    load();
+  }, [load]);
+
+  const handleSubmit = async (name: string, content: string) => {
+    setNotice('');
     const res = await addComment({ article_id: articleId, author_name: name, content });
     if (res.success) {
-      await fetchComments();
+      if (res.status === 'pending') setNotice('Thanks. Comments that contain links are checked before they appear.');
+      await load();
       return true;
     }
-    return false;
-  };
-
-  const handleReplySubmit = async (parentId: string, name: string, content: string) => {
-    const res = await addComment({ article_id: articleId, parent_id: parentId, author_name: name, content });
-    if (res.success) {
-      await fetchComments();
-      return true;
-    }
+    if (res.status === 'rate_limited') setNotice('You are posting too fast. Please wait a few minutes.');
+    else if (res.status === 'duplicate') setNotice('You already posted that comment.');
     return false;
   };
 
   return (
     <div className={styles.sectionContainer}>
       <h3 className={styles.sectionTitle}>Discussion</h3>
-      
       <div className={styles.topFormContainer}>
-        <CommentForm onSubmit={handleTopLevelSubmit} placeholder="Join the discussion..." />
+        <CommentForm onSubmit={handleSubmit} placeholder="Share a tip or ask a question..." />
+        {notice && <p style={{ marginTop: '0.75rem', fontSize: '0.9rem' }}>{notice}</p>}
       </div>
-
       <div className={styles.commentsList}>
         {isLoading ? (
           <p className={styles.loadingText}>Loading comments...</p>
         ) : comments.length > 0 ? (
-          comments.map(comment => (
-            <CommentItem 
-              key={comment.id} 
-              comment={comment} 
-              onReplySubmit={handleReplySubmit} 
-            />
-          ))
+          comments.map((c) => <CommentItem key={c.id} comment={c} />)
         ) : (
-          <p className={styles.emptyText}>No comments yet. Be the first to start the conversation!</p>
+          <p className={styles.emptyText}>No comments yet.</p>
         )}
       </div>
     </div>
