@@ -7,7 +7,7 @@ export const revalidate = 60;
 
 export const metadata: Metadata = {
   title: 'All Articles',
-  description: 'Browse all premium editorial articles from Technify — expert-curated analysis on technology, business, and health.',
+  description: 'Step-by-step guides on Windows, email, networks and online security from Technify.',
   alternates: {
     canonical: '/articles',
   },
@@ -68,9 +68,9 @@ export default async function ArticlesPage() {
     <div>
       <header className={styles.pageHeader}>
         <div className="container">
-          <h1 className={styles.title}>The Editorial Vault</h1>
+          <h1 className={styles.title}>All guides</h1>
           <p className={styles.subtitle}>
-            Thousands of exclusive articles, constantly updated and curated by our global editorial network.
+            Step-by-step guides on Windows, email, networks and online security.
           </p>
         </div>
       </header>
