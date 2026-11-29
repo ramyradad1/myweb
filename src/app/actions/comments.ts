@@ -1,76 +1,55 @@
 'use server';
 
-import { supabaseAdmin } from '@/lib/supabase-admin';
 import { supabase } from '@/lib/supabase';
 import { revalidatePath } from 'next/cache';
 
-// Using the admin client for inserts to guarantee it goes through despite any RLS edge cases,
-// since we want anon users to freely post comments.
-// For reads, we use the regular client.
+// All public writes go through Postgres functions that validate input and rate-limit by IP.
+// The public key cannot insert or update tables directly.
 
-export async function addComment(data: {
-  article_id: string;
-  parent_id?: string | null;
-  author_name: string;
-  content: string;
-}) {
-  try {
-    const { error } = await supabaseAdmin.from('comments').insert({
-      article_id: data.article_id,
-      parent_id: data.parent_id || null,
-      author_name: data.author_name.trim(),
-      content: data.content.trim(),
-    });
-
-    if (error) throw error;
-    
-    // Attempt revalidation so the page updates immediately for future visitors
-    revalidatePath(`/articles/[slug]`, 'page');
-    
-    return { success: true };
-  } catch (error) {
-    console.error('Error adding comment:', error);
-    return { success: false, error: 'Failed to post comment' };
+export async function addComment(data: { article_id: string; author_name: string; content: string }) {
+  const { data: result, error } = await supabase.rpc('submit_comment', {
+    p_slug: data.article_id,
+    p_name: data.author_name,
+    p_body: data.content,
+  });
+  if (error) return { success: false, status: 'error' };
+  if (result === 'ok' || result === 'pending') {
+    revalidatePath('/articles/[slug]', 'page');
+    return { success: true, status: result as string };
   }
+  return { success: false, status: String(result) };
 }
 
 export async function getComments(article_id: string) {
-  try {
-    const { data, error } = await supabase
-      .from('comments')
-      .select('*')
-      .eq('article_id', article_id)
-      .order('created_at', { ascending: true }); // Oldest first for threads
-
-    if (error) throw error;
-    return { success: true, comments: data || [] };
-  } catch (error) {
-    console.error('Error fetching comments:', error);
-    return { success: false, comments: [] };
-  }
+  const { data, error } = await supabase
+    .from('comments')
+    .select('id, author_name:name, content:body, likes, dislikes, created_at')
+    .eq('article_slug', article_id)
+    .order('created_at', { ascending: true });
+  if (error) return { success: false, comments: [] };
+  return { success: true, comments: data || [] };
 }
 
-export async function reactToComment(comment_id: string) {
-  try {
-    const { error } = await supabase.rpc('increment_comment_like', { p_comment_id: comment_id });
-    if (error) throw error;
-    return { success: true };
-  } catch (error) {
-    console.error('Error reacting to comment:', error);
-    return { success: false };
-  }
+export async function voteComment(comment_id: string | number, value: 1 | -1) {
+  const { data, error } = await supabase.rpc('vote_comment', { p_id: Number(comment_id), p_value: value });
+  if (error || !data || data.error) return { success: false, likes: 0, dislikes: 0 };
+  return { success: true, likes: data.likes as number, dislikes: data.dislikes as number };
 }
 
-export async function reactToArticle(article_id: string, type: 'like' | 'love' | 'mindblown') {
-  try {
-    const { error } = await supabase.rpc('increment_article_reaction', { 
-      p_article_id: article_id,
-      p_reaction_type: type
-    });
-    if (error) throw error;
-    return { success: true };
-  } catch (error) {
-    console.error('Error reacting to article:', error);
-    return { success: false };
-  }
+export async function likeArticle(slug: string) {
+  const { data, error } = await supabase.rpc('like_article', { p_slug: slug });
+  if (error) return { success: false, count: 0 };
+  return { success: true, count: Number(data) };
+}
+
+export async function subscribeNewsletter(email: string) {
+  const { data, error } = await supabase.rpc('subscribe_newsletter', { p_email: email });
+  if (error) return { ok: false, status: 'error' };
+  return { ok: data === 'ok', status: String(data) };
+}
+
+export async function sendContact(name: string, email: string, message: string) {
+  const { data, error } = await supabase.rpc('submit_contact', { p_name: name, p_email: email, p_message: message });
+  if (error) return { ok: false, status: 'error' };
+  return { ok: data === 'ok', status: String(data) };
 }
