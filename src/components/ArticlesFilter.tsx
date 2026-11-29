@@ -23,7 +23,7 @@ export default function ArticlesFilter({ articles }: ArticlesFilterProps) {
   const [activeCategory, setActiveCategory] = useState('All');
   const [searchQuery, setSearchQuery] = useState('');
 
-  const categories = ['All', 'Technology', 'Business', 'Science', 'Culture', 'Design'];
+  const categories = ['All', ...Array.from(new Set(articles.map(a => a.category)))];
 
   let filtered = articles;
   if (activeCategory !== 'All') {
