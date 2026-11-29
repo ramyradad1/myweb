@@ -51,7 +51,7 @@ async function getLatestArticles(): Promise<Article[]> {
       .from('articles')
       .select('*')
       .order('publishedAt', { ascending: false })
-      .limit(3);
+      .limit(6);
 
     if (error) throw error;
 
@@ -92,8 +92,9 @@ export default async function Home() {
     '@type': 'SiteNavigationElement',
     'hasPart': [
       { '@type': 'WebPage', 'name': 'Articles', 'url': 'https://technify.space/articles' },
-      { '@type': 'WebPage', 'name': 'Technology', 'url': 'https://technify.space/category/Technology' },
-      { '@type': 'WebPage', 'name': 'Business', 'url': 'https://technify.space/category/Business' },
+      { '@type': 'WebPage', 'name': 'Security & Privacy', 'url': 'https://technify.space/category/Security%20%26%20Privacy' },
+      { '@type': 'WebPage', 'name': 'IT Support', 'url': 'https://technify.space/category/IT%20Support' },
+      { '@type': 'WebPage', 'name': 'Software', 'url': 'https://technify.space/category/Software' },
       { '@type': 'WebPage', 'name': 'About Us', 'url': 'https://technify.space/about' }
     ]
   };
@@ -104,24 +105,30 @@ export default async function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(siteNavigationJsonLd) }}
       />
-      {/* Hero Section */}
-      <section className={styles.hero}>
-        <div className={styles.heroBackground}></div>
-        <div className={styles.heroContent}>
-          <div className={styles.badge}>Software, IT and Security Guides</div>
-          <h1 className={styles.title}>
-            Fix it right, <br />
-            with <span className={styles.titleHighlight}>Technify</span>
-          </h1>
-          <p className={styles.subtitle}>
-            Plain-language guides for fixing real problems with Windows, email, networks and security, plus tech and AI news with sources named.
-          </p>
-          <div className={styles.ctaGroup}>
-            <Link href="/articles" className="btn btn-primary">
-              Explore Latest Articles
-            </Link>
-          </div>
+      <section className={styles.heroCompact}>
+        <h1 className={styles.heroCompactTitle}>
+          Fix it right, with <span className={styles.titleHighlight}>Technify</span>
+        </h1>
+        <p className={styles.heroCompactSub}>
+          Plain-language guides for Windows, email, networks and online security.
+        </p>
+      </section>
+
+      {/* Latest Articles */}
+      <section className={styles.articlesSection}>
+        <div className={styles.sectionHeader}>
+          <h2 className={styles.sectionTitle}>Latest guides</h2>
         </div>
+        <div className={styles.grid}>
+          {latestArticles.map((article) => (
+            <ArticleCard key={article.id} {...article} />
+          ))}
+        </div>
+        <div className={styles.centerBtn}>
+           <Link href="/articles" className="btn btn-primary">
+             View all guides →
+           </Link>
+         </div>
       </section>
 
       {/* How it Works / Editorial Process */}
@@ -158,37 +165,6 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Latest Articles */}
-      <section className={styles.articlesSection}>
-        <div className={styles.sectionHeader}>
-          <h2 className={styles.sectionTitle}>Latest articles</h2>
-          <p className={styles.subtitle}>New guides and news as we publish them</p>
-        </div>
-        <div className={styles.grid}>
-          {latestArticles.map((article) => (
-            <ArticleCard key={article.id} {...article} />
-          ))}
-        </div>
-        <div className={styles.centerBtn}>
-           <Link href="/articles" className="btn btn-primary">
-             View All Articles →
-           </Link>
-         </div>
-      </section>
-
-      {/* Newsletter CTA */}
-      <section className={styles.newsletterSection}>
-        <div className="container">
-          <div className={styles.newsletterBox}>
-            <h2 className={styles.sectionTitle}>📬 Join Our Premium Newsletter</h2>
-            <p className={styles.subtitle}>Get exclusive insights delivered directly to your inbox every morning.</p>
-            <form className={styles.newsletterForm}>
-              <input type="email" placeholder="Enter your email address..." className={styles.newsletterInput} dir="ltr" />
-              <button type="submit" className="btn btn-primary">Subscribe Now</button>
-            </form>
-          </div>
-        </div>
-      </section>
     </>
   );
 }
