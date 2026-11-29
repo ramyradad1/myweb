@@ -32,7 +32,7 @@ export default function ArticleCard({
       <div className={styles.content}>
         <div className={styles.meta}>
           <span><RelativeTime iso={date} /></span>
-          <span>⏱️ {readTime}</span>
+          {readTime ? <span>⏱️ {readTime}</span> : null}
         </div>
         <h3 className={styles.title}>
           <Link href={`/articles/${slug}`}>{title}</Link>
