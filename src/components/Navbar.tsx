@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import styles from './Navbar.module.css';
+import ThemeToggle from './ThemeToggle';
 
 const CATEGORIES = ['Security & Privacy', 'IT Support', 'Software'];
 
@@ -34,6 +35,7 @@ export default function Navbar() {
         <form action="/search" method="get" className={styles.search} role="search">
           <input type="search" name="q" placeholder="Search guides" aria-label="Search guides" />
         </form>
+        <ThemeToggle />
       </div>
     </header>
   );
