@@ -75,6 +75,19 @@ async function getArticle(slug: string) {
         return `<h2 id="${id}">${inner}</h2>`;
       });
 
+      const faq: { q: string; a: string }[] = [];
+      if (typeof data.content === 'string') {
+        const m = data.content.match(/##\s+(?:FAQ|Frequently asked questions)[^\n]*\n([\s\S]*?)(?=\n##\s[^#]|$)/i);
+        if (m) {
+          for (const part of m[1].split(/\n###\s+/).slice(m[1].trim().startsWith('###') ? 0 : 1)) {
+            const lines = part.replace(/^###\s+/, '').split('\n');
+            const q = lines[0].trim();
+            const a = lines.slice(1).join(' ').replace(/[*_`#]/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\s+/g, ' ').trim();
+            if (q && a) faq.push({ q, a });
+          }
+        }
+      }
+
       const { data: likeCount } = await supabase.rpc('article_like_count', { p_slug: data.slug });
       const contentLength = htmlContent.length;
       const readMins = Math.max(1, Math.ceil(htmlContent.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length / 200));
@@ -94,6 +107,7 @@ async function getArticle(slug: string) {
         metaDescription,
         tags: data.tags || [data.category || 'Technology'],
         toc,
+        faq,
         isoDate: isoStr,
         wordCount: plainTextContent.split(/\s+/).length,
         reaction_like: Number(likeCount) || 0
@@ -233,8 +247,24 @@ export default async function ArticlePage({ params }: Props) {
     ]
   };
 
+  const faqJsonLd = article.faq.length > 0 ? {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: article.faq.map((f: { q: string; a: string }) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  } : null;
+
   return (
     <article className={styles.articleContainer}>
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
