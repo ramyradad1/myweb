@@ -115,10 +115,10 @@
   align-items: center;
   justify-content: center;
   padding: 0.85rem;
-  background: var(--background-glass);
-  border: 1px solid var(--border);
+  background: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+  border: 1px solid transparent;
   border-radius: var(--radius-md);
-  color: var(--foreground);
+  color: #ffffff;
   font-weight: 600;
   font-size: 0.95rem;
   transition: all 0.3s ease;
@@ -127,7 +127,7 @@
 }
 
 .readMore:hover {
-  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+  background: linear-gradient(135deg, #1d4ed8 0%, #4338ca 100%);
   border-color: transparent;
   color: white;
   transform: translateY(-2px);
