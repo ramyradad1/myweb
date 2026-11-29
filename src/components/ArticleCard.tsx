@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from 'next/link';
 import styles from './ArticleCard.module.css';
+import RelativeTime from './RelativeTime';
 
 interface ArticleCardProps {
   id: string;
@@ -30,7 +31,7 @@ export default function ArticleCard({
       </div>
       <div className={styles.content}>
         <div className={styles.meta}>
-          <span>{date}</span>
+          <span><RelativeTime iso={date} /></span>
           <span>⏱️ {readTime}</span>
         </div>
         <h3 className={styles.title}>
