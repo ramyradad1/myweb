@@ -13,12 +13,11 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL('https://technify.space'),
   title: {
-    default: "Technify | Premium Editorial & Global News",
+    default: "Technify | Software, IT Support and Security Guides",
     template: "%s | Technify"
   },
-  description: "A premier digital magazine delivering expert-curated news, insights, and analysis across technology, business, and health.",
+  description: "Practical, original guides on software, IT support and security, plus tech and AI news.",
   alternates: {
-    canonical: '/',
   },
   robots: {
     index: true,
@@ -34,18 +33,12 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Technify | Premium Editorial',
-    description: 'Expert-curated global news and technology insights.',
+    title: 'Technify | Practical Tech Guides',
+    description: 'Original guides on software, IT support and security.',
     locale: 'en_US',
     siteName: 'Technify',
     type: 'website',
   },
-  other: {
-    'geo.region': 'US-NY',
-    'geo.placename': 'New York',
-    'geo.position': '40.7128;-74.0060',
-    'ICBM': '40.7128, -74.0060'
-  }
 };
 
 export default function RootLayout({
