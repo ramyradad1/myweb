@@ -8,7 +8,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://technify.space';
   
   // Fixed date for static pages - update this when you actually change static content
-  const staticLastModified = new Date('2026-03-29T00:00:00Z');
+  const staticLastModified = new Date('2026-11-29T00:00:00Z');
   
   // 1. Static Routes (NO /admin - it should never be in sitemap)
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -93,4 +93,3 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return [...staticRoutes, ...articleRoutes, ...categoryRoutes];
 }
-
