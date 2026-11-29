@@ -6,11 +6,12 @@ import { revalidatePath } from 'next/cache';
 // All public writes go through Postgres functions that validate input and rate-limit by IP.
 // The public key cannot insert or update tables directly.
 
-export async function addComment(data: { article_id: string; author_name: string; content: string }) {
+export async function addComment(data: { article_id: string; author_name: string; content: string; parent_id?: number | null }) {
   const { data: result, error } = await supabase.rpc('submit_comment', {
     p_slug: data.article_id,
     p_name: data.author_name,
     p_body: data.content,
+    p_parent: data.parent_id ?? null,
   });
   if (error) return { success: false, status: 'error' };
   if (result === 'ok' || result === 'pending') {
@@ -23,7 +24,7 @@ export async function addComment(data: { article_id: string; author_name: string
 export async function getComments(article_id: string) {
   const { data, error } = await supabase
     .from('comments')
-    .select('id, author_name:name, content:body, likes, dislikes, created_at')
+    .select('id, parent_id, author_name:name, content:body, likes, dislikes, created_at')
     .eq('article_slug', article_id)
     .order('created_at', { ascending: true });
   if (error) return { success: false, comments: [] };
