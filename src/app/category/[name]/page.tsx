@@ -55,10 +55,10 @@ async function getCategoryArticles(categoryName: string): Promise<Article[]> {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       return data.map((article: any) => {
         const pubDate = article.publishedAt ? new Date(article.publishedAt) : null;
-        const dateStr = pubDate ? pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }) : 'Recent';
+        const dateStr = pubDate ? pubDate.toISOString() : '';
         const contentStr = typeof article.content === 'string' ? article.content : '';
         const contentLength = contentStr.length;
-        const readMins = Math.max(3, Math.ceil(contentLength / 1200));
+        const readMins = Math.max(1, Math.ceil(contentLength / 1100));
         const excerpt = article.metaDescription || contentStr.replace(/<[^>]*>/g, '').substring(0, 160) + '...' || article.title;
 
         return {
