@@ -44,6 +44,7 @@ export default function CommentForm({ onSubmit, placeholder = 'Add a comment...'
       
       <input
         type="text"
+        aria-label="Your name"
         placeholder="Your Name"
         value={name}
         onChange={(e) => setName(e.target.value)}
@@ -54,6 +55,7 @@ export default function CommentForm({ onSubmit, placeholder = 'Add a comment...'
       />
       
       <textarea
+        aria-label="Your comment"
         placeholder={placeholder}
         value={content}
         onChange={(e) => setContent(e.target.value)}
