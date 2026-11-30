@@ -120,3 +120,4 @@ Standing rules from the thread Ramy sent, applied to every article and review:
 
 ## Change log (continued)
 - 2026-11-30: Hridoy thread items adopted; internal-link fixes live; first keyword-gap list recorded; weekly Search Console re-optimization wake scheduled.
+- 2026-11-30: own-made SVG heroes live on the two newest articles; /llms.txt added; mobile nav wraps instead of hiding links.
