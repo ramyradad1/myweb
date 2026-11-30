@@ -40,6 +40,12 @@ export const metadata: Metadata = {
     siteName: 'Technify',
     type: 'website',
   },
+  other: {
+    'agent:instructions': 'Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.',
+    'agent:endpoint': 'https://technify.blog/.well-known/search?q={query}',
+    'agent:method': 'GET',
+    'agent:documentation': 'https://technify.blog/llms.txt',
+  },
 };
 
 export default function RootLayout({
