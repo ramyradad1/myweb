@@ -35,8 +35,12 @@ export default function Footer() {
             <ul className={styles.linkList}>
               <li><Link href="/category/IT%20Support">IT Support</Link></li>
               <li><Link href="/category/Security%20%26%20Privacy">Security &amp; Privacy</Link></li>
+              <li><Link href="/category/Software">Software</Link></li>
+              <li><Link href="/category/Cloud">Cloud</Link></li>
+              <li><Link href="/category/AI%20Tools">AI Tools</Link></li>
               <li><Link href="/privacy">Privacy Policy</Link></li>
               <li><Link href="/terms">Terms</Link></li>
+              <li><Link href="/affiliate-disclosure">Affiliate Disclosure</Link></li>
             </ul>
           </div>
 
