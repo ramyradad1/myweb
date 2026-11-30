@@ -12,9 +12,16 @@ export default function AuthorBox({ authorName }: { authorName: string }) {
         lineHeight: 1.6,
       }}
     >
-      <strong>Written by {authorName}.</strong> Technify guides are written for readers, based on vendor
-      documentation and hands-on checks, with sources linked at the end. If you spot a mistake, tell us
-      on the <Link href="/contact">contact page</Link>. Read <Link href="/about">how we write</Link>.
+      <strong>
+        {authorName === 'Ramy Radad' ? (
+          <>By <Link href="/author/ramy-radad">Ramy Radad</Link>, IT System Specialist.</>
+        ) : (
+          <>By {authorName}.</>
+        )}
+      </strong>{' '}
+      Technify guides are based on vendor documentation and hands-on IT work, with sources linked at the end.
+      If you spot a mistake, tell us on the <Link href="/contact">contact page</Link>. Read{' '}
+      <Link href="/about">how we write</Link>.
     </aside>
   );
 }
