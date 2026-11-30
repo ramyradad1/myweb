@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Illustration: a travel router with antennas and warning and update symbols, for an article about router malware response">
+  <rect width="1600" height="900" rx="28" fill="#faf7f2" stroke="#e6dfd2" stroke-width="3"/>
+  <text x="90" y="140" font-family="Inter,Arial,Helvetica,sans-serif" font-size="44" font-weight="700" fill="#1f1c18">Router malware response</text>
+  <text x="90" y="196" font-family="Inter,Arial,Helvetica,sans-serif" font-size="26" fill="#4a443b">Check for infection, update the firmware, reinstall clean</text>
+  <g>
+    <line x1="560" y1="470" x2="480" y2="270" stroke="#1f1c18" stroke-width="18" stroke-linecap="round"/>
+    <line x1="760" y1="470" x2="840" y2="270" stroke="#1f1c18" stroke-width="18" stroke-linecap="round"/>
+    <rect x="420" y="470" width="480" height="190" rx="46" fill="#2b2620" stroke="#1f1c18" stroke-width="6"/>
+    <circle cx="500" cy="565" r="17" fill="#12805c"/>
+    <circle cx="560" cy="565" r="17" fill="#b7791f"/>
+    <circle cx="620" cy="565" r="17" fill="#c4362f"/>
+    <rect x="690" y="548" width="160" height="34" rx="17" fill="#4a443b"/>
+    <path d="M660 250 a190 190 0 0 1 0 0" fill="none"/>
+    <path d="M578 296 a120 120 0 0 1 164 0" fill="none" stroke="#0b66d6" stroke-width="16" stroke-linecap="round"/>
+    <path d="M614 340 a60 60 0 0 1 92 0" fill="none" stroke="#0b66d6" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="660" cy="382" r="14" fill="#0b66d6"/>
+  </g>
+  <g transform="translate(1030,280)">
+    <path d="M0 130 l110 -190 l110 190 z" fill="#fdeceb" stroke="#c4362f" stroke-width="12" stroke-linejoin="round"/>
+    <rect x="102" y="-58" width="16" height="86" rx="8" fill="#c4362f"/>
+    <circle cx="110" cy="60" r="11" fill="#c4362f"/>
+  </g>
+  <g transform="translate(1080,540)">
+    <circle cx="110" cy="110" r="108" fill="#e8f5ef" stroke="#12805c" stroke-width="10"/>
+    <path d="M188 60 a82 82 0 1 0 20 86" fill="none" stroke="#12805c" stroke-width="20" stroke-linecap="round"/>
+    <path d="M204 34 l-16 34 l-36 -8 z" fill="#12805c"/>
+  </g>
+  <g>
+    <rect x="420" y="716" width="200" height="30" rx="15" fill="#c4362f"/>
+    <text x="640" y="739" font-family="Inter,Arial,Helvetica,sans-serif" font-size="22" fill="#1f1c18">1. Check for infection</text>
+    <rect x="420" y="766" width="200" height="30" rx="15" fill="#b7791f"/>
+    <text x="640" y="789" font-family="Inter,Arial,Helvetica,sans-serif" font-size="22" fill="#1f1c18">2. Install security firmware</text>
+    <rect x="420" y="816" width="200" height="30" rx="15" fill="#12805c"/>
+    <text x="640" y="839" font-family="Inter,Arial,Helvetica,sans-serif" font-size="22" fill="#1f1c18">3. Reinstall and verify</text>
+  </g>
+  <text x="90" y="842" font-family="Inter,Arial,Helvetica,sans-serif" font-size="20" fill="#6a6256">Illustration by Technify</text>
+</svg>
