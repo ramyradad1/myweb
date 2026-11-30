@@ -204,6 +204,7 @@ export default async function ArticlePage({ params }: Props) {
     author: {
       '@type': 'Person', // More accurate than Organization for individuals
       name: article.author,
+      ...(article.author === 'Ramy Radad' ? { url: 'https://technify.space/author/ramy-radad', jobTitle: 'IT System Specialist' } : {}),
     },
     publisher: {
       '@type': 'Organization',
@@ -282,7 +283,11 @@ export default async function ArticlePage({ params }: Props) {
         <div className={styles.metaInfo}>
           <div className={styles.authorInfo}>
             <div className={styles.authorAvatar}></div>
-            <span>{article.author}</span>
+            {article.author === 'Ramy Radad' ? (
+              <Link href="/author/ramy-radad">Ramy Radad, IT System Specialist</Link>
+            ) : (
+              <span>{article.author}</span>
+            )}
           </div>
           <span>📅 <RelativeTime iso={article.isoDate} /></span>
           <span>⏱️ {article.readTime}</span>
