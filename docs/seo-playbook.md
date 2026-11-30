@@ -73,6 +73,19 @@ Cover stage 1 and 2 first. Add a stage 3 page only when we have first-hand views
 - No bought links, no fake reviews or comments. Reviews and testimonials only if real.
 - Skipped on purpose: Google Business Profile, local grid rank, NAP and citations. Revisit only if the site offers a real local service.
 
+## GEO: being cited by AI answers (standing goal, added 2026-11-30)
+Sources: Google, "AI features and your website" (developers.google.com/search/docs/appearance/ai-features): no special optimization or special schema is required for AI Overviews; normal SEO, indexed and snippet-eligible pages. OpenAI crawler docs (platform.openai.com/docs/bots): OAI-SearchBot is for search results, GPTBot is for training, and each is set separately in robots.txt. Perplexity docs (docs.perplexity.ai/guides/bots): PerplexityBot surfaces and links sites in Perplexity search.
+Plan:
+1. Answer-first blocks: every article starts with a 2-3 sentence short answer, then FAQ with plain-sentence answers. Done on all 16 articles.
+2. Entity and author: Organization, WebSite and Person (Ramy Radad) schema, author page, consistent name everywhere. Done.
+3. Schema checks: Article and FAQPage validated with Google's Rich Results Test on 5 articles. Not done yet.
+4. Crawlers (decision for Ramy, not changed yet): robots.txt is managed by Cloudflare and blocks training bots (GPTBot, ClaudeBot, Google-Extended, CCBot, Applebot-Extended, Bytespider and others). It does not block OAI-SearchBot, PerplexityBot, ChatGPT-User or Googlebot, so search-style citation is already allowed. Tradeoff: allowing training bots may raise the chance models know the brand, but it lets companies train on our content with no link back. Recommendation: keep training blocked for now, keep search bots allowed. Re-check in 3 months.
+5. llms.txt: not present (404). It is a proposed convention, and Google says no special files are needed. Low cost, low proven value. Add a short one only if Ramy wants it, and do not expect ranking gains.
+6. Original data: add Ramy's real hands-on examples (one per article where he has them). Never invented numbers.
+7. Outside mentions: earned only. Useful guides others cite, real answers in forums as a person with a real account and disclosure, no spam, no bought links.
+8. Monthly GEO test (first Friday, 20 minutes): ask 10 target questions in ChatGPT, Gemini, Perplexity and Google (AI Overviews). Log date, tool, question, whether technify.space is cited or linked, and who is cited instead. Keep the log in docs/geo-log.md.
+Numeric targets (estimates, not promises): month 1 baseline logged, expected 0 of 10 cited. Month 3: 1-2 of 10 cited in at least one tool. Month 6: 3-5 of 10. 100 percent of articles with short answer, FAQ, sources and valid schema.
+
 ## Audit of an outside analysis (2026-11-30)
 - False: no meta descriptions; no schema; no alt text; no search bar.
 - True and fixed: article meta descriptions came from truncated body text instead of the written description; no authoritative outbound links (added for 11 of 16 articles).
@@ -84,3 +97,4 @@ Cover stage 1 and 2 first. Add a stage 3 page only when we have first-hand views
 - 2026-11-30: meta description bug fixed; Sources sections added to 11 articles.
 - 2026-11-30: added article workflow section; legal pages share one readable layout.
 - 2026-11-30: added context brief, search intent mapping, monthly routine, entity and answer rules.
+- 2026-11-30: added GEO plan.
