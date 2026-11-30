@@ -1,7 +1,7 @@
 .pageHeader {
   text-align: center;
   padding: 5rem 2rem 3rem;
-  background: radial-gradient(circle at 50% 0%, rgba(59, 130, 246, 0.1) 0%, transparent 60%);
+  background: none;
 }
 
 .title {
@@ -78,10 +78,7 @@
 .stepNumber {
   font-size: 2.5rem;
   font-weight: 900;
-  background: linear-gradient(135deg, var(--primary), var(--accent));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--primary);
   margin-bottom: 1rem;
 }
 
