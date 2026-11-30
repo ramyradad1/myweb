@@ -38,10 +38,7 @@
   display: flex;
   align-items: center;
   gap: 0.6rem;
-  background: linear-gradient(135deg, var(--foreground) 0%, var(--foreground-secondary) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--foreground);
 }
 
 .brandIcon {
@@ -71,7 +68,7 @@
   left: 0;
   width: 40px;
   height: 2px;
-  background: linear-gradient(90deg, var(--primary), var(--accent));
+  background: var(--primary);
   border-radius: 2px;
 }
 
@@ -90,7 +87,7 @@
 }
 
 .linkList li a::before {
-  content: '→';
+  content: '\2192';
   margin-right: 0.5rem;
   opacity: 0;
   transform: translateX(-10px);
@@ -153,7 +150,7 @@
 }
 
 .subscribeBtn:hover {
-  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+  background: var(--primary);
   border-color: transparent;
   transform: translateY(-2px);
   box-shadow: var(--shadow-glow);
