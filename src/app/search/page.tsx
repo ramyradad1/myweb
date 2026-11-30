@@ -30,6 +30,7 @@ export default async function SearchPage({ searchParams }: Props) {
           name="q"
           defaultValue={term}
           placeholder="Search guides and news"
+          aria-label="Search guides and news"
           style={{ width: '70%', padding: '0.8rem 1rem', borderRadius: 8, border: '1px solid rgba(128,128,128,0.4)', background: 'transparent', color: 'inherit', font: 'inherit' }}
         />{' '}
         <button type="submit" className="btn btn-primary">Search</button>
