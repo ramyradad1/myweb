@@ -24,7 +24,7 @@ export default function ArticleCard({
   slug
 }: ArticleCardProps) {
   return (
-    <div className={styles.card}>
+    <Link href={`/articles/${slug}`} className={styles.card} aria-label={title}>
       <div className={styles.imageWrap}>
         <img src={imageUrl} alt={title} className={styles.image} />
         <span className={styles.category}>{category}</span>
@@ -34,14 +34,10 @@ export default function ArticleCard({
           <span><RelativeTime iso={date} /></span>
           {readTime ? <span>⏱️ {readTime}</span> : null}
         </div>
-        <h3 className={styles.title}>
-          <Link href={`/articles/${slug}`}>{title}</Link>
-        </h3>
+        <h3 className={styles.title}>{title}</h3>
         <p className={styles.excerpt}>{excerpt}</p>
-        <Link href={`/articles/${slug}`} className={styles.readMore}>
-          Read More
-        </Link>
+        <span className={styles.readMore}>Read More</span>
       </div>
-    </div>
+    </Link>
   );
 }
