@@ -36,7 +36,7 @@ export async function GET() {
       `# ${a.title}`,
       '',
       `URL: https://technify.blog/articles/${a.slug}`,
-      `Published: ${date}${a.category ? ` Â· Category: ${a.category}` : ''}`,
+      `Published: ${date}${a.category ? ` - Category: ${a.category}` : ''}`,
       '',
       (a.content || '').trim(),
       '',
