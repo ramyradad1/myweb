@@ -90,11 +90,11 @@ export default async function CategoryPage({ params }: Props) {
     '@type': 'CollectionPage',
     name: `${decodedName} Articles`,
     description: `All ${decodedName} articles on Technify`,
-    url: `https://technify.space/category/${name}`,
+    url: `https://technify.blog/category/${name}`,
     isPartOf: {
       '@type': 'WebSite',
       name: 'Technify',
-      url: 'https://technify.space'
+      url: 'https://technify.blog'
     }
   };
 
@@ -106,13 +106,13 @@ export default async function CategoryPage({ params }: Props) {
         '@type': 'ListItem',
         'position': 1,
         'name': 'Home',
-        'item': 'https://technify.space'
+        'item': 'https://technify.blog'
       },
       {
         '@type': 'ListItem',
         'position': 2,
         'name': decodedName,
-        'item': `https://technify.space/category/${name}`
+        'item': `https://technify.blog/category/${name}`
       }
     ]
   };
