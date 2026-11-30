@@ -4,6 +4,10 @@
 
 ## Sections
 
+- [Full guide archive](https://technify.blog/llms-full.txt): every published guide in Markdown, generated live
+- [Agent search endpoint](https://technify.blog/.well-known/search): GET /.well-known/search?q={query} returns the top 5 matching guides as Markdown (30 requests per minute per client)
+- Markdown for Agents: any guide URL also answers Accept: text/markdown requests with a Markdown version
+
 - [Articles index](https://technify.blog/articles): every published guide
 - [About the author](https://technify.blog/author/ramy-radad): who writes Technify
 - [Sitemap](https://technify.blog/sitemap.xml): all public URLs
@@ -20,6 +24,7 @@
 - [The 3-2-1 Backup Rule: How to Back Up Your Files and Test the Restore](https://technify.blog/articles/backup-3-2-1-rule-cloud-backup-guide)
 - [SPF, DKIM and DMARC Explained: Set Up Email Authentication for Your Domain](https://technify.blog/articles/spf-dkim-dmarc-explained-small-business-email)
 - [Entra Connect Health Breach: What Microsoft 365 Admins Should Check](https://technify.blog/articles/entra-connect-health-breach-what-admins-should-check)
+- [1Password Backend Breach: What Users Should Do Now (and ExpressVPN's IKEv2 Change)](https://technify.blog/articles/1password-backend-breach-what-users-should-do)
 - [GL.iNet Router Malware: What Owners Should Do Now](https://technify.blog/articles/glinet-goodcloud-router-malware-what-to-do)
 
 ### Windows 11 and IT support
@@ -32,6 +37,7 @@
 - [How to Reduce Your Cloud Bill: 8 Practical Steps](https://technify.blog/articles/reduce-cloud-costs-practical-guide)
 
 ### AI tools
+- [FreshBooks in ChatGPT: What AI Accounting Tools Can See and What to Keep Out](https://technify.blog/articles/freshbooks-chatgpt-what-data-to-keep-out)
 - [Is It Safe to Use AI Tools at Work? A Privacy Checklist for Small Teams](https://technify.blog/articles/ai-tools-privacy-checklist-small-teams)
 - [How to Write Better AI Prompts: 6 Techniques That Work](https://technify.blog/articles/write-better-ai-prompts-six-techniques)
 - [How to Keep API Keys Out of Chats and Code](https://technify.blog/articles/keep-api-keys-out-of-chats-and-code)
