@@ -10,6 +10,13 @@
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
   position: relative;
   box-shadow: var(--shadow-sm);
+  text-decoration: none;
+  color: inherit;
+}
+
+.card:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
 }
 
 .card::after {
@@ -29,7 +36,7 @@
 }
 
 .imageWrap {
-  height: 220px;
+  aspect-ratio: 16 / 9;
   background-color: var(--background);
   position: relative;
   overflow: hidden;
@@ -48,7 +55,7 @@
 
 .card:hover .image {
   opacity: 1;
-  transform: scale(1.08);
+  transform: scale(1.03);
 }
 
 .category {
@@ -87,6 +94,7 @@
 }
 
 .title {
+  color: var(--foreground);
   font-size: 1.35rem;
   margin-bottom: 1rem;
   line-height: 1.4;
