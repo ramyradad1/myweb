@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import styles from '../page.module.css';
+import styles from '../legal.module.css';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
