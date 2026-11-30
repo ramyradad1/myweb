@@ -32,14 +32,14 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-  /* Softer Dark Mode — easy on the eyes */
+  /* Softer Dark Mode - easy on the eyes */
   --background: #0f1117;
   --background-secondary: #161922;
   --background-tertiary: #1c1f2e;
   --background-glass: rgba(255, 255, 255, 0.04);
   --background-glass-hover: rgba(255, 255, 255, 0.07);
   
-  /* Text Colors — reduced harsh contrast */
+  /* Text Colors - reduced harsh contrast */
   --foreground: #e4e4e7;
   --foreground-secondary: #9ca3af;
   --foreground-muted: #6b7280;
@@ -74,14 +74,14 @@
   }
 }
 :root[data-theme="dark"] {
-  /* Softer Dark Mode — easy on the eyes */
+  /* Softer Dark Mode - easy on the eyes */
   --background: #0f1117;
   --background-secondary: #161922;
   --background-tertiary: #1c1f2e;
   --background-glass: rgba(255, 255, 255, 0.04);
   --background-glass-hover: rgba(255, 255, 255, 0.07);
   
-  /* Text Colors — reduced harsh contrast */
+  /* Text Colors - reduced harsh contrast */
   --foreground: #e4e4e7;
   --foreground-secondary: #9ca3af;
   --foreground-muted: #6b7280;
@@ -340,4 +340,14 @@ select:focus {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+}
+
+/* Reduced motion: honor user preference */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
