@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next';
 import { supabase } from '@/lib/supabase';
 
 // Revalidate sitemap every 600 seconds (10 minutes) to reduce unnecessary re-crawls
+export const dynamic = 'force-dynamic';
 export const revalidate = 600;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
