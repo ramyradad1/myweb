@@ -1,6 +1,6 @@
 # Technify
 
-> Technify (https://technify.space) is a practical technology how-to site for small teams, IT admins and home users. It publishes original, sourced guides on cybersecurity, Windows 11, cloud computing and costs, email authentication, and safe use of AI tools. Articles are written by Ramy Radad, an IT system specialist, and each article lists the sources it is based on.
+> Technify (https://technify.space) is a practical technology how-to site for small teams, IT admins and home users. It publishes original, sourced guides on cybersecurity, Windows 11, cloud computing and costs, email authentication, and safe use of AI tools. The site is run by Ramy Radad, an IT system specialist. Guides are prepared with the help of AI writing tools, then checked against vendor documentation and public standards, and each guide lists its sources.
 
 ## Sections
 
