@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="1200" height="675" fill="#faf7f2"/>
+  <rect x="18" y="18" width="1164" height="639" rx="18" fill="none" stroke="#e6dfd2" stroke-width="3"/>
+  <text x="600" y="80" font-size="30" font-weight="700" fill="#1f1c18" text-anchor="middle">Financial data that never goes into an AI chat</text>
+  <text x="600" y="118" font-size="19" fill="#1f1c18" text-anchor="middle">The official read-only plugin is one thing. Pasting these into any AI chat is another.</text>
+  <!-- five keep-out cards -->
+  <g font-size="19" fill="#1f1c18">
+    <rect x="70" y="160" width="330" height="180" rx="14" fill="#ffffff" stroke="#c4362f" stroke-width="3"/>
+    <text x="100" y="208" font-size="30" fill="#c4362f">&#10007;</text>
+    <text x="140" y="208" font-size="21" font-weight="700">Passwords &amp; logins</text>
+    <text x="100" y="248">No legitimate tool needs a</text>
+    <text x="100" y="274">password typed into a chat.</text>
+    <text x="100" y="306" font-size="17" fill="#12805c">Use the official sign-in flow.</text>
+
+    <rect x="435" y="160" width="330" height="180" rx="14" fill="#ffffff" stroke="#c4362f" stroke-width="3"/>
+    <text x="465" y="208" font-size="30" fill="#c4362f">&#10007;</text>
+    <text x="505" y="208" font-size="21" font-weight="700">Payroll &amp; HR details</text>
+    <text x="465" y="248">Salaries, national ID numbers,</text>
+    <text x="465" y="274">employee bank accounts.</text>
+    <text x="465" y="306" font-size="17" fill="#12805c">Anonymize before any analysis.</text>
+
+    <rect x="800" y="160" width="330" height="180" rx="14" fill="#ffffff" stroke="#c4362f" stroke-width="3"/>
+    <text x="830" y="208" font-size="30" fill="#c4362f">&#10007;</text>
+    <text x="870" y="208" font-size="21" font-weight="700">Government tax IDs</text>
+    <text x="830" y="248">Yours and your clients'.</text>
+    <text x="830" y="274">Ask in general terms instead.</text>
+
+    <rect x="250" y="380" width="330" height="180" rx="14" fill="#ffffff" stroke="#c4362f" stroke-width="3"/>
+    <text x="280" y="428" font-size="30" fill="#c4362f">&#10007;</text>
+    <text x="320" y="428" font-size="21" font-weight="700">Pasted client ledgers</text>
+    <text x="280" y="468">Inside the plugin, data stays</text>
+    <text x="280" y="494">in the connected account.</text>
+    <text x="280" y="526" font-size="17" fill="#12805c">Don't copy it into other chats.</text>
+
+    <rect x="620" y="380" width="330" height="180" rx="14" fill="#ffffff" stroke="#b7791f" stroke-width="3"/>
+    <text x="650" y="428" font-size="30" fill="#b7791f">!</text>
+    <text x="690" y="428" font-size="21" font-weight="700">Unverified AI summaries</text>
+    <text x="650" y="468">An AI summary of</text>
+    <text x="650" y="494">unreconciled books can</text>
+    <text x="650" y="518">sound right and be wrong.</text>
+    <text x="650" y="544" font-size="17" fill="#12805c">Verify in FreshBooks first.</text>
+  </g>
+  <text x="600" y="622" font-size="17" fill="#1f1c18" text-anchor="middle">Treat every AI answer as a draft to check, not a finished report.</text>
+  <text x="1150" y="660" font-size="15" fill="#8a8378" text-anchor="end">Diagram by Technify</text>
+</svg>
