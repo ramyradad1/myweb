@@ -32,9 +32,9 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={submit} style={{ maxWidth: 560, margin: '2rem auto' }}>
-      <input style={box} placeholder="Your name" value={name} onChange={(e) => setName(e.target.value)} required maxLength={80} />
-      <input style={box} type="email" placeholder="Your email" value={email} onChange={(e) => setEmail(e.target.value)} required maxLength={200} />
-      <textarea style={box} rows={6} placeholder="How can we help?" value={message} onChange={(e) => setMessage(e.target.value)} required maxLength={4000} />
+      <input style={box} aria-label="Your name" placeholder="Your name" value={name} onChange={(e) => setName(e.target.value)} required maxLength={80} />
+      <input style={box} type="email" aria-label="Your email" placeholder="Your email" value={email} onChange={(e) => setEmail(e.target.value)} required maxLength={200} />
+      <textarea style={box} rows={6} aria-label="How can we help?" placeholder="How can we help?" value={message} onChange={(e) => setMessage(e.target.value)} required maxLength={4000} />
       <button type="submit" className="btn btn-primary" disabled={busy}>Send message</button>
       {msg && <p style={{ marginTop: '1rem' }}>{msg}</p>}
     </form>
