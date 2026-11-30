@@ -11,7 +11,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://technify.space'),
+  metadataBase: new URL('https://technify.blog'),
   title: {
     default: "Technify | Software, IT Support and Security Guides",
     template: "%s | Technify"
@@ -53,23 +53,23 @@ export default function RootLayout({
     '@graph': [
       {
         '@type': 'Organization',
-        '@id': 'https://technify.space/#organization',
+        '@id': 'https://technify.blog/#organization',
         name: 'Technify',
-        alternateName: ['Technify Space', 'technify.space'],
-        url: 'https://technify.space',
+        alternateName: ['Technify Blog', 'technify.blog'],
+        url: 'https://technify.blog',
         description: 'Technify publishes original guides on software, IT support and security.',
       },
       {
     '@type': 'WebSite',
-    '@id': 'https://technify.space/#website',
+    '@id': 'https://technify.blog/#website',
     name: 'Technify',
-    alternateName: ['Technify Space', 'technify.space'],
-    url: 'https://technify.space',
-    publisher: { '@id': 'https://technify.space/#organization' },
+    alternateName: ['Technify Blog', 'technify.blog'],
+    url: 'https://technify.blog',
+    publisher: { '@id': 'https://technify.blog/#organization' },
     inLanguage: 'en',
     potentialAction: {
       '@type': 'SearchAction',
-      target: 'https://technify.space/search?q={search_term_string}',
+      target: 'https://technify.blog/search?q={search_term_string}',
       'query-input': 'required name=search_term_string'
     }
       },
