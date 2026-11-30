@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Privacy Policy',
   description: 'Learn how Technify collects, uses, and protects your data. Read our privacy policy to understand your rights and our commitments.',
   alternates: {
-    canonical: 'https://technify.space/privacy',
+    canonical: 'https://technify.blog/privacy',
   }
 };
 
