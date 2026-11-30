@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Affiliate Disclosure',
   description: 'How Technify handles affiliate links and sponsored content: what is disclosed, how links are marked, and how it affects our recommendations.',
   alternates: {
-    canonical: 'https://technify.space/affiliate-disclosure',
+    canonical: 'https://technify.blog/affiliate-disclosure',
   },
 };
 
