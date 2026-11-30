@@ -9,6 +9,7 @@ import CopyableArticleBody from '@/components/CopyableArticleBody';
 import { marked } from 'marked';
 import RelativeTime from '@/components/RelativeTime';
 import ArticleCard from '@/components/ArticleCard';
+import AuthorBox from '@/components/AuthorBox';
 
 // Define the expected params for Next.js App Router
 type Props = {
@@ -318,6 +319,8 @@ export default async function ArticlePage({ params }: Props) {
           </Link>
         ))}
       </div>
+
+      <AuthorBox authorName={article.author} />
 
       <ArticleReactions 
         articleId={article.id} 
