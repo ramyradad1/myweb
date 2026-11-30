@@ -1,3 +1,3 @@
-# ads.txt for technify.space
+# ads.txt for technify.blog
 # No ad network is active yet. When an AdSense publisher ID is approved, add:
 # google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
