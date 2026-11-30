@@ -4,7 +4,7 @@ import ContactForm from './ContactForm';
 export const metadata: Metadata = {
   title: 'Contact',
   description: 'Send a question, correction or suggestion to the Technify team.',
-  alternates: { canonical: 'https://technify.space/contact' },
+  alternates: { canonical: 'https://technify.blog/contact' },
 };
 
 export default function ContactPage() {
