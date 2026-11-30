@@ -9,18 +9,24 @@ const nextConfig: NextConfig = {
   // Redirect www to non-www for canonical consistency
   async redirects() {
     return [
-      // Redirect www.technify.space to technify.space (all paths)
+      // Domain migration: technify.space moved to technify.blog (301, all paths)
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'technify.space' }],
+        destination: 'https://technify.blog/:path*',
+        permanent: true,
+      },
       {
         source: '/:path*',
         has: [{ type: 'host', value: 'www.technify.space' }],
-        destination: 'https://technify.space/:path*',
+        destination: 'https://technify.blog/:path*',
         permanent: true,
       },
-      // Redirect www root explicitly
+      // Redirect www.technify.blog to apex (canonical)
       {
-        source: '/',
-        has: [{ type: 'host', value: 'www.technify.space' }],
-        destination: 'https://technify.space/',
+        source: '/:path*',
+        has: [{ type: 'host', value: 'www.technify.blog' }],
+        destination: 'https://technify.blog/:path*',
         permanent: true,
       },
     ];
