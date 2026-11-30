@@ -40,6 +40,39 @@ Six stages. Only four steps need a human. Everything else is research and drafti
 5. QA. Every factual claim needs a named source. A claim with no source is removed. Check links return 200, count words, check meta description, FAQ schema and no copied passages.
 6. Publish. Insert, wait for the deploy, fetch the live page, add to sitemap, request indexing (daily limit), submit via IndexNow. Final review approval is a human step for anything sensitive.
 
+## Context brief (paste at the start of every new task)
+- Site: technify.space. Plain-language guides on software, IT support, security and privacy, cloud and AI tools.
+- Author: Ramy Radad, IT System Specialist (real hands-on IT work). Guides are prepared with AI writing tools and checked against vendor docs.
+- Sections: Security & Privacy, IT Support, Software, Cloud, AI Tools.
+- Audience: English readers in the US, UK, Canada, Australia, Germany and the Nordics. Small teams, home users, IT beginners.
+- Rules: original wording, named sources, credited images, no affiliate links yet, no social profiles, no paid tools without Ramy's OK.
+- Target keywords: kept in the inventory file, updated each Friday from Search Console queries.
+- Competitors: found per topic from the top 5 results (SERP gap analysis). Do not copy them.
+
+## Search intent mapping (before planning any article)
+Tag every planned article with one of four intents and write to match it.
+1. Informational: "what is", "how does". Short answer first, then explanation.
+2. Navigational or problem fix: "fix X error". Numbered steps, expected result per step.
+3. Commercial investigation: "best", "vs", "alternatives". Honest criteria, no fake rankings, disclose any affiliate link.
+4. Transactional: "buy", "price", "deal". Only if we have a real product view. Usually skip.
+Cover stage 1 and 2 first. Add a stage 3 page only when we have first-hand views.
+
+## Monthly routine (30 minutes, first Friday)
+1. Search Console, last 28 days: clicks, impressions, CTR, average position for the site and the top 10 pages. Use real numbers only. Note data lag.
+2. Queries with impressions but low CTR: improve the title and meta description of that page. Queries at positions 8-20: add a missing section or FAQ answer.
+3. Check for unwanted or unknown edits: sitemap, robots.txt, new URLs, page titles, outbound links, comments.
+4. Pick one weakest page (low impressions, thin, or outdated) and fix it. Respect the rule: max 3 pages changed a week, no edits on pages changed in the last 14 days.
+5. Write a short monthly report: numbers, what changed, what to do next. Label any forecast as an estimate.
+6. Paid keyword-gap tools are out of scope unless Ramy approves a purchase. Use Search Console, Bing Webmaster and Google autocomplete instead.
+
+## Entity and answer rules (blog version of local SEO)
+- Keep one name, one description and one author identity everywhere: Technify, plain-language IT guides, Ramy Radad. Organization and WebSite schema match the footer and About page.
+- sameAs only lists real profiles that exist and that Ramy approved. Today there are none, so none are listed.
+- Answer real reader questions in plain full sentences (short answer block and FAQ) so search and AI answers can quote them. Each answer must be true and sourced.
+- Link out to real primary sources (vendor docs, standards bodies, government guidance).
+- No bought links, no fake reviews or comments. Reviews and testimonials only if real.
+- Skipped on purpose: Google Business Profile, local grid rank, NAP and citations. Revisit only if the site offers a real local service.
+
 ## Audit of an outside analysis (2026-11-30)
 - False: no meta descriptions; no schema; no alt text; no search bar.
 - True and fixed: article meta descriptions came from truncated body text instead of the written description; no authoritative outbound links (added for 11 of 16 articles).
@@ -50,3 +83,4 @@ Six stages. Only four steps need a human. Everything else is research and drafti
 - 2026-11-29: site rebuilt (design, nav, TOC, related posts, light/dark theme); 16 articles; categories Security & Privacy, IT Support, Software, Cloud, AI Tools; IndexNow and Bing sitemap; Search Console requests for 3 URLs; FAQ schema; brand schema; old scraping code removed; keep-alive cron.
 - 2026-11-30: meta description bug fixed; Sources sections added to 11 articles.
 - 2026-11-30: added article workflow section; legal pages share one readable layout.
+- 2026-11-30: added context brief, search intent mapping, monthly routine, entity and answer rules.
