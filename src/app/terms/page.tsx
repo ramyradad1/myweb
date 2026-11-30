@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Terms of Service',
   description: 'Read the Terms of Service for Technify. These terms govern your use of our website, content, and services.',
   alternates: {
-    canonical: 'https://technify.space/terms',
+    canonical: 'https://technify.blog/terms',
   }
 };
 
