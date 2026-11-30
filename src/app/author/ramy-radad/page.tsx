@@ -5,7 +5,7 @@ import styles from '../../legal.module.css';
 export const metadata: Metadata = {
   title: 'Ramy Radad, IT System Specialist',
   description: 'Ramy Radad is an IT System Specialist with hands-on experience in Windows, Microsoft 365 and everyday IT support. He publishes the guides on Technify.',
-  alternates: { canonical: 'https://technify.space/author/ramy-radad' },
+  alternates: { canonical: 'https://technify.blog/author/ramy-radad' },
 };
 
 export default function AuthorPage() {
@@ -16,7 +16,7 @@ export default function AuthorPage() {
       '@type': 'Person',
       name: 'Ramy Radad',
       jobTitle: 'IT System Specialist',
-      url: 'https://technify.space/author/ramy-radad',
+      url: 'https://technify.blog/author/ramy-radad',
     },
   };
   return (
