@@ -118,6 +118,11 @@ Standing rules from the thread Ramy sent, applied to every article and review:
 - 8 in-body links added across 6 older articles: two-factor -> password manager; vpn -> password manager + two-factor; spf/dkim -> phishing; activation -> speed-up + no-internet; speed-up -> activation; no-internet -> speed-up + activation.
 - Alt-text audit: 74 images across all 18 articles, 100% descriptive alt; nothing missing.
 
+## Quality gate over volume (Ramy's order, 2026-11-30)
+From the post Ramy sent about an AI-content site hit in August: the 4/day pace holds only while every article is genuinely useful and citable - named sources, real steps, no filler, no thin posts to hit the count. If quality would drop, publish fewer and say so with numbers.
+After each publishing day: check Search Console for manual actions, security issues, indexing drops and impression drops. Report any drop to Ramy at once; if indexing or impressions fall, raise cutting the pace.
+
 ## Change log (continued)
 - 2026-11-30: Hridoy thread items adopted; internal-link fixes live; first keyword-gap list recorded; weekly Search Console re-optimization wake scheduled.
 - 2026-11-30: own-made SVG heroes live on the two newest articles; /llms.txt added; mobile nav wraps instead of hiding links.
+- 2026-11-30: quality-gate-over-volume rule and daily Search Console manual-action/indexing check adopted.
