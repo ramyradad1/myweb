@@ -29,6 +29,7 @@ export default function NewsletterForm() {
       <form className={styles.newsletterForm} onSubmit={submit}>
         <input
           type="email"
+          aria-label="Your email address"
           placeholder="Your email address"
           className={styles.emailInput}
           dir="ltr"
