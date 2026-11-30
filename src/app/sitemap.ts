@@ -5,7 +5,7 @@ import { supabase } from '@/lib/supabase';
 export const revalidate = 600;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = 'https://technify.space';
+  const baseUrl = 'https://technify.blog';
   
   // Fixed date for static pages - update this when you actually change static content
   const staticLastModified = new Date('2026-11-29T00:00:00Z');
