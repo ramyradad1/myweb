@@ -1,0 +1,59 @@
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+}
+
+.header {
+  text-align: left;
+  padding: 1rem 0 1.5rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  font-size: 2.4rem;
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  color: var(--foreground-secondary);
+  margin: 0;
+}
+
+.content {
+  color: var(--foreground-secondary);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.section {
+  margin-bottom: 1.75rem;
+}
+
+.section h2 {
+  font-size: 1.4rem;
+  color: var(--foreground);
+  margin: 0 0 0.6rem;
+}
+
+.section p {
+  margin: 0 0 0.8rem;
+}
+
+.section ul {
+  margin: 0 0 0.8rem 1.25rem;
+  padding: 0;
+}
+
+.section li {
+  margin-bottom: 0.4rem;
+}
+
+.section a,
+.content a {
+  color: var(--primary);
+  text-decoration: underline;
+}
