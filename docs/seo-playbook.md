@@ -30,6 +30,16 @@ Rule zero: Google-policy-clean growth only. No spam, bought links, link schemes,
 ## Authority (earned, not bought)
 - Reference-grade guides others cite, helpful answers on Q&A sites where links are allowed and fit, short personal notes to relevant blogs and newsletters. Targets are estimates, not promises.
 
+## Article workflow (adapted from the "SEO engine with agents" outline, 2026-11-30)
+Six stages. Only four steps need a human. Everything else is research and drafting work, done with free tools only. No paid API without Ramy's OK.
+
+1. Research. Seed keyword (human). Pick it from a named trend source. Read the top 5 results for it and list what they cover and what they miss (SERP gap analysis). Check Search Console for queries we already show for.
+2. Brief. One angle that fills a gap, a target reader, a "short answer" sentence, 4-6 headings, an FAQ list from real questions. Angle approval is a human step when Ramy wants it; otherwise the writer decides and logs it.
+3. Draft. Original wording, original steps. Real-experience input (human step): where Ramy has hands-on IT knowledge, his notes go in first. No invented experience, quotes or numbers.
+4. Visuals. Licensed or credited image only, with alt text and a credit line. Check the picture at desktop and phone width before publishing.
+5. QA. Every factual claim needs a named source. A claim with no source is removed. Check links return 200, count words, check meta description, FAQ schema and no copied passages.
+6. Publish. Insert, wait for the deploy, fetch the live page, add to sitemap, request indexing (daily limit), submit via IndexNow. Final review approval is a human step for anything sensitive.
+
 ## Audit of an outside analysis (2026-11-30)
 - False: no meta descriptions; no schema; no alt text; no search bar.
 - True and fixed: article meta descriptions came from truncated body text instead of the written description; no authoritative outbound links (added for 11 of 16 articles).
@@ -39,3 +49,4 @@ Rule zero: Google-policy-clean growth only. No spam, bought links, link schemes,
 ## Change log
 - 2026-11-29: site rebuilt (design, nav, TOC, related posts, light/dark theme); 16 articles; categories Security & Privacy, IT Support, Software, Cloud, AI Tools; IndexNow and Bing sitemap; Search Console requests for 3 URLs; FAQ schema; brand schema; old scraping code removed; keep-alive cron.
 - 2026-11-30: meta description bug fixed; Sources sections added to 11 articles.
+- 2026-11-30: added article workflow section; legal pages share one readable layout.
