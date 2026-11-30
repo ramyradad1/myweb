@@ -51,6 +51,7 @@ export default function ArticlesFilter({ articles }: ArticlesFilterProps) {
         <div>
           <input 
             type="text" 
+            aria-label="Search articles"
             placeholder="Search articles..." 
             className={styles.searchInput} 
             dir="ltr"
