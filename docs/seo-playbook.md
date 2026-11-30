@@ -98,3 +98,25 @@ Numeric targets (estimates, not promises): month 1 baseline logged, expected 0 o
 - 2026-11-30: added article workflow section; legal pages share one readable layout.
 - 2026-11-30: added context brief, search intent mapping, monthly routine, entity and answer rules.
 - 2026-11-30: added GEO plan.
+
+## Hridoy Reh thread items (Ramy's order, 2026-11-30)
+Standing rules from the thread Ramy sent, applied to every article and review:
+- Internal links: every new article links in-body to 3-5 related articles; older articles get contextual links added when a related new article ships. Descriptive anchor text, no "click here".
+- Keyword alt text: every image carries descriptive alt text that includes the topic keyword where natural; no empty alt, no keyword stuffing.
+- Keyword gap: find keywords where weak results (forums, Reddit, small blogs) rank on page 1; use free sources only (live SERP checks, Search Console query data, Google Trends). Each gap keyword gets a named source and a decision: new article, expand existing, or skip (SERP too strong).
+- Search Console monitor + re-optimize loop: weekly review (scheduled wake, Sundays 8-10 AM Riyadh). Targets: pages with impressions at position 8-30, or queries with impressions and zero clicks. Edit caps still apply (max 3 existing pages/week, none edited in the last 14 days).
+
+### First keyword-gap list (2026-11-30, free SERP checks)
+1. "no internet secured windows 11" (+ variants: invalid IP, after update) - SERP is 8/8 Reddit. We already rank ~position 21 with fix-no-internet-secured-windows-11. Decision: expand and re-optimize the existing article (FAQ, more variants).
+2. "best password manager for small business" - SERP is small low-authority blogs. High CPC. Decision: new doc-sourced comparison article.
+3. "vpn for travel" - SERP 8/8 Reddit. Decision: new how-to (choose + set up), linked from what-is-a-vpn-do-you-need-one.
+4. "dmarc setup google workspace" - SERP ~7/8 Reddit + one Google doc. Decision: new step-by-step guide, linked from spf-dkim-dmarc-explained-small-business-email.
+5. Cloud cost niche-down (e.g. surprise AWS bill causes) - indie blogs rank among AWS pages. Decision: one niche article; the broad "reduce cloud costs" SERP is AWS-dominated, skip broad.
+6. "chatgpt data privacy small business" - SERP is all OpenAI official pages. Decision: skip new article; strengthen ai-tools-privacy-checklist-small-teams with vendor citations.
+
+### Internal-link audit fixes (2026-11-30)
+- 8 in-body links added across 6 older articles: two-factor -> password manager; vpn -> password manager + two-factor; spf/dkim -> phishing; activation -> speed-up + no-internet; speed-up -> activation; no-internet -> speed-up + activation.
+- Alt-text audit: 74 images across all 18 articles, 100% descriptive alt; nothing missing.
+
+## Change log (continued)
+- 2026-11-30: Hridoy thread items adopted; internal-link fixes live; first keyword-gap list recorded; weekly Search Console re-optimization wake scheduled.
