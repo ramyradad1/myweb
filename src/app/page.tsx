@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Technify | Practical Tech Guides',
     description: 'Original guides on software, IT support and security.',
-    url: 'https://technify.space',
+    url: 'https://technify.blog',
     siteName: 'Technify',
     images: [
       {
@@ -91,11 +91,11 @@ export default async function Home() {
     '@context': 'https://schema.org',
     '@type': 'SiteNavigationElement',
     'hasPart': [
-      { '@type': 'WebPage', 'name': 'Articles', 'url': 'https://technify.space/articles' },
-      { '@type': 'WebPage', 'name': 'Security & Privacy', 'url': 'https://technify.space/category/Security%20%26%20Privacy' },
-      { '@type': 'WebPage', 'name': 'IT Support', 'url': 'https://technify.space/category/IT%20Support' },
-      { '@type': 'WebPage', 'name': 'Software', 'url': 'https://technify.space/category/Software' },
-      { '@type': 'WebPage', 'name': 'About Us', 'url': 'https://technify.space/about' }
+      { '@type': 'WebPage', 'name': 'Articles', 'url': 'https://technify.blog/articles' },
+      { '@type': 'WebPage', 'name': 'Security & Privacy', 'url': 'https://technify.blog/category/Security%20%26%20Privacy' },
+      { '@type': 'WebPage', 'name': 'IT Support', 'url': 'https://technify.blog/category/IT%20Support' },
+      { '@type': 'WebPage', 'name': 'Software', 'url': 'https://technify.blog/category/Software' },
+      { '@type': 'WebPage', 'name': 'About Us', 'url': 'https://technify.blog/about' }
     ]
   };
 
