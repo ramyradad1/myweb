@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 
 const INDEXNOW_KEY = 'c25727a75df1407193adbeb40b3e6906';
-const SITE_URL = 'https://technify.space';
+const SITE_URL = 'https://technify.blog';
 
 /**
  * POST /api/indexnow
@@ -40,7 +40,7 @@ export async function POST(request: Request) {
 
     // Submit to IndexNow API
     const indexNowPayload = {
-      host: 'technify.space',
+      host: 'technify.blog',
       key: INDEXNOW_KEY,
       keyLocation: `${SITE_URL}/${INDEXNOW_KEY}.txt`,
       urlList: urlsToSubmit.slice(0, 10000), // Max 10,000 URLs per request
