@@ -1,40 +1,40 @@
 # Technify
 
-> Technify (https://technify.space) is a practical technology how-to site for small teams, IT admins and home users. It publishes original, sourced guides on cybersecurity, Windows 11, cloud computing and costs, email authentication, and safe use of AI tools. The site is run by Ramy Radad, an IT system specialist. Guides are prepared with the help of AI writing tools, then checked against vendor documentation and public standards, and each guide lists its sources.
+> Technify (https://technify.blog) is a practical technology how-to site for small teams, IT admins and home users. It publishes original, sourced guides on cybersecurity, Windows 11, cloud computing and costs, email authentication, and safe use of AI tools. The site is run by Ramy Radad, an IT system specialist. Guides are prepared with the help of AI writing tools, then checked against vendor documentation and public standards, and each guide lists its sources.
 
 ## Sections
 
-- [Articles index](https://technify.space/articles): every published guide
-- [About the author](https://technify.space/author/ramy-radad): who writes Technify
-- [Sitemap](https://technify.space/sitemap.xml): all public URLs
+- [Articles index](https://technify.blog/articles): every published guide
+- [About the author](https://technify.blog/author/ramy-radad): who writes Technify
+- [Sitemap](https://technify.blog/sitemap.xml): all public URLs
 
 ## Articles
 
 ### Security and privacy
-- [Small Business Cybersecurity Checklist: 10 Steps That Matter Most](https://technify.space/articles/small-business-cybersecurity-checklist)
-- [How to Spot a Phishing Email (and What to Do If You Clicked)](https://technify.space/articles/how-to-spot-a-phishing-email)
-- [Two-Factor Authentication: How to Set It Up and Which Type to Choose](https://technify.space/articles/two-factor-authentication-setup-guide)
-- [What Is a Password Manager? How to Choose and Set One Up](https://technify.space/articles/what-is-a-password-manager-which-to-use)
-- [What Is a VPN and Do You Actually Need One?](https://technify.space/articles/what-is-a-vpn-do-you-need-one)
-- [How to Secure a Home or Travel Router: 8 Steps](https://technify.space/articles/how-to-secure-home-travel-router)
-- [The 3-2-1 Backup Rule: How to Back Up Your Files and Test the Restore](https://technify.space/articles/backup-3-2-1-rule-cloud-backup-guide)
-- [SPF, DKIM and DMARC Explained: Set Up Email Authentication for Your Domain](https://technify.space/articles/spf-dkim-dmarc-explained-small-business-email)
-- [Entra Connect Health Breach: What Microsoft 365 Admins Should Check](https://technify.space/articles/entra-connect-health-breach-what-admins-should-check)
-- [GL.iNet Router Malware: What Owners Should Do Now](https://technify.space/articles/glinet-goodcloud-router-malware-what-to-do)
+- [Small Business Cybersecurity Checklist: 10 Steps That Matter Most](https://technify.blog/articles/small-business-cybersecurity-checklist)
+- [How to Spot a Phishing Email (and What to Do If You Clicked)](https://technify.blog/articles/how-to-spot-a-phishing-email)
+- [Two-Factor Authentication: How to Set It Up and Which Type to Choose](https://technify.blog/articles/two-factor-authentication-setup-guide)
+- [What Is a Password Manager? How to Choose and Set One Up](https://technify.blog/articles/what-is-a-password-manager-which-to-use)
+- [What Is a VPN and Do You Actually Need One?](https://technify.blog/articles/what-is-a-vpn-do-you-need-one)
+- [How to Secure a Home or Travel Router: 8 Steps](https://technify.blog/articles/how-to-secure-home-travel-router)
+- [The 3-2-1 Backup Rule: How to Back Up Your Files and Test the Restore](https://technify.blog/articles/backup-3-2-1-rule-cloud-backup-guide)
+- [SPF, DKIM and DMARC Explained: Set Up Email Authentication for Your Domain](https://technify.blog/articles/spf-dkim-dmarc-explained-small-business-email)
+- [Entra Connect Health Breach: What Microsoft 365 Admins Should Check](https://technify.blog/articles/entra-connect-health-breach-what-admins-should-check)
+- [GL.iNet Router Malware: What Owners Should Do Now](https://technify.blog/articles/glinet-goodcloud-router-malware-what-to-do)
 
 ### Windows 11 and IT support
-- [How to Speed Up a Slow Windows 11 PC: 8 Fixes That Work](https://technify.space/articles/speed-up-slow-windows-11-pc)
-- [How to Fix "No Internet, Secured" on Windows 11 Wi-Fi](https://technify.space/articles/fix-no-internet-secured-windows-11)
-- [How to Check Whether Windows 11 Is Activated (and What Each Status Means)](https://technify.space/articles/check-windows-11-activation-status)
+- [How to Speed Up a Slow Windows 11 PC: 8 Fixes That Work](https://technify.blog/articles/speed-up-slow-windows-11-pc)
+- [How to Fix "No Internet, Secured" on Windows 11 Wi-Fi](https://technify.blog/articles/fix-no-internet-secured-windows-11)
+- [How to Check Whether Windows 11 Is Activated (and What Each Status Means)](https://technify.blog/articles/check-windows-11-activation-status)
 
 ### Cloud
-- [What Is Cloud Computing? IaaS, PaaS and SaaS Explained](https://technify.space/articles/what-is-cloud-computing-iaas-paas-saas-explained)
-- [How to Reduce Your Cloud Bill: 8 Practical Steps](https://technify.space/articles/reduce-cloud-costs-practical-guide)
+- [What Is Cloud Computing? IaaS, PaaS and SaaS Explained](https://technify.blog/articles/what-is-cloud-computing-iaas-paas-saas-explained)
+- [How to Reduce Your Cloud Bill: 8 Practical Steps](https://technify.blog/articles/reduce-cloud-costs-practical-guide)
 
 ### AI tools
-- [Is It Safe to Use AI Tools at Work? A Privacy Checklist for Small Teams](https://technify.space/articles/ai-tools-privacy-checklist-small-teams)
-- [How to Write Better AI Prompts: 6 Techniques That Work](https://technify.space/articles/write-better-ai-prompts-six-techniques)
-- [How to Keep API Keys Out of Chats and Code](https://technify.space/articles/keep-api-keys-out-of-chats-and-code)
+- [Is It Safe to Use AI Tools at Work? A Privacy Checklist for Small Teams](https://technify.blog/articles/ai-tools-privacy-checklist-small-teams)
+- [How to Write Better AI Prompts: 6 Techniques That Work](https://technify.blog/articles/write-better-ai-prompts-six-techniques)
+- [How to Keep API Keys Out of Chats and Code](https://technify.blog/articles/keep-api-keys-out-of-chats-and-code)
 
 ## Notes
 
