@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Illustration: a cloud with an identity icon, an alert, and a shield with a check mark, for an article about Microsoft Entra breach response">
+  <rect width="1600" height="900" rx="28" fill="#faf7f2" stroke="#e6dfd2" stroke-width="3"/>
+  <text x="90" y="130" font-family="Inter,Arial,Helvetica,sans-serif" font-size="44" font-weight="700" fill="#1f1c18">Identity breach response</text>
+  <text x="90" y="184" font-family="Inter,Arial,Helvetica,sans-serif" font-size="26" fill="#4a443b">What Microsoft 365 admins should check first</text>
+  <g transform="translate(0,120)">
+    <path d="M470 560 a150 150 0 0 1 40 -295 a190 190 0 0 1 340 -60 a140 140 0 0 1 60 355 z" fill="#e9f1fc" stroke="#0b66d6" stroke-width="10"/>
+    <circle cx="650" cy="400" r="58" fill="#ffffff" stroke="#0b66d6" stroke-width="10"/>
+    <circle cx="650" cy="382" r="22" fill="#0b66d6"/>
+    <path d="M612 432 a38 30 0 0 1 76 0 z" fill="#0b66d6"/>
+  </g>
+  <g transform="translate(950,430)">
+    <path d="M0 0 l82 -48 l82 48 l-82 48 z" fill="#fdf3e3" stroke="#b7791f" stroke-width="9" stroke-linejoin="round"/>
+    <rect x="74" y="-24" width="16" height="42" rx="8" fill="#b7791f"/>
+    <circle cx="82" cy="30" r="9" fill="#b7791f"/>
+  </g>
+  <g>
+    <circle cx="1260" cy="560" r="115" fill="#e8f5ef" stroke="#12805c" stroke-width="10"/>
+    <path d="M1196 566 l44 44 l84 -96" fill="none" stroke="#12805c" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+    <text x="420" y="724" font-family="Inter,Arial,Helvetica,sans-serif" font-size="22" fill="#6a6256">Sign-in and audit log review</text>
+    <rect x="420" y="748" width="560" height="26" rx="13" fill="#e6dfd2"/>
+    <rect x="420" y="748" width="380" height="26" rx="13" fill="#0b66d6"/>
+    <rect x="420" y="798" width="560" height="26" rx="13" fill="#e6dfd2"/>
+    <rect x="420" y="798" width="450" height="26" rx="13" fill="#12805c"/>
+  </g>
+  <text x="90" y="842" font-family="Inter,Arial,Helvetica,sans-serif" font-size="20" fill="#6a6256">Illustration by Technify</text>
+</svg>
