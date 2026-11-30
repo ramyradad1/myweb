@@ -143,12 +143,12 @@ export async function generateMetadata(
     category: article.category,
     keywords: [...article.tags, article.category, 'Technify'],
     alternates: {
-      canonical: `https://technify.space/articles/${slug}`,
+      canonical: `https://technify.blog/articles/${slug}`,
     },
     openGraph: {
       title: article.title,
       description: article.metaDescription,
-      url: `https://technify.space/articles/${slug}`,
+      url: `https://technify.blog/articles/${slug}`,
       siteName: 'Technify',
       images: [
         {
@@ -204,19 +204,19 @@ export default async function ArticlePage({ params }: Props) {
     author: {
       '@type': 'Person', // More accurate than Organization for individuals
       name: article.author,
-      ...(article.author === 'Ramy Radad' ? { url: 'https://technify.space/author/ramy-radad', jobTitle: 'IT System Specialist' } : {}),
+      ...(article.author === 'Ramy Radad' ? { url: 'https://technify.blog/author/ramy-radad', jobTitle: 'IT System Specialist' } : {}),
     },
     publisher: {
       '@type': 'Organization',
       name: 'Technify',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://technify.space/favicon.ico'
+        url: 'https://technify.blog/favicon.ico'
       }
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': `https://technify.space/articles/${slug}`
+      '@id': `https://technify.blog/articles/${slug}`
     },
     articleSection: article.category,
     keywords: article.tags.join(', '),
@@ -232,19 +232,19 @@ export default async function ArticlePage({ params }: Props) {
         '@type': 'ListItem',
         'position': 1,
         'name': 'Home',
-        'item': 'https://technify.space'
+        'item': 'https://technify.blog'
       },
       {
         '@type': 'ListItem',
         'position': 2,
         'name': article.category,
-        'item': `https://technify.space/category/${encodeURIComponent(article.category)}`
+        'item': `https://technify.blog/category/${encodeURIComponent(article.category)}`
       },
       {
         '@type': 'ListItem',
         'position': 3,
         'name': article.title,
-        'item': `https://technify.space/articles/${slug}`
+        'item': `https://technify.blog/articles/${slug}`
       }
     ]
   };
