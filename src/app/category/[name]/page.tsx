@@ -21,14 +21,18 @@ type Props = {
 };
 
 // Dynamic Metadata for each category
+const HUB_CATEGORIES = ['Software Guides', 'IT Support', 'Security & Privacy', 'AI Tools', 'News & Analysis'];
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { name } = await params;
   const decodedName = decodeURIComponent(name).replace(/-/g, ' ');
+  const isHub = HUB_CATEGORIES.includes(decodedName);
   return {
     title: `${decodedName} Articles`,
-    description: `Browse all ${decodedName} articles and news on Technify — expert-curated analysis and insights.`,
+    description: `Browse all ${decodedName} articles and news on Technify - expert-curated analysis and insights.`,
+    ...(isHub ? {} : { robots: { index: false, follow: true } }),
     alternates: {
-      canonical: `/category/${name}`,
+      canonical: `/category/${encodeURIComponent(decodedName)}`,
     },
     openGraph: {
       title: `${decodedName} | Technify`,
