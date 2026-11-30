@@ -93,7 +93,7 @@ async function getArticle(slug: string) {
       const readMins = Math.max(1, Math.ceil(htmlContent.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length / 200));
       // Extract a text-only description for meta tags
       const plainTextContent = htmlContent.replace(/<[^>]+>/g, '').trim();
-      const metaDescription = plainTextContent.substring(0, 150) + '...';
+      const metaDescription = (typeof data.metaDescription === 'string' && data.metaDescription.trim().length > 40) ? data.metaDescription.trim() : plainTextContent.replace(/^Short answer:\s*/i, '').substring(0, 155).trim() + '...';
 
       return {
         id: data.slug as string,
