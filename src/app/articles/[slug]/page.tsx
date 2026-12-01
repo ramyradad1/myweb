@@ -150,14 +150,6 @@ export async function generateMetadata(
       description: article.metaDescription,
       url: `https://technify.blog/articles/${slug}`,
       siteName: 'Technify',
-      images: [
-        {
-          url: article.imageUrl,
-          width: 1200,
-          height: 630,
-          alt: article.title,
-        },
-      ],
       locale: 'en_US',
       type: 'article',
       publishedTime: article.isoDate,
@@ -169,7 +161,6 @@ export async function generateMetadata(
       card: 'summary_large_image',
       title: article.title,
       description: article.metaDescription,
-      images: [article.imageUrl],
     },
   };
 }
@@ -289,8 +280,8 @@ export default async function ArticlePage({ params }: Props) {
               <span>{article.author}</span>
             )}
           </div>
-          <span>📅 <RelativeTime iso={article.isoDate} /></span>
-          <span>⏱️ {article.readTime}</span>
+          <span>ð <RelativeTime iso={article.isoDate} /></span>
+          <span>â±ï¸ {article.readTime}</span>
         </div>
       </header>
 
