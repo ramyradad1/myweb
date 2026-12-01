@@ -280,8 +280,8 @@ export default async function ArticlePage({ params }: Props) {
               <span>{article.author}</span>
             )}
           </div>
-          <span>ð <RelativeTime iso={article.isoDate} /></span>
-          <span>â±ï¸ {article.readTime}</span>
+          <span>📅 <RelativeTime iso={article.isoDate} /></span>
+          <span>⏱️ {article.readTime}</span>
         </div>
       </header>
 
