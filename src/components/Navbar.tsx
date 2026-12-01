@@ -17,7 +17,7 @@ export default function Navbar() {
     <header className={styles.navbar}>
       <div className={styles.container}>
         <Link href="/" className={styles.logo}>
-          <span className={styles.logoIcon}>â¡</span>
+          <span className={styles.logoIcon}>⚡</span>
           <span className={styles.logoText}>Technify</span>
         </Link>
         <nav className={styles.navLinks} aria-label="Main">
