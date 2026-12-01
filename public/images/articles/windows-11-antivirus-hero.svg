@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="1200" height="630" fill="#faf7f2"/>
+  <rect x="18" y="18" width="1164" height="594" rx="18" fill="none" stroke="#e6dfd2" stroke-width="3"/>
+  <text x="600" y="95" font-size="34" font-weight="700" fill="#1f1c18" text-anchor="middle">Do You Still Need Antivirus on Windows 11?</text>
+  <text x="600" y="132" font-size="20" fill="#5a544b" text-anchor="middle">What independent lab tests say in late 2026</text>
+  <!-- shield -->
+  <g transform="translate(430,190)">
+    <path d="M170 0 L340 60 L340 190 C340 300 255 375 170 400 C85 375 0 300 0 190 L0 60 Z" fill="#0b66d6"/>
+    <path d="M170 34 L306 82 L306 190 C306 278 240 340 170 364 C100 340 34 278 34 190 L34 82 Z" fill="#0a56b3"/>
+    <path d="M110 195 L155 245 L245 130" fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="600" y="620" font-size="14" fill="#8a8378" text-anchor="middle">Illustration by Technify</text>
+  <g font-size="21" fill="#1f1c18">
+    <rect x="830" y="210" width="310" height="64" rx="12" fill="#ffffff" stroke="#e6dfd2" stroke-width="3"/>
+    <text x="855" y="250">Built in, on by default</text>
+    <rect x="830" y="296" width="310" height="64" rx="12" fill="#ffffff" stroke="#e6dfd2" stroke-width="3"/>
+    <text x="855" y="336">Free with Windows 11</text>
+    <rect x="830" y="382" width="310" height="64" rx="12" fill="#ffffff" stroke="#e6dfd2" stroke-width="3"/>
+    <text x="855" y="422">Top lab scores in 2026</text>
+  </g>
+  <text x="600" y="180" font-size="19" fill="#5a544b" text-anchor="middle"></text>
+</svg>
