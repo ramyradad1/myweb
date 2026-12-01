@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="Inter, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="1200" height="520" fill="#faf7f2"/>
+  <rect x="18" y="18" width="1164" height="484" rx="18" fill="none" stroke="#e6dfd2" stroke-width="3"/>
+  <text x="600" y="70" font-size="30" font-weight="700" fill="#1f1c18" text-anchor="middle">The one-minute decision</text>
+  <g font-size="19">
+    <rect x="70" y="110" width="500" height="80" rx="12" fill="#ffffff" stroke="#e6dfd2" stroke-width="2"/>
+    <text x="95" y="145" fill="#1f1c18" font-weight="700">A few GB of photos and docs?</text>
+    <text x="95" y="175" fill="#12805c" font-weight="700">Free cloud tiers are enough</text>
+    <rect x="630" y="110" width="500" height="80" rx="12" fill="#ffffff" stroke="#e6dfd2" stroke-width="2"/>
+    <text x="655" y="145" fill="#1f1c18" font-weight="700">Big library, tight budget?</text>
+    <text x="655" y="175" fill="#12805c" font-weight="700">Drive for bulk + free cloud for key files</text>
+    <rect x="70" y="220" width="500" height="80" rx="12" fill="#ffffff" stroke="#e6dfd2" stroke-width="2"/>
+    <text x="95" y="255" fill="#1f1c18" font-weight="700">Irreplaceable work or family archive?</text>
+    <text x="95" y="285" fill="#12805c" font-weight="700">Both: drive + paid cloud (3-2-1)</text>
+    <rect x="630" y="220" width="500" height="80" rx="12" fill="#ffffff" stroke="#e6dfd2" stroke-width="2"/>
+    <text x="655" y="255" fill="#1f1c18" font-weight="700">Household of devices?</text>
+    <text x="655" y="285" fill="#12805c" font-weight="700">Family cloud plan + one archive drive</text>
+  </g>
+  <g font-size="17" fill="#1f1c18">
+    <circle cx="90" cy="350" r="6" fill="#c4362f"/>
+    <text x="108" y="356">Never keep the backup drive plugged in (ransomware reaches it)</text>
+    <circle cx="90" cy="395" r="6" fill="#c4362f"/>
+    <text x="108" y="401">Sync is not backup unless it keeps version history</text>
+    <circle cx="90" cy="440" r="6" fill="#c4362f"/>
+    <text x="108" y="446">Test a restore before you trust the backup</text>
+  </g>
+  <text x="1170" y="495" font-size="14" fill="#8a8175" text-anchor="end">Diagram by Technify</text>
+</svg>
