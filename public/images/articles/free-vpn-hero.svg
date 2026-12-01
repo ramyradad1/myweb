@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="1200" height="675" fill="#faf7f2"/>
+  <rect x="18" y="18" width="1164" height="639" rx="18" fill="none" stroke="#e6dfd2" stroke-width="3"/>
+  <text x="600" y="110" font-size="44" font-weight="800" fill="#1f1c18" text-anchor="middle">Free VPN vs Paid VPN</text>
+  <text x="600" y="155" font-size="22" fill="#8a8378" text-anchor="middle">What independent testing found, and which one fits you</text>
+  <!-- free card -->
+  <rect x="90" y="200" width="480" height="330" rx="14" fill="#ffffff" stroke="#e6dfd2" stroke-width="3"/>
+  <rect x="90" y="200" width="480" height="64" rx="14" fill="#b7791f"/>
+  <text x="330" y="242" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">"100% free" VPN apps</text>
+  <g font-size="21" fill="#1f1c18">
+    <text x="125" y="320">88 of the top 100 leaked user data</text>
+    <text x="125" y="365">71 shared data with third parties</text>
+    <text x="125" y="410">11 had encryption failures</text>
+    <text x="125" y="455">38% of 283 apps carried malware (2016)</text>
+  </g>
+  <text x="125" y="505" font-size="15" fill="#8a8378">Top10VPN 2024 tests; CSIRO-led study, IMC 2016</text>
+  <!-- paid card -->
+  <rect x="630" y="200" width="480" height="330" rx="14" fill="#ffffff" stroke="#e6dfd2" stroke-width="3"/>
+  <rect x="630" y="200" width="480" height="64" rx="14" fill="#12805c"/>
+  <text x="870" y="242" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">Reputable paid VPN</text>
+  <g font-size="21" fill="#1f1c18">
+    <text x="665" y="320">Audited no-logs policies</text>
+    <text x="665" y="365">Encryption that survives testing</text>
+    <text x="665" y="410">No data caps or ad SDKs</text>
+    <text x="665" y="455">From ~$2/mo on a 2-year plan</text>
+  </g>
+  <text x="665" y="505" font-size="15" fill="#8a8378">Security.org VPN pricing roundup, 2026</text>
+  <!-- vs badge -->
+  <circle cx="600" cy="365" r="40" fill="#0b66d6"/>
+  <text x="600" y="378" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">VS</text>
+  <text x="600" y="610" font-size="15" fill="#8a8378" text-anchor="middle">technify.blog - Illustration by Technify</text>
+</svg>
