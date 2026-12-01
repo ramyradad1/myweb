@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="Inter, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="1200" height="520" fill="#faf7f2"/>
+  <rect x="18" y="18" width="1164" height="484" rx="18" fill="none" stroke="#e6dfd2" stroke-width="3"/>
+  <text x="600" y="75" font-size="26" font-weight="700" fill="#1f1c18" text-anchor="middle">What a paid VPN actually costs (2026, USD per month)</text>
+  <line x1="360" y1="110" x2="360" y2="430" stroke="#e6dfd2" stroke-width="3"/>
+  <g font-size="20" fill="#1f1c18">
+    <text x="70" y="150" font-weight="700">Reputable free tier</text>
+    <rect x="360" y="126" width="0" height="34" fill="#12805c"/>
+    <text x="375" y="150" fill="#12805c" font-weight="700">$0 - with data caps, fewer servers, or ads</text>
+
+    <text x="70" y="220" font-weight="700">Two-year plan</text>
+    <rect x="360" y="196" width="78" height="34" rx="6" fill="#12805c"/>
+    <text x="450" y="220">~$2/mo - roughly $50 paid upfront</text>
+
+    <text x="70" y="290" font-weight="700">One-year plan</text>
+    <rect x="360" y="266" width="195" height="34" rx="6" fill="#0b66d6"/>
+    <text x="567" y="290">$4-8/mo - about $50-100/year upfront</text>
+
+    <text x="70" y="360" font-weight="700">Month-to-month</text>
+    <rect x="360" y="336" width="355" height="34" rx="6" fill="#b7791f"/>
+    <text x="727" y="360">$10-13/mo - no commitment</text>
+
+    <text x="70" y="430" font-weight="700">Priciest providers</text>
+    <rect x="360" y="406" width="462" height="34" rx="6" fill="#c4362f"/>
+    <text x="834" y="430">up to $15/mo</text>
+  </g>
+  <text x="600" y="480" font-size="14" fill="#8a8378" text-anchor="middle">Source: Security.org VPN pricing roundup, 2026 (scale: $15 = 462px). Diagram by Technify</text>
+</svg>
