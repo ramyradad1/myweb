@@ -17,7 +17,7 @@ export default function Navbar() {
     <header className={styles.navbar}>
       <div className={styles.container}>
         <Link href="/" className={styles.logo}>
-          <span className={styles.logoIcon}>⚡</span>
+          <span className={styles.logoIcon}>â¡</span>
           <span className={styles.logoText}>Technify</span>
         </Link>
         <nav className={styles.navLinks} aria-label="Main">
@@ -30,6 +30,7 @@ export default function Navbar() {
               </Link>
             );
           })}
+          <Link href="/services" className={cls(pathname === '/services')}>Services</Link>
           <Link href="/about" className={cls(pathname === '/about')}>About</Link>
         </nav>
         <form action="/search" method="get" className={styles.search} role="search">
