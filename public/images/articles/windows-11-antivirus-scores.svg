@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="Inter, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="1200" height="520" fill="#faf7f2"/>
+  <rect x="18" y="18" width="1164" height="484" rx="18" fill="none" stroke="#e6dfd2" stroke-width="3"/>
+  <text x="600" y="72" font-size="26" font-weight="700" fill="#1f1c18" text-anchor="middle">Microsoft Defender, AV-TEST September-October 2026</text>
+  <!-- three score cards -->
+  <g>
+    <rect x="60" y="110" width="340" height="220" rx="14" fill="#ffffff" stroke="#e6dfd2" stroke-width="3"/>
+    <rect x="60" y="110" width="340" height="56" rx="14" fill="#0b66d6"/>
+    <text x="90" y="147" font-size="22" font-weight="700" fill="#ffffff">Protection</text>
+    <text x="230" y="245" font-size="52" font-weight="700" fill="#12805c" text-anchor="middle">6.0 / 6.0</text>
+    <text x="230" y="290" font-size="18" fill="#1f1c18" text-anchor="middle">100% widespread malware</text>
+    <text x="230" y="316" font-size="18" fill="#1f1c18" text-anchor="middle">99.5-100% 0-day blocking</text>
+  </g>
+  <g>
+    <rect x="430" y="110" width="340" height="220" rx="14" fill="#ffffff" stroke="#e6dfd2" stroke-width="3"/>
+    <rect x="430" y="110" width="340" height="56" rx="14" fill="#0b66d6"/>
+    <text x="460" y="147" font-size="22" font-weight="700" fill="#ffffff">Performance</text>
+    <text x="600" y="245" font-size="52" font-weight="700" fill="#12805c" text-anchor="middle">6.0 / 6.0</text>
+    <text x="600" y="290" font-size="18" fill="#1f1c18" text-anchor="middle">1-2% file-copy slowdown</text>
+    <text x="600" y="316" font-size="18" fill="#1f1c18" text-anchor="middle">single-digit everyday impact</text>
+  </g>
+  <g>
+    <rect x="800" y="110" width="340" height="220" rx="14" fill="#ffffff" stroke="#e6dfd2" stroke-width="3"/>
+    <rect x="800" y="110" width="340" height="56" rx="14" fill="#0b66d6"/>
+    <text x="830" y="147" font-size="22" font-weight="700" fill="#ffffff">Usability</text>
+    <text x="970" y="245" font-size="52" font-weight="700" fill="#12805c" text-anchor="middle">6.0 / 6.0</text>
+    <text x="970" y="290" font-size="18" fill="#1f1c18" text-anchor="middle">2 false detections</text>
+    <text x="970" y="316" font-size="18" fill="#1f1c18" text-anchor="middle">in 1,000,112 samples</text>
+  </g>
+  <!-- total bar -->
+  <rect x="60" y="370" width="1080" height="80" rx="14" fill="#12805c"/>
+  <text x="600" y="408" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">Total: 18 / 18</text>
+  <text x="600" y="438" font-size="19" fill="#ffffff" text-anchor="middle">TOP PRODUCT band (17.5+) alongside Bitdefender, Kaspersky, Norton and McAfee</text>
+  <text x="600" y="486" font-size="14" fill="#8a8378" text-anchor="middle">Source: AV-TEST certification report 261516, Windows 11, Sep-Oct 2026. Diagram by Technify</text>
+</svg>
