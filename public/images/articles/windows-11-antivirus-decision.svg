@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="Inter, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="1200" height="520" fill="#faf7f2"/>
+  <rect x="18" y="18" width="1164" height="484" rx="18" fill="none" stroke="#e6dfd2" stroke-width="3"/>
+  <text x="600" y="72" font-size="26" font-weight="700" fill="#1f1c18" text-anchor="middle">Defender or paid suite? The one-minute decision</text>
+  <g font-size="20" fill="#1f1c18">
+    <rect x="60" y="110" width="560" height="60" rx="12" fill="#ffffff" stroke="#e6dfd2" stroke-width="3"/>
+    <text x="85" y="147">One personal PC, defaults and updates on</text>
+    <rect x="660" y="110" width="480" height="60" rx="12" fill="#12805c"/>
+    <text x="685" y="147" fill="#ffffff" font-weight="700">Defender is enough - pay nothing</text>
+
+    <rect x="60" y="190" width="560" height="60" rx="12" fill="#ffffff" stroke="#e6dfd2" stroke-width="3"/>
+    <text x="85" y="227">Kids' devices, need parental controls</text>
+    <rect x="660" y="190" width="480" height="60" rx="12" fill="#b7791f"/>
+    <text x="685" y="227" fill="#ffffff" font-weight="700">Paid family suite (for the bundle)</text>
+
+    <rect x="60" y="270" width="560" height="60" rx="12" fill="#ffffff" stroke="#e6dfd2" stroke-width="3"/>
+    <text x="85" y="307">Want identity monitoring or bundled VPN</text>
+    <rect x="660" y="270" width="480" height="60" rx="12" fill="#b7791f"/>
+    <text x="685" y="307" fill="#ffffff" font-weight="700">Paid suite earns its price</text>
+
+    <rect x="60" y="350" width="560" height="60" rx="12" fill="#ffffff" stroke="#e6dfd2" stroke-width="3"/>
+    <text x="85" y="387">5+ devices across Windows, Mac, phones</text>
+    <rect x="660" y="350" width="480" height="60" rx="12" fill="#b7791f"/>
+    <text x="685" y="387" fill="#ffffff" font-weight="700">Multi-device suite simplifies life</text>
+
+    <rect x="60" y="430" width="560" height="60" rx="12" fill="#ffffff" stroke="#e6dfd2" stroke-width="3"/>
+    <text x="85" y="467">Work laptops or a small team</text>
+    <rect x="660" y="430" width="480" height="60" rx="12" fill="#c4362f"/>
+    <text x="685" y="467" fill="#ffffff" font-weight="700">Business-grade, centrally managed</text>
+  </g>
+</svg>
