@@ -10,6 +10,7 @@ import { marked } from 'marked';
 import RelativeTime from '@/components/RelativeTime';
 import ArticleCard from '@/components/ArticleCard';
 import AuthorBox from '@/components/AuthorBox';
+import ViewCounter from '@/components/ViewCounter';
 
 // Define the expected params for Next.js App Router
 type Props = {
@@ -282,6 +283,7 @@ export default async function ArticlePage({ params }: Props) {
           </div>
           <span>📅 <RelativeTime iso={article.isoDate} /></span>
           <span>⏱️ {article.readTime}</span>
+          <ViewCounter slug={article.id} />
         </div>
       </header>
 
@@ -348,3 +350,4 @@ export default async function ArticlePage({ params }: Props) {
     </article>
   );
 }
+
