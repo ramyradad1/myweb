@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="Inter, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="1200" height="520" fill="#faf7f2"/>
+  <rect x="18" y="18" width="1164" height="484" rx="18" fill="none" stroke="#e6dfd2" stroke-width="3"/>
+  <text x="600" y="75" font-size="26" font-weight="700" fill="#1f1c18" text-anchor="middle">Leave it on, or turn it off for now?</text>
+  <rect x="70" y="110" width="500" height="340" rx="14" fill="#ffffff" stroke="#e6dfd2" stroke-width="3"/>
+  <rect x="70" y="110" width="500" height="56" rx="14" fill="#12805c"/>
+  <text x="320" y="147" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">Leave it on and try it</text>
+  <g font-size="19" fill="#1f1c18"><text x="95" y="215">You handle many "can't connect" tickets</text><text x="95" y="265">Your data rules allow a preview service</text><text x="95" y="315">that uses an OpenAI model</text><text x="95" y="365">You verify every answer before acting</text></g>
+  <rect x="630" y="110" width="500" height="340" rx="14" fill="#ffffff" stroke="#e6dfd2" stroke-width="3"/>
+  <rect x="630" y="110" width="500" height="56" rx="14" fill="#c4362f"/>
+  <text x="880" y="147" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">Turn it off for now</text>
+  <g font-size="19" fill="#1f1c18"><text x="655" y="215">You need exportable audit records first</text><text x="655" y="265">You need a contractual EU Data Boundary</text><text x="655" y="315">Admins might act on answers unchecked</text></g>
+  <text x="600" y="485" font-size="14" fill="#8a8378" text-anchor="middle">Sources: Microsoft Learn; Jan Mulder, Wolkenman.nl (Nov 30, 2026)</text>
+</svg>
