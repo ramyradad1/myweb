@@ -19,8 +19,9 @@ interface Article {
 export const revalidate = 60;
 
 export const metadata: Metadata = {
-  title: 'Technify | Software, IT Support and Security Guides',
-  description: 'Practical, original guides on software, IT support and security, plus tech and AI news.',
+  title: 'Technify | Practical Software, IT Support and Security Guides',
+  alternates: { canonical: 'https://technify.blog' },
+  description: 'Technify is an independent tech blog with original guides on Windows, software, IT support and online security, by Ramy Radad, IT System Specialist.',
   openGraph: {
     title: 'Technify | Practical Tech Guides',
     description: 'Original guides on software, IT support and security.',
@@ -110,7 +111,7 @@ export default async function Home() {
           Fix it right, with <span className={styles.titleHighlight}>Technify</span>
         </h1>
         <p className={styles.heroCompactSub}>
-          Plain-language guides for Windows, email, networks and online security.
+          Technify is an independent tech blog: plain-language guides for Windows, email, networks and online security.
         </p>
       </section>
 
@@ -168,3 +169,4 @@ export default async function Home() {
     </>
   );
 }
+
