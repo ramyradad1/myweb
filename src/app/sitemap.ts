@@ -83,7 +83,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   });
 
   // 4. Dynamic Categories (Extract unique categories from articles)
-  const uniqueCategories = Array.from(new Set(articles.map(a => a.category).filter((cat): cat is string => Boolean(cat))));
+  // Only indexable hub categories belong in the sitemap (other category pages are noindex)
+  const HUB_CATEGORIES = ['Software Guides', 'IT Support', 'Security & Privacy', 'AI Tools', 'News & Analysis'];
+  const uniqueCategories = Array.from(new Set(articles.map(a => a.category).filter((cat): cat is string => Boolean(cat) && HUB_CATEGORIES.includes(cat as string))));
 
   const categoryRoutes: MetadataRoute.Sitemap = uniqueCategories.map((cat) => ({
     url: `${baseUrl}/category/${encodeURIComponent(cat)}`,
