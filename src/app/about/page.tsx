@@ -3,7 +3,7 @@ import Link from 'next/link';
 import styles from './page.module.css';
 
 export const metadata: Metadata = {
-  title: 'About Technify',
+  title: 'About us, the author and editorial standards',
   description: 'Technify publishes practical guides on software, IT support and security, and tech news with named sources.',
   alternates: { canonical: 'https://technify.blog/about' },
 };
@@ -49,3 +49,4 @@ export default function AboutPage() {
     </div>
   );
 }
+
