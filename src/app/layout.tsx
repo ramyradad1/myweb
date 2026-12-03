@@ -64,6 +64,7 @@ export default function RootLayout({
         alternateName: ['Technify Blog', 'technify.blog'],
         url: 'https://technify.blog',
         description: 'Technify publishes original guides on software, IT support and security.',
+        sameAs: ['https://x.com/CtrlAl_tLOL'],
       },
       {
     '@type': 'WebSite',
