@@ -116,8 +116,8 @@ export default async function Home() {
           <h2 className={styles.sectionTitle}>Latest guides</h2>
         </div>
         <div className={styles.grid}>
-          {latestArticles.map((article) => (
-            <ArticleCard key={article.id} {...article} />
+          {latestArticles.map((article, i) => (
+            <ArticleCard key={article.id} {...article} priority={i < 2} />
           ))}
         </div>
         <div className={styles.centerBtn}>
