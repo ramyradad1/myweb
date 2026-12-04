@@ -18,8 +18,12 @@ CREATE TABLE IF NOT EXISTS public.articles (
     status TEXT DEFAULT 'draft',
     blocks JSONB,
     "createdAt" TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
-    "publishedAt" TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+    "publishedAt" TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+    "updatedAt" TIMESTAMP WITH TIME ZONE
 );
+
+-- Existing databases: add the modified-date column without touching rows.
+ALTER TABLE public.articles ADD COLUMN IF NOT EXISTS "updatedAt" TIMESTAMP WITH TIME ZONE;
 
 -- 2. Create bot_config table (single row configuration)
 CREATE TABLE IF NOT EXISTS public.bot_config (

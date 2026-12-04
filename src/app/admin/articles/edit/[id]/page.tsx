@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import { useRouter, useParams } from 'next/navigation';
 import Link from 'next/link';
 import { supabase } from '../../../../../lib/supabase';
+import { writeArticle } from '../../../../../lib/article-write';
 import styles from '../../../admin.module.css';
 
 export default function EditArticle() {
@@ -61,7 +62,7 @@ export default function EditArticle() {
     setIsSubmitting(true);
     
     try {
-      const { error } = await supabase.from('articles').update({
+      await writeArticle('update', articleId, {
         title: formData.title,
         slug: formData.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)+/g, ''),
         metaDescription: formData.metaDescription || formData.title,
@@ -70,9 +71,7 @@ export default function EditArticle() {
         author: formData.author,
         heroImage: formData.imageUrl,
         status: formData.status
-      }).eq('id', articleId);
-      
-      if (error) throw error;
+      });
       router.push('/admin/articles');
     } catch (error) {
       console.error("Error updating article:", error);

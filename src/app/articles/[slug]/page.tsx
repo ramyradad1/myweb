@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import { notFound } from 'next/navigation';
+import { notFound, permanentRedirect } from 'next/navigation';
 import styles from './page.module.css';
 import { supabase } from '@/lib/supabase';
 import ArticleReactions from '@/components/reactions/ArticleReactions';
@@ -11,6 +11,10 @@ import RelativeTime from '@/components/RelativeTime';
 import ArticleCard from '@/components/ArticleCard';
 import AuthorBox from '@/components/AuthorBox';
 import ViewCounter from '@/components/ViewCounter';
+import { articleDates, sameUtcDay } from '@/lib/article-dates';
+import { prepareArticleHtml } from '@/lib/article-html';
+import { categoryPath } from '@/lib/categories';
+import { absoluteUrl, articleOgImageUrl, isRasterImage, ogImage, SITE_ORIGIN } from '@/lib/seo';
 
 // Define the expected params for Next.js App Router
 type Props = {
@@ -48,7 +52,18 @@ async function getArticle(slug: string) {
         ? pubDate.toLocaleString('en-US', { year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit' })
         : 'Recent';
         
-      const isoStr = pubDate ? pubDate.toISOString() : new Date().toISOString();
+      const dates = articleDates(data as Record<string, unknown>);
+      const isoStr = dates.published.toISOString();
+      const modifiedIso = dates.modified.toISOString();
+      const canonicalSlug = (data.slug as string) || slug;
+      const ogImageUrl = articleOgImageUrl(canonicalSlug);
+      const hero = (typeof data.heroImage === 'string' && data.heroImage.trim())
+        ? data.heroImage.trim()
+        : (typeof data.imageUrl === 'string' ? data.imageUrl.trim() : '');
+      const heroAbsolute = hero ? absoluteUrl(hero) : '';
+      const schemaImages = isRasterImage(heroAbsolute) && heroAbsolute !== ogImageUrl
+        ? [heroAbsolute, ogImageUrl]
+        : [ogImageUrl];
 
       let htmlContent = '';
       if (data.content && typeof data.content === 'string' && data.content.trim().length > 0) {
@@ -70,7 +85,9 @@ async function getArticle(slug: string) {
       }
 
       const toc: { id: string; text: string }[] = [];
-      htmlContent = htmlContent.replace(/<h2>([\s\S]*?)<\/h2>/g, (_m: string, inner: string) => {
+      htmlContent = prepareArticleHtml(htmlContent, data.title || 'Technify article image');
+      htmlContent = htmlContent.replace(/<h2(\s[^>]*)?>([\s\S]*?)<\/h2>/g, (full: string, attrs: string | undefined, inner: string) => {
+        if (attrs && /\sid\s*=/.test(attrs)) return full;
         const text = inner.replace(/<[^>]+>/g, '').trim();
         const id = text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60) || `s${toc.length + 1}`;
         toc.push({ id, text });
@@ -91,7 +108,6 @@ async function getArticle(slug: string) {
       }
 
       const { data: likeCount } = await supabase.rpc('article_like_count', { p_slug: data.slug });
-      const contentLength = htmlContent.length;
       const readMins = Math.max(1, Math.ceil(htmlContent.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length / 200));
       // Extract a text-only description for meta tags
       const plainTextContent = htmlContent.replace(/<[^>]+>/g, '').trim();
@@ -111,6 +127,11 @@ async function getArticle(slug: string) {
         toc,
         faq,
         isoDate: isoStr,
+        modifiedIso,
+        showUpdated: !sameUtcDay(dates.published, dates.modified),
+        canonicalSlug,
+        ogImageUrl,
+        schemaImages,
         wordCount: plainTextContent.split(/\s+/).length,
         reaction_like: Number(likeCount) || 0
       };
@@ -137,6 +158,8 @@ export async function generateMetadata(
     };
   }
 
+  const canonical = `${SITE_ORIGIN}/articles/${article.canonicalSlug}`;
+  const image = ogImage(article.ogImageUrl, article.title);
   return {
     title: article.title,
     description: article.metaDescription,
@@ -144,24 +167,26 @@ export async function generateMetadata(
     category: article.category,
     keywords: [...article.tags, article.category, 'Technify'],
     alternates: {
-      canonical: `https://technify.blog/articles/${slug}`,
+      canonical,
     },
     openGraph: {
       title: article.title,
       description: article.metaDescription,
-      url: `https://technify.blog/articles/${slug}`,
+      url: canonical,
       siteName: 'Technify',
       locale: 'en_US',
       type: 'article',
       publishedTime: article.isoDate,
-      modifiedTime: article.isoDate, // Update this if you add an updated_at field
+      modifiedTime: article.modifiedIso,
       authors: [article.author],
-      tags: article.tags
+      tags: article.tags,
+      images: [image],
     },
     twitter: {
       card: 'summary_large_image',
       title: article.title,
       description: article.metaDescription,
+      images: [image.url],
     },
   };
 }
@@ -173,6 +198,10 @@ export default async function ArticlePage({ params }: Props) {
 
   if (!article) {
     notFound();
+  }
+
+  if (slug !== article.canonicalSlug) {
+    permanentRedirect(`/articles/${article.canonicalSlug}`);
   }
 
   const { data: relRows } = await supabase
@@ -190,9 +219,9 @@ export default async function ArticlePage({ params }: Props) {
     '@type': 'Article',
     headline: article.title,
     description: article.metaDescription,
-    image: [article.imageUrl],
+    image: article.schemaImages,
     datePublished: article.isoDate,
-    dateModified: article.isoDate, // Update if you have modified date
+    dateModified: article.modifiedIso,
     author: {
       '@type': 'Person', // More accurate than Organization for individuals
       name: article.author,
@@ -230,13 +259,13 @@ export default async function ArticlePage({ params }: Props) {
         '@type': 'ListItem',
         'position': 2,
         'name': article.category,
-        'item': `https://technify.blog/category/${encodeURIComponent(article.category)}`
+        'item': `${SITE_ORIGIN}${categoryPath(article.category)}`
       },
       {
         '@type': 'ListItem',
         'position': 3,
         'name': article.title,
-        'item': `https://technify.blog/articles/${slug}`
+        'item': `${SITE_ORIGIN}/articles/${article.canonicalSlug}`
       }
     ]
   };
@@ -269,7 +298,7 @@ export default async function ArticlePage({ params }: Props) {
       />
       
       <header className={styles.articleHeader}>
-        <div className={styles.categoryBadge}>{article.category}</div>
+        <Link href={categoryPath(article.category)} className={styles.categoryBadge}>{article.category}</Link>
         <h1 className={styles.title}>{article.title}</h1>
         
         <div className={styles.metaInfo}>
@@ -282,6 +311,9 @@ export default async function ArticlePage({ params }: Props) {
             )}
           </div>
           <span>📅 <RelativeTime iso={article.isoDate} /></span>
+          {article.showUpdated && (
+            <span>Updated <RelativeTime iso={article.modifiedIso} /></span>
+          )}
           <span>⏱️ {article.readTime}</span>
           <ViewCounter slug={article.id} />
         </div>
@@ -310,7 +342,7 @@ export default async function ArticlePage({ params }: Props) {
         {article.tags.map((tag: string) => (
           <Link 
             key={tag} 
-            href={`/category/${encodeURIComponent(tag.toLowerCase())}`} 
+            href={categoryPath(tag)} 
             className={styles.tag}
           >
             {tag}

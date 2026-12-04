@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
-import { supabase } from '../../../../lib/supabase';
+import { writeArticle } from '../../../../lib/article-write';
 import styles from '../../admin.module.css';
 
 export default function NewArticle() {
@@ -23,7 +23,7 @@ export default function NewArticle() {
     setIsSubmitting(true);
     
     try {
-      const { error } = await supabase.from('articles').insert({
+      await writeArticle('insert', null, {
         title: formData.title,
         slug: formData.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)+/g, ''),
         metaDescription: formData.metaDescription || formData.title,
@@ -36,7 +36,6 @@ export default function NewArticle() {
         views: 0,
         status: 'published',
       });
-      if (error) throw error;
       router.push('/admin/articles');
     } catch (error) {
       console.error("Error adding article:", error);

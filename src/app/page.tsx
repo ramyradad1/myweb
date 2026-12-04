@@ -3,6 +3,8 @@ import Link from 'next/link';
 import styles from './page.module.css';
 import ArticleCard from '@/components/ArticleCard';
 import { supabase } from '@/lib/supabase';
+import { categoryPath } from '@/lib/categories';
+import { ogImage, SITE_ORIGIN, siteOgImageUrl } from '@/lib/seo';
 
 interface Article {
   id: string;
@@ -18,23 +20,18 @@ interface Article {
 // Revalidate every 60 seconds so Google always sees fresh content
 export const revalidate = 60;
 
+const homeImage = ogImage(siteOgImageUrl(), 'Technify, practical software, IT support and security guides');
+
 export const metadata: Metadata = {
-  title: 'Technify | Practical Software, IT Support and Security Guides',
-  alternates: { canonical: 'https://technify.blog' },
+  title: { absolute: 'Technify | Practical Software, IT Support and Security Guides' },
+  alternates: { canonical: SITE_ORIGIN },
   description: 'Technify is an independent tech blog with original guides on Windows, software, IT support and online security, by Ramy Radad, IT System Specialist.',
   openGraph: {
     title: 'Technify | Practical Tech Guides',
     description: 'Original guides on software, IT support and security.',
-    url: 'https://technify.blog',
+    url: SITE_ORIGIN,
     siteName: 'Technify',
-    images: [
-      {
-        url: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1200&h=630&q=80',
-        width: 1200,
-        height: 630,
-        alt: 'Technify Editorial',
-      },
-    ],
+    images: [homeImage],
     locale: 'en_US',
     type: 'website',
   },
@@ -42,7 +39,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Technify | Practical Tech Guides',
     description: 'Original guides on software, IT support and security.',
-    images: ['https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1200&h=630&q=80'],
+    images: [homeImage.url],
   },
 };
 
@@ -93,9 +90,9 @@ export default async function Home() {
     '@type': 'SiteNavigationElement',
     'hasPart': [
       { '@type': 'WebPage', 'name': 'Articles', 'url': 'https://technify.blog/articles' },
-      { '@type': 'WebPage', 'name': 'Security & Privacy', 'url': 'https://technify.blog/category/Security%20%26%20Privacy' },
-      { '@type': 'WebPage', 'name': 'IT Support', 'url': 'https://technify.blog/category/IT%20Support' },
-      { '@type': 'WebPage', 'name': 'Software', 'url': 'https://technify.blog/category/Software' },
+      { '@type': 'WebPage', 'name': 'Security & Privacy', 'url': `${SITE_ORIGIN}${categoryPath('Security & Privacy')}` },
+      { '@type': 'WebPage', 'name': 'IT Support', 'url': `${SITE_ORIGIN}${categoryPath('IT Support')}` },
+      { '@type': 'WebPage', 'name': 'Software', 'url': `${SITE_ORIGIN}${categoryPath('Software')}` },
       { '@type': 'WebPage', 'name': 'About Us', 'url': 'https://technify.blog/about' }
     ]
   };

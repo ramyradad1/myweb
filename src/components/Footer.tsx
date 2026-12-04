@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import styles from './Footer.module.css';
 import NewsletterForm from './NewsletterForm';
+import { categoryPath } from '@/lib/categories';
 
 export default function Footer() {
   return (
@@ -33,11 +34,11 @@ export default function Footer() {
           <div>
             <h4 className={styles.columnTitle}>Categories</h4>
             <ul className={styles.linkList}>
-              <li><Link href="/category/IT%20Support">IT Support</Link></li>
-              <li><Link href="/category/Security%20%26%20Privacy">Security &amp; Privacy</Link></li>
-              <li><Link href="/category/Software">Software</Link></li>
-              <li><Link href="/category/Cloud">Cloud</Link></li>
-              <li><Link href="/category/AI%20Tools">AI Tools</Link></li>
+              <li><Link href={categoryPath('IT Support')}>IT Support</Link></li>
+              <li><Link href={categoryPath('Security & Privacy')}>Security &amp; Privacy</Link></li>
+              <li><Link href={categoryPath('Software')}>Software</Link></li>
+              <li><Link href={categoryPath('Cloud')}>Cloud</Link></li>
+              <li><Link href={categoryPath('AI Tools')}>AI Tools</Link></li>
               <li><Link href="/privacy">Privacy Policy</Link></li>
               <li><Link href="/terms">Terms</Link></li>
               <li><Link href="/affiliate-disclosure">Affiliate Disclosure</Link></li>
