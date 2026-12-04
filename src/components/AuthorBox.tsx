@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { isRamyRadad } from '@/lib/seo';
 
 export default function AuthorBox({ authorName }: { authorName: string }) {
   return (
@@ -13,7 +14,7 @@ export default function AuthorBox({ authorName }: { authorName: string }) {
       }}
     >
       <strong>
-        {authorName === 'Ramy Radad' ? (
+        {isRamyRadad(authorName) ? (
           <>By <Link href="/author/ramy-radad">Ramy Radad</Link>, IT System Specialist.</>
         ) : (
           <>By {authorName}.</>

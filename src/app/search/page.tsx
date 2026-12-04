@@ -5,6 +5,7 @@ import { supabase } from '@/lib/supabase';
 export const metadata: Metadata = {
   title: 'Search',
   robots: { index: false, follow: true },
+  alternates: { canonical: 'https://technify.blog/search' },
 };
 
 type Props = { searchParams: Promise<{ q?: string }> };

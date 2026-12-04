@@ -1,8 +1,20 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import { notFound } from 'next/navigation';
+import { notFound, permanentRedirect } from 'next/navigation';
 import styles from './page.module.css';
 import { supabase } from '@/lib/supabase';
+import { categoryPath } from '@/lib/categories';
+import {
+  absoluteUrl,
+  articleOgImage,
+  articleTimestamps,
+  isPublicArticleStatus,
+  isRamyRadad,
+  metadataAuthors,
+  personAuthor,
+  PUBLISHER_LOGO,
+  SITE_URL,
+} from '@/lib/seo';
 import ArticleReactions from '@/components/reactions/ArticleReactions';
 import CommentSection from '@/components/comments/CommentSection';
 import CopyableArticleBody from '@/components/CopyableArticleBody';
@@ -43,12 +55,12 @@ async function getArticle(slug: string) {
 
     if (rows && rows.length > 0) {
       const data = rows[0];
-      const pubDate = data.publishedAt ? new Date(data.publishedAt as string) : null;
-      const dateStr = pubDate
-        ? pubDate.toLocaleString('en-US', { year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit' })
-        : 'Recent';
-        
-      const isoStr = pubDate ? pubDate.toISOString() : new Date().toISOString();
+      if (!isPublicArticleStatus(data.status)) return null;
+      const dates = articleTimestamps(data as Record<string, unknown>);
+      const pubDate = new Date(dates.published);
+      const dateStr = Number.isNaN(pubDate.getTime())
+        ? 'Recent'
+        : pubDate.toLocaleString('en-US', { year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit' });
 
       let htmlContent = '';
       if (data.content && typeof data.content === 'string' && data.content.trim().length > 0) {
@@ -60,7 +72,8 @@ async function getArticle(slug: string) {
           } else if (block.type === 'paragraph') {
             htmlContent += `<p>${block.content}</p>`;
           } else if (block.type === 'image') {
-            htmlContent += `<figure><img src="${block.url}" alt="${block.alt || ''}" style="max-width:100%;border-radius:8px;margin:1rem 0" />${block.caption ? `<figcaption>${block.caption}</figcaption>` : ''}</figure>`;
+            const alt = String(block.alt || data.title || 'Article image').replace(/"/g, '&quot;');
+            htmlContent += `<figure><img src="${block.url}" alt="${alt}" style="max-width:100%;border-radius:8px;margin:1rem 0" />${block.caption ? `<figcaption>${block.caption}</figcaption>` : ''}</figure>`;
           } else if (block.type === 'list') {
             htmlContent += `<ul>${(block.items || []).map((item: string) => `<li>${item}</li>`).join('')}</ul>`;
           } else if (block.type === 'blockquote') {
@@ -91,7 +104,6 @@ async function getArticle(slug: string) {
       }
 
       const { data: likeCount } = await supabase.rpc('article_like_count', { p_slug: data.slug });
-      const contentLength = htmlContent.length;
       const readMins = Math.max(1, Math.ceil(htmlContent.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length / 200));
       // Extract a text-only description for meta tags
       const plainTextContent = htmlContent.replace(/<[^>]+>/g, '').trim();
@@ -110,7 +122,8 @@ async function getArticle(slug: string) {
         tags: data.tags || [data.category || 'Technology'],
         toc,
         faq,
-        isoDate: isoStr,
+        isoDate: dates.published,
+        modifiedIso: dates.modified,
         wordCount: plainTextContent.split(/\s+/).length,
         reaction_like: Number(likeCount) || 0
       };
@@ -133,35 +146,43 @@ export async function generateMetadata(
   if (!article) {
     return {
       title: 'Article Not Found',
-      description: 'The requested article could not be found.'
+      description: 'The requested article could not be found.',
+      robots: { index: false, follow: false },
     };
   }
+
+  if (article.id !== slug) permanentRedirect(`/articles/${article.id}`);
+
+  const canonical = `${SITE_URL}/articles/${article.id}`;
+  const ogImage = articleOgImage(article.id, article.modifiedIso, article.title);
 
   return {
     title: article.title,
     description: article.metaDescription,
-    authors: [{ name: article.author }],
+    authors: metadataAuthors(article.author),
     category: article.category,
     keywords: [...article.tags, article.category, 'Technify'],
     alternates: {
-      canonical: `https://technify.blog/articles/${slug}`,
+      canonical,
     },
     openGraph: {
       title: article.title,
       description: article.metaDescription,
-      url: `https://technify.blog/articles/${slug}`,
+      url: canonical,
       siteName: 'Technify',
       locale: 'en_US',
       type: 'article',
       publishedTime: article.isoDate,
-      modifiedTime: article.isoDate, // Update this if you add an updated_at field
-      authors: [article.author],
-      tags: article.tags
+      modifiedTime: article.modifiedIso,
+      authors: [personAuthor(article.author).name],
+      tags: article.tags,
+      images: [ogImage],
     },
     twitter: {
       card: 'summary_large_image',
       title: article.title,
       description: article.metaDescription,
+      images: [ogImage.url],
     },
   };
 }
@@ -174,6 +195,13 @@ export default async function ArticlePage({ params }: Props) {
   if (!article) {
     notFound();
   }
+
+  if (article.id !== slug) permanentRedirect(`/articles/${article.id}`);
+
+  const canonical = `${SITE_URL}/articles/${article.id}`;
+  const heroImage = absoluteUrl(article.imageUrl);
+  const ogImage = articleOgImage(article.id, article.modifiedIso, article.title);
+  const schemaImages = heroImage === ogImage.url ? [heroImage] : [heroImage, ogImage.url];
 
   const { data: relRows } = await supabase
     .from('articles')
@@ -190,25 +218,19 @@ export default async function ArticlePage({ params }: Props) {
     '@type': 'Article',
     headline: article.title,
     description: article.metaDescription,
-    image: [article.imageUrl],
+    image: schemaImages,
     datePublished: article.isoDate,
-    dateModified: article.isoDate, // Update if you have modified date
-    author: {
-      '@type': 'Person', // More accurate than Organization for individuals
-      name: article.author,
-      ...(article.author === 'Ramy Radad' ? { url: 'https://technify.blog/author/ramy-radad', jobTitle: 'IT System Specialist' } : {}),
-    },
+    dateModified: article.modifiedIso,
+    author: personAuthor(article.author),
     publisher: {
       '@type': 'Organization',
       name: 'Technify',
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://technify.blog/favicon.ico'
-      }
+      url: SITE_URL,
+      logo: PUBLISHER_LOGO,
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': `https://technify.blog/articles/${slug}`
+      '@id': canonical,
     },
     articleSection: article.category,
     keywords: article.tags.join(', '),
@@ -230,13 +252,13 @@ export default async function ArticlePage({ params }: Props) {
         '@type': 'ListItem',
         'position': 2,
         'name': article.category,
-        'item': `https://technify.blog/category/${encodeURIComponent(article.category)}`
+        'item': `${SITE_URL}${categoryPath(article.category)}`
       },
       {
         '@type': 'ListItem',
         'position': 3,
         'name': article.title,
-        'item': `https://technify.blog/articles/${slug}`
+        'item': canonical
       }
     ]
   };
@@ -269,19 +291,22 @@ export default async function ArticlePage({ params }: Props) {
       />
       
       <header className={styles.articleHeader}>
-        <div className={styles.categoryBadge}>{article.category}</div>
+        <Link href={categoryPath(article.category)} className={styles.categoryBadge}>{article.category}</Link>
         <h1 className={styles.title}>{article.title}</h1>
         
         <div className={styles.metaInfo}>
           <div className={styles.authorInfo}>
             <div className={styles.authorAvatar}></div>
-            {article.author === 'Ramy Radad' ? (
+            {isRamyRadad(article.author) ? (
               <Link href="/author/ramy-radad">Ramy Radad, IT System Specialist</Link>
             ) : (
               <span>{article.author}</span>
             )}
           </div>
           <span>📅 <RelativeTime iso={article.isoDate} /></span>
+          {article.modifiedIso !== article.isoDate && (
+            <span>Updated <RelativeTime iso={article.modifiedIso} /></span>
+          )}
           <span>⏱️ {article.readTime}</span>
           <ViewCounter slug={article.id} />
         </div>
@@ -310,7 +335,7 @@ export default async function ArticlePage({ params }: Props) {
         {article.tags.map((tag: string) => (
           <Link 
             key={tag} 
-            href={`/category/${encodeURIComponent(tag.toLowerCase())}`} 
+            href={categoryPath(tag)} 
             className={styles.tag}
           >
             {tag}

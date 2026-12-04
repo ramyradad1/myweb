@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import styles from './Navbar.module.css';
 import ThemeToggle from './ThemeToggle';
+import { categoryPath } from '@/lib/categories';
 
 const CATEGORIES = ['Security & Privacy', 'IT Support', 'Software', 'Cloud', 'AI Tools'];
 
@@ -23,7 +24,7 @@ export default function Navbar() {
         <nav className={styles.navLinks} aria-label="Main">
           <Link href="/articles" className={cls(pathname === '/articles')}>All guides</Link>
           {CATEGORIES.map((c) => {
-            const href = `/category/${encodeURIComponent(c)}`;
+            const href = categoryPath(c);
             return (
               <Link key={c} href={href} className={cls(pathname === href)}>
                 {c}

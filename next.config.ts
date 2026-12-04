@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { legacyCategoryRedirects } from "./src/lib/categories";
 
 const nextConfig: NextConfig = {
   devIndicators: false,
@@ -29,6 +30,17 @@ const nextConfig: NextConfig = {
         destination: 'https://technify.blog/:path*',
         permanent: true,
       },
+      // If an HTTP request reaches the app, send it to HTTPS.
+      // Vercel usually answers http://technify.blog with its own edge 308
+      // before this runs. This is the in-repo fallback.
+      {
+        source: '/:path*',
+        has: [{ type: 'header', key: 'x-forwarded-proto', value: 'http' }],
+        destination: 'https://technify.blog/:path*',
+        statusCode: 301,
+      },
+      // Old category URLs used the display name, including spaces and "&".
+      ...legacyCategoryRedirects(),
     ];
   },
 
