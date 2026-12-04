@@ -3,6 +3,8 @@ import Link from 'next/link';
 import styles from './page.module.css';
 import ArticleCard from '@/components/ArticleCard';
 import { supabase } from '@/lib/supabase';
+import { categoryPath } from '@/lib/categories';
+import { SITE_OG_IMAGE, SITE_URL } from '@/lib/seo';
 
 interface Article {
   id: string;
@@ -27,14 +29,7 @@ export const metadata: Metadata = {
     description: 'Original guides on software, IT support and security.',
     url: 'https://technify.blog',
     siteName: 'Technify',
-    images: [
-      {
-        url: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1200&h=630&q=80',
-        width: 1200,
-        height: 630,
-        alt: 'Technify Editorial',
-      },
-    ],
+    images: [SITE_OG_IMAGE],
     locale: 'en_US',
     type: 'website',
   },
@@ -42,7 +37,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Technify | Practical Tech Guides',
     description: 'Original guides on software, IT support and security.',
-    images: ['https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1200&h=630&q=80'],
+    images: [SITE_OG_IMAGE.url],
   },
 };
 
@@ -92,11 +87,11 @@ export default async function Home() {
     '@context': 'https://schema.org',
     '@type': 'SiteNavigationElement',
     'hasPart': [
-      { '@type': 'WebPage', 'name': 'Articles', 'url': 'https://technify.blog/articles' },
-      { '@type': 'WebPage', 'name': 'Security & Privacy', 'url': 'https://technify.blog/category/Security%20%26%20Privacy' },
-      { '@type': 'WebPage', 'name': 'IT Support', 'url': 'https://technify.blog/category/IT%20Support' },
-      { '@type': 'WebPage', 'name': 'Software', 'url': 'https://technify.blog/category/Software' },
-      { '@type': 'WebPage', 'name': 'About Us', 'url': 'https://technify.blog/about' }
+      { '@type': 'WebPage', 'name': 'Articles', 'url': `${SITE_URL}/articles` },
+      { '@type': 'WebPage', 'name': 'Security & Privacy', 'url': `${SITE_URL}${categoryPath('Security & Privacy')}` },
+      { '@type': 'WebPage', 'name': 'IT Support', 'url': `${SITE_URL}${categoryPath('IT Support')}` },
+      { '@type': 'WebPage', 'name': 'Software', 'url': `${SITE_URL}${categoryPath('Software')}` },
+      { '@type': 'WebPage', 'name': 'About Us', 'url': `${SITE_URL}/about` }
     ]
   };
 

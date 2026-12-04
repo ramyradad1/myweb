@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import { PUBLISHER_LOGO, SITE_OG_IMAGE, SITE_URL } from '@/lib/seo';
 
 const inter = Inter({
   subsets: ["latin"],
@@ -39,6 +40,13 @@ export const metadata: Metadata = {
     locale: 'en_US',
     siteName: 'Technify',
     type: 'website',
+    images: [SITE_OG_IMAGE],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Technify | Practical Tech Guides',
+    description: 'Original guides on software, IT support and security.',
+    images: [SITE_OG_IMAGE.url],
   },
   other: {
     'agent:instructions': 'Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.',
@@ -64,6 +72,7 @@ export default function RootLayout({
         alternateName: ['Technify Blog', 'technify.blog'],
         url: 'https://technify.blog',
         description: 'Technify publishes original guides on software, IT support and security.',
+        logo: PUBLISHER_LOGO,
         sameAs: ['https://x.com/CtrlAl_tLOL'],
       },
       {
@@ -73,10 +82,13 @@ export default function RootLayout({
     alternateName: ['Technify Blog', 'technify.blog'],
     url: 'https://technify.blog',
     publisher: { '@id': 'https://technify.blog/#organization' },
-    inLanguage: 'en',
+    inLanguage: 'en-US',
     potentialAction: {
       '@type': 'SearchAction',
-      target: 'https://technify.blog/search?q={search_term_string}',
+      target: {
+        '@type': 'EntryPoint',
+        urlTemplate: `${SITE_URL}/search?q={search_term_string}`,
+      },
       'query-input': 'required name=search_term_string'
     }
       },

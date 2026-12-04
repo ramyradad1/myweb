@@ -1,7 +1,11 @@
+import { cache } from 'react';
 import { Metadata } from 'next';
+import { notFound, permanentRedirect } from 'next/navigation';
 import ArticleCard from '@/components/ArticleCard';
 import styles from '@/app/articles/page.module.css';
 import { supabase } from '@/lib/supabase';
+import { categoryLabel, categorySlug, isHubCategory } from '@/lib/categories';
+import { SITE_OG_IMAGE, SITE_URL } from '@/lib/seo';
 
 export const revalidate = 60;
 
@@ -20,105 +24,139 @@ type Props = {
   params: Promise<{ name: string }>;
 };
 
-// Dynamic Metadata for each category
-const HUB_CATEGORIES = ['Software Guides', 'IT Support', 'Security & Privacy', 'AI Tools', 'News & Analysis'];
-
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { name } = await params;
-  const decodedName = decodeURIComponent(name).replace(/-/g, ' ');
-  const isHub = HUB_CATEGORIES.includes(decodedName);
-  return {
-    title: `${decodedName} Articles`,
-    description: `Browse all ${decodedName} articles and news on Technify - expert-curated analysis and insights.`,
-    ...(isHub ? {} : { robots: { index: false, follow: true } }),
-    alternates: {
-      canonical: `/category/${encodeURIComponent(decodedName)}`,
-    },
-    openGraph: {
-      title: `${decodedName} | Technify`,
-      description: `Latest ${decodedName} news, analysis, and expert insights from Technify.`,
-      siteName: 'Technify',
-      type: 'website',
-    },
-  };
+function canonicalSlug(name: string): string {
+  const slug = categorySlug(name);
+  if (!slug) notFound();
+  if (name !== slug) permanentRedirect(`/category/${slug}`);
+  return slug;
 }
 
-async function getCategoryArticles(categoryName: string): Promise<Article[]> {
-  const decodedName = decodeURIComponent(categoryName).replace(/-/g, ' ');
+const getCategoryArticles = cache(async (slug: string): Promise<{ label: string; articles: Article[] }> => {
+  const fallbackLabel = categoryLabel(slug);
 
   try {
+    const { data: categoryRows, error: categoryError } = await supabase
+      .from('articles')
+      .select('category');
+
+    if (categoryError) throw categoryError;
+
+    const names = Array.from(
+      new Set(
+        (categoryRows || [])
+          .map((row) => (typeof row.category === 'string' ? row.category : ''))
+          .filter((name) => name && categorySlug(name) === slug)
+      )
+    );
+
+    if (names.length === 0) {
+      return { label: fallbackLabel, articles: [] };
+    }
+
     const { data, error } = await supabase
       .from('articles')
       .select('*')
-      .ilike('category', decodedName)
+      .in('category', names)
       .order('publishedAt', { ascending: false });
 
     if (error) throw error;
 
-    if (data && data.length > 0) {
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      return data.map((article: any) => {
-        const pubDate = article.publishedAt ? new Date(article.publishedAt) : null;
-        const dateStr = pubDate ? pubDate.toISOString() : '';
-        const contentStr = typeof article.content === 'string' ? article.content : '';
-        const contentLength = contentStr.length;
-        const readMins = Math.max(1, Math.ceil(contentLength / 1100));
-        const excerpt = article.metaDescription || contentStr.replace(/<[^>]*>/g, '').substring(0, 160) + '...' || article.title;
+    const label = (data || []).find((article) => typeof article.category === 'string' && article.category.trim())?.category
+      || names[0]
+      || fallbackLabel;
 
-        return {
-          id: article.id,
-          title: article.title || 'Untitled',
-          excerpt,
-          imageUrl: article.heroImage || 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=500&q=80',
-          category: article.category || decodedName,
-          date: dateStr,
-          readTime: `${readMins} min read`,
-          slug: article.slug || article.id,
-        };
-      });
-    }
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const articles = (data || []).map((article: any) => {
+      const pubDate = article.publishedAt ? new Date(article.publishedAt) : null;
+      const dateStr = pubDate ? pubDate.toISOString() : '';
+      const contentStr = typeof article.content === 'string' ? article.content : '';
+      const readMins = Math.max(1, Math.ceil(contentStr.length / 1100));
+      const excerpt = article.metaDescription || contentStr.replace(/<[^>]*>/g, '').substring(0, 160) + '...' || article.title;
+
+      return {
+        id: article.id,
+        title: article.title || 'Untitled',
+        excerpt,
+        imageUrl: article.heroImage || 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=500&q=80',
+        category: article.category || label,
+        date: dateStr,
+        readTime: `${readMins} min read`,
+        slug: article.slug || article.id,
+      };
+    });
+
+    return { label, articles };
   } catch (err) {
     console.error('Failed to fetch category articles:', err);
+    return { label: fallbackLabel, articles: [] };
   }
-  return [];
+});
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { name } = await params;
+  const slug = canonicalSlug(name);
+  const { label } = await getCategoryArticles(slug);
+  const canonical = `${SITE_URL}/category/${slug}`;
+  const isHub = isHubCategory(slug);
+
+  return {
+    title: `${label} Articles`,
+    description: `Browse all ${label} articles and news on Technify - expert-curated analysis and insights.`,
+    ...(isHub ? {} : { robots: { index: false, follow: true } }),
+    alternates: { canonical },
+    openGraph: {
+      title: `${label} | Technify`,
+      description: `Latest ${label} news, analysis, and expert insights from Technify.`,
+      url: canonical,
+      siteName: 'Technify',
+      type: 'website',
+      images: [{ ...SITE_OG_IMAGE, alt: `${label} articles on Technify` }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${label} | Technify`,
+      description: `Latest ${label} news, analysis, and expert insights from Technify.`,
+      images: [SITE_OG_IMAGE.url],
+    },
+  };
 }
 
 export default async function CategoryPage({ params }: Props) {
   const { name } = await params;
-  const decodedName = decodeURIComponent(name).replace(/-/g, ' ');
-  const articles = await getCategoryArticles(name);
+  const slug = canonicalSlug(name);
+  const { label, articles } = await getCategoryArticles(slug);
+  const url = `${SITE_URL}/category/${slug}`;
 
-  // JSON-LD for category page
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: `${decodedName} Articles`,
-    description: `All ${decodedName} articles on Technify`,
-    url: `https://technify.blog/category/${name}`,
+    name: `${label} Articles`,
+    description: `All ${label} articles on Technify`,
+    url,
     isPartOf: {
       '@type': 'WebSite',
       name: 'Technify',
-      url: 'https://technify.blog'
-    }
+      url: SITE_URL,
+    },
   };
 
   const breadcrumbsJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
-    'itemListElement': [
+    itemListElement: [
       {
         '@type': 'ListItem',
-        'position': 1,
-        'name': 'Home',
-        'item': 'https://technify.blog'
+        position: 1,
+        name: 'Home',
+        item: SITE_URL,
       },
       {
         '@type': 'ListItem',
-        'position': 2,
-        'name': decodedName,
-        'item': `https://technify.blog/category/${name}`
-      }
-    ]
+        position: 2,
+        name: label,
+        item: url,
+      },
+    ],
   };
 
   return (
@@ -133,9 +171,9 @@ export default async function CategoryPage({ params }: Props) {
       />
       <header className={styles.pageHeader}>
         <div className="container">
-          <h1 className={styles.title}>{decodedName}</h1>
+          <h1 className={styles.title}>{label}</h1>
           <p className={styles.subtitle}>
-            All articles and news related to the {decodedName} sector.
+            All articles and news related to the {label} sector.
           </p>
         </div>
       </header>
