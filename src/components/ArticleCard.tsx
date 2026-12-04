@@ -12,6 +12,7 @@ interface ArticleCardProps {
   date: string;
   readTime: string;
   slug: string;
+  priority?: boolean;
 }
 
 export default function ArticleCard({
@@ -21,12 +22,13 @@ export default function ArticleCard({
   category,
   date,
   readTime,
-  slug
+  slug,
+  priority = false
 }: ArticleCardProps) {
   return (
     <Link href={`/articles/${slug}`} className={styles.card} aria-label={title}>
       <div className={styles.imageWrap}>
-        <img src={imageUrl} alt={title} className={styles.image} />
+        <img src={imageUrl} alt={title} className={styles.image} decoding="async" {...(priority ? { fetchPriority: 'high' as const } : { loading: 'lazy' as const })} />
         <span className={styles.category}>{category}</span>
       </div>
       <div className={styles.content}>
