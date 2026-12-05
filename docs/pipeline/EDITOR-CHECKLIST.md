@@ -24,6 +24,12 @@ The editor reviews against this list and annotates. The editor never rewrites an
 13. No affiliate links before AdSense approval. No links to Technify Inc or any employer property.
 14. Internal links point to live slugs only (verify each one exists).
 
+## AEO (answer-engine readiness, from the OpenAEO method)
+17. Title and at least one h2 use buyer language, the words a buyer types, not only category words.
+18. Intro answers the question in the first two sentences and says who is answering (Technify, by Ramy Radad) where it reads naturally, so an AI citation can attach a name.
+19. Tables hold plain-text facts readable without JavaScript; verdicts give facts for every item, never facts only for some.
+20. Article JSON-LD valid; datePublished and dateModified real; no stale prices or plan terms (the same-day source rule).
+
 ## Policy
 15. AdSense-safe: original, sourced, credited, no fake engagement, no link schemes, no pay-per-post.
 16. Title and slug are frozen after publish unless data justifies a change (20+ impressions and CTR under 2%, then a 90-day quiet period).
