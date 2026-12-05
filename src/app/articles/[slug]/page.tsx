@@ -21,6 +21,7 @@ import CopyableArticleBody from '@/components/CopyableArticleBody';
 import { marked } from 'marked';
 import RelativeTime from '@/components/RelativeTime';
 import ArticleCard from '@/components/ArticleCard';
+import ServiceCta from '@/components/ServiceCta';
 import AuthorBox from '@/components/AuthorBox';
 import ViewCounter from '@/components/ViewCounter';
 
@@ -329,6 +330,8 @@ export default async function ArticlePage({ params }: Props) {
       )}
 
       <CopyableArticleBody content={article.content} />
+
+      <ServiceCta slug={article.id} />
 
       <div className={styles.tagsContainer}>
         <span className={styles.tagLabel}>Tags:</span>
