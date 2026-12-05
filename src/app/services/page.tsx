@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import styles from './page.module.css';
+import LeadForm from './LeadForm';
 
 export const metadata: Metadata = {
   title: 'IT Services for Small Businesses',
@@ -81,6 +82,16 @@ export default function ServicesPage() {
             <a className={styles.cta} href={WHATSAPP} target="_blank" rel="noopener noreferrer">
               Message on WhatsApp
             </a>
+          </div>
+        </section>
+        <section className={styles.section} id="quote">
+          <div className={styles.contentBlock}>
+            <h2 className={styles.sectionTitle}>Request a quote</h2>
+            <p>
+              Fill in the form and Ramy replies with what it takes, how long, and a quote before any work
+              starts. No surprise charges. Prefer to talk first? The WhatsApp button above still works.
+            </p>
+            <LeadForm />
           </div>
         </section>
       </div>
