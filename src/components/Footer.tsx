@@ -27,6 +27,7 @@ export default function Footer() {
               <li><Link href="/about">About</Link></li>
               <li><Link href="/contact">Contact</Link></li>
               <li><Link href="/search">Search</Link></li>
+              <li><Link href="/tools/vpn-comparison">VPN comparison tool</Link></li>
               <li><Link href="/privacy">Privacy Policy</Link></li>
               <li><Link href="/terms">Terms</Link></li>
               <li><Link href="/affiliate-disclosure">Affiliate Disclosure</Link></li>
