@@ -64,7 +64,7 @@
 
 .table {
   width: 100%;
-  min-width: 40rem;
+  min-width: 52rem;
   border-collapse: collapse;
   font-size: 0.95rem;
 }
@@ -75,6 +75,11 @@
   vertical-align: top;
   padding: 0.75rem;
   border-bottom: 1px solid var(--border);
+}
+
+.table th:last-child,
+.table td:last-child {
+  min-width: 18rem;
 }
 
 .checkedOn {
