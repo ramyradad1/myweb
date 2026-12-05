@@ -191,3 +191,47 @@
 .related { margin: 2.5rem 0; }
 .related h2 { margin-bottom: 1rem; }
 .relatedGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.25rem; }
+
+/* Tables: scroll sideways on narrow screens instead of overflowing the page */
+.articleBody table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0 0 1.5rem;
+  background:
+    linear-gradient(to right, var(--background) 30%, transparent) left center / 2rem 100% no-repeat local,
+    linear-gradient(to left, var(--background) 30%, transparent) right center / 2rem 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgba(0, 0, 0, 0.22), transparent) left center / 0.7rem 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgba(0, 0, 0, 0.22), transparent) right center / 0.7rem 100% no-repeat scroll;
+}
+
+.articleBody th,
+.articleBody td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  min-width: 8.5rem;
+}
+
+.articleBody th {
+  font-weight: 700;
+  background: var(--background-secondary);
+}
+
+.articleBody th:first-child,
+.articleBody td:first-child {
+  min-width: 7rem;
+  position: sticky;
+  left: 0;
+  background: var(--background);
+}
+
+.articleBody th:first-child {
+  background: var(--background-secondary);
+}
