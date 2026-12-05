@@ -12,3 +12,9 @@ Accumulates one rule per editor miss. Seeded from misses already caught in produ
 8. No affiliate links until AdSense approval. No links to Technify Inc or any employer property.
 9. Never invent first-person experience. Hypotheticals are labelled exactly: Example scenario (illustrative, not a real case).
 10. Hero image is an original SVG credited "Illustration by Technify", committed separately before the draft is marked READY.
+11. Skills-based standard (Ramy, Dec 5, 2026, applies to every article, ours and Muse's). Follow docs/pipeline/REFERENCE-ARTICLE.md. Directly under the intro and under every content h2, open with a self-contained answer block of 40 to 60 words that makes sense if quoted alone.
+12. The intro answers the question in its first two sentences, names who is answering ("the short answer from Technify, by Ramy Radad"), and carries the date the sources were opened.
+13. FAQ questions are h3 headings written the way a reader asks them, with a plain answer under each. Do not paste JSON-LD into the body: the template emits Article and FAQ schema.
+14. Tables have a header and a separator row, plain-text cells, and "not stated" where a source is silent. Every row gets facts, not facts for only some.
+15. Where sources disagree, say so in the article and use the primary source. Quote exact words only when verbatim; otherwise paraphrase and attribute.
+16. "How we checked" lists what was opened and what was NOT verified. Sources are a numbered list of URLs opened that day. Never write an update date a page does not show.
