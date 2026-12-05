@@ -8,6 +8,18 @@ export const HUB_CATEGORY_NAMES = [
 ] as const;
 
 /**
+ * Fallback label when an article has no category stored. 'Technology' is
+ * not a category on this site (it is not a hub and has no category page),
+ * so it must never be shown on a card. 'Software Guides' is a real hub.
+ */
+export const FALLBACK_CATEGORY = 'Software Guides';
+
+export function displayCategory(name?: string | null): string {
+  const value = typeof name === 'string' ? name.trim() : '';
+  return value || FALLBACK_CATEGORY;
+}
+
+/**
  * Names that already appear in navigation, footer, or old encoded URLs.
  * Used to emit explicit 301s. Any other legacy category path is handled
  * by middleware, which slugifies the segment the same way.
@@ -48,7 +60,7 @@ export function categorySlug(name: string): string {
 
   return value
     .replace(/&/g, ' ')
-    .replace(/['’]/g, '')
+    .replace(/['']/g, '')
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
