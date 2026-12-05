@@ -4,9 +4,12 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import styles from './Navbar.module.css';
 import ThemeToggle from './ThemeToggle';
-import { categoryPath } from '@/lib/categories';
+import { categoryPath, HUB_CATEGORY_NAMES } from '@/lib/categories';
 
-const CATEGORIES = ['Security & Privacy', 'IT Support', 'Software', 'Cloud', 'AI Tools'];
+// Nav links the five hub categories only. 'Software' and 'Cloud' are
+// legacy labels whose category pages are intentionally noindex, so they
+// must not be linked from the nav.
+const CATEGORIES = [...HUB_CATEGORY_NAMES];
 
 export default function Navbar() {
   const pathname = usePathname();
