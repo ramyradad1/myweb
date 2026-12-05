@@ -20,7 +20,7 @@ Active brief for the writer, one article at a time:
 - search intent: commercial investigation. The reader wants a pick and the reason, for personal or small-business use.
 - angle: answer first (one named pick per use case in the opening block), then a comparison table of 5 managers from their own pricing and security pages. Verdict only from sourced facts. Say "not stated" where a page is silent.
 - sources to open (URLs, open them the day you write): each vendor's own pricing page, security or white paper page, and free-plan page for Bitwarden, 1Password, Dashlane, Proton Pass and Keeper; one independent source on password manager security (CISA or NIST guidance); date every page opened.
-- internal links to include (3-5 from the keyword map): /articles/bitwarden-vs-1password, /articles/what-is-a-password-manager-which-to-use, /articles/top-5-free-authenticator-apps-2026, /articles/small-business-cybersecurity-checklist
+- internal links to include (3-5 from the keyword map): /articles/bitwarden-vs-1password-which-password-manager, /articles/what-is-a-password-manager-which-to-use, /articles/top-5-free-authenticator-apps-2026, /articles/small-business-cybersecurity-checklist
 - word target: 1800-2200
 - notes: cannibalization check against bitwarden-vs-1password (do not repeat its head-to-head, link to it). Author Ramy Radad, IT System Specialist. No invented first-person testing. Hero SVG credited "Illustration by Technify". Answer-first block per the AEO checks in EDITOR-CHECKLIST.md (items 17-20).
 
