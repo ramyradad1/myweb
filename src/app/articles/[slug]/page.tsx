@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound, permanentRedirect } from 'next/navigation';
 import styles from './page.module.css';
 import { supabase } from '@/lib/supabase';
-import { categoryPath } from '@/lib/categories';
+import { categoryPath, displayCategory } from '@/lib/categories';
 import {
   absoluteUrl,
   articleOgImage,
@@ -112,14 +112,14 @@ async function getArticle(slug: string) {
       return {
         id: data.slug as string,
         title: data.title || 'Untitled',
-        category: data.category || 'Technology',
+        category: displayCategory(data.category),
         author: data.author || 'Technify Editorial',
         date: dateStr,
         readTime: `${readMins} min read`,
         imageUrl: data.heroImage || data.imageUrl || 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80',
         content: htmlContent || '<p>Content is being prepared...</p>',
         metaDescription,
-        tags: data.tags || [data.category || 'Technology'],
+        tags: data.tags || [displayCategory(data.category)],
         toc,
         faq,
         isoDate: dates.published,
@@ -375,4 +375,3 @@ export default async function ArticlePage({ params }: Props) {
     </article>
   );
 }
-
