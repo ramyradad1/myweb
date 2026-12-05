@@ -3,7 +3,7 @@ import Link from 'next/link';
 import styles from './page.module.css';
 import ArticleCard from '@/components/ArticleCard';
 import { supabase } from '@/lib/supabase';
-import { categoryPath } from '@/lib/categories';
+import { categoryPath, displayCategory } from '@/lib/categories';
 import { SITE_OG_IMAGE, SITE_URL } from '@/lib/seo';
 
 interface Article {
@@ -67,7 +67,7 @@ async function getLatestArticles(): Promise<Article[]> {
           title: article.title || 'Untitled',
           excerpt,
           imageUrl: article.heroImage || 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=500&q=80',
-          category: article.category || 'Technology',
+          category: displayCategory(article.category),
           date: dateStr,
           readTime: `${readMins} min read`,
           slug: article.slug || article.id,
@@ -90,7 +90,9 @@ export default async function Home() {
       { '@type': 'WebPage', 'name': 'Articles', 'url': `${SITE_URL}/articles` },
       { '@type': 'WebPage', 'name': 'Security & Privacy', 'url': `${SITE_URL}${categoryPath('Security & Privacy')}` },
       { '@type': 'WebPage', 'name': 'IT Support', 'url': `${SITE_URL}${categoryPath('IT Support')}` },
-      { '@type': 'WebPage', 'name': 'Software', 'url': `${SITE_URL}${categoryPath('Software')}` },
+      { '@type': 'WebPage', 'name': 'Software Guides', 'url': `${SITE_URL}${categoryPath('Software Guides')}` },
+      { '@type': 'WebPage', 'name': 'AI Tools', 'url': `${SITE_URL}${categoryPath('AI Tools')}` },
+      { '@type': 'WebPage', 'name': 'News & Analysis', 'url': `${SITE_URL}${categoryPath('News & Analysis')}` },
       { '@type': 'WebPage', 'name': 'About Us', 'url': `${SITE_URL}/about` }
     ]
   };
@@ -164,4 +166,3 @@ export default async function Home() {
     </>
   );
 }
-
