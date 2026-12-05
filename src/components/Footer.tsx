@@ -27,6 +27,9 @@ export default function Footer() {
               <li><Link href="/about">About</Link></li>
               <li><Link href="/contact">Contact</Link></li>
               <li><Link href="/search">Search</Link></li>
+              <li><Link href="/privacy">Privacy Policy</Link></li>
+              <li><Link href="/terms">Terms</Link></li>
+              <li><Link href="/affiliate-disclosure">Affiliate Disclosure</Link></li>
             </ul>
           </div>
 
@@ -34,14 +37,11 @@ export default function Footer() {
           <div>
             <h4 className={styles.columnTitle}>Categories</h4>
             <ul className={styles.linkList}>
+              <li><Link href={categoryPath('Software Guides')}>Software Guides</Link></li>
               <li><Link href={categoryPath('IT Support')}>IT Support</Link></li>
               <li><Link href={categoryPath('Security & Privacy')}>Security &amp; Privacy</Link></li>
-              <li><Link href={categoryPath('Software')}>Software</Link></li>
-              <li><Link href={categoryPath('Cloud')}>Cloud</Link></li>
               <li><Link href={categoryPath('AI Tools')}>AI Tools</Link></li>
-              <li><Link href="/privacy">Privacy Policy</Link></li>
-              <li><Link href="/terms">Terms</Link></li>
-              <li><Link href="/affiliate-disclosure">Affiliate Disclosure</Link></li>
+              <li><Link href={categoryPath('News & Analysis')}>News &amp; Analysis</Link></li>
             </ul>
           </div>
 
