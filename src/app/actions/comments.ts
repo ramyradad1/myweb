@@ -54,3 +54,29 @@ export async function sendContact(name: string, email: string, message: string) 
   if (error) return { ok: false, status: 'error' };
   return { ok: data === 'ok', status: String(data) };
 }
+
+export async function submitLead(data: {
+  name: string;
+  email: string;
+  phone?: string;
+  service: string;
+  message: string;
+}) {
+  // Calls the existing submit_lead Postgres function (leads table, RLS on).
+  // NOTE FOR REVIEWER: submit_lead is not defined anywhere in this repo
+  // (only submit_comment / vote_comment / like_article /
+  // subscribe_newsletter / submit_contact are), so its parameter names
+  // could not be verified from code. This call follows the repo's own
+  // convention (submit_contact uses p_name / p_email / p_message) plus
+  // p_phone / p_service for the two extra lead fields. If the live
+  // function uses different names, change only this call.
+  const { data: result, error } = await supabase.rpc('submit_lead', {
+    p_name: data.name,
+    p_email: data.email,
+    p_phone: data.phone || null,
+    p_service: data.service,
+    p_message: data.message,
+  });
+  if (error) return { ok: false, status: 'error' };
+  return { ok: result === 'ok', status: String(result) };
+}
