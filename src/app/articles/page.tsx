@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import styles from './page.module.css';
 import ArticlesFilter from '@/components/ArticlesFilter';
 import { supabase } from '@/lib/supabase';
+import { displayCategory } from '@/lib/categories';
 
 export const revalidate = 60;
 
@@ -48,7 +49,7 @@ async function getAllArticles(): Promise<Article[]> {
           title: data.title || 'Untitled',
           excerpt,
           imageUrl: data.heroImage || 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=500&q=80',
-          category: data.category || 'Technology',
+          category: displayCategory(data.category),
           date: dateStr,
           readTime: `${readMins} min read`,
           slug: data.slug || data.id,
