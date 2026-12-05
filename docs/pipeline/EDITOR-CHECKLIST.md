@@ -34,3 +34,10 @@ The editor reviews against this list and annotates. The editor never rewrites an
 ## Policy
 15. AdSense-safe: original, sourced, credited, no fake engagement, no link schemes, no pay-per-post.
 16. Title and slug are frozen after publish unless data justifies a change (20+ impressions and CTR under 2%, then a 90-day quiet period).
+
+## Skills-based standard (Ramy, Dec 5, 2026; applies to every article, ours and Muse's; reference: docs/pipeline/REFERENCE-ARTICLE.md)
+22. A 40-60 word self-contained answer block sits under the intro and under each content h2.
+23. FAQ questions are h3 headings with plain answers. No JSON-LD pasted into the body (the template emits Article and FAQ schema).
+24. Dated freshness line in the intro (sources opened on a stated date) and a "How we checked" section that lists what was NOT verified.
+25. Every source is opened the day of writing and listed with its URL. No update date is written that the page does not show. Source conflicts are stated and resolved to the primary source.
+26. Every quote is verbatim or clearly paraphrased with attribution. Counts and lists (steps, signers, versions) are checked against the source text before publish.
