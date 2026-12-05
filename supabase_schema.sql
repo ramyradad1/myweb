@@ -59,3 +59,24 @@ ON public.articles FOR ALL USING (true);
 
 CREATE POLICY "Allow all operations for bot_config"
 ON public.bot_config FOR ALL USING (true);
+
+
+-- Dec 5 2026 changes, already applied in the live project (technify-content).
+-- The leads table and the helper public._ip() were created earlier from the Supabase SQL editor and are not defined in this file.
+-- articles.updatedAt: set when a published article is substantially revised.
+ALTER TABLE public.articles ADD COLUMN IF NOT EXISTS "updatedAt" TIMESTAMPTZ;
+
+-- leads.phone and the current submit_lead signature (name, email, service, message, phone, source). Rate limit: 3 per hour per hashed IP.
+alter table public.leads add column if not exists phone text;
+drop function if exists public.submit_lead(text,text,text,text,text);
+create or replace function public.submit_lead(p_name text, p_email text, p_service text, p_message text, p_phone text default null, p_source text default 'services') returns text language plpgsql security definer set search_path to 'public' as $f$
+declare h text := public._ip();
+begin
+  if length(trim(p_name)) < 2 or length(p_name) > 80 then return 'invalid_name'; end if;
+  if p_email !~* '^[^@\s]+@[^@\s]+\.[^@\s]+$' or length(p_email) > 200 then return 'invalid_email'; end if;
+  if length(trim(p_message)) < 10 or length(p_message) > 4000 then return 'invalid_message'; end if;
+  if p_phone is not null and length(p_phone) > 30 then return 'invalid_phone'; end if;
+  if (select count(*) from leads where ip_hash = h and created_at > now() - interval '1 hour') >= 3 then return 'rate_limited'; end if;
+  insert into leads(name,email,phone,service,message,source,ip_hash) values (trim(p_name), lower(trim(p_email)), nullif(left(coalesce(p_phone,''),30),''), left(coalesce(p_service,''),80), trim(p_message), left(coalesce(p_source,'services'),40), h);
+  return 'ok';
+end $f$;
