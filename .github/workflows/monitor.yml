@@ -1,0 +1,37 @@
+name: Technify monitor
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "monitor/**"
+      - ".github/workflows/monitor.yml"
+permissions:
+  contents: write
+concurrency:
+  group: technify-monitor
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare data branch
+        run: |
+          git fetch origin monitor-data:monitor-data || true
+          if git show-ref --verify --quiet refs/heads/monitor-data; then
+            git worktree add data monitor-data
+          else
+            git worktree add --orphan -b monitor-data data
+          fi
+      - name: Run monitor
+        run: python3 monitor/monitor.py data
+      - name: Publish digest to monitor-data branch
+        run: |
+          cd data
+          git config user.name "technify-monitor"
+          git config user.email "monitor@users.noreply.github.com"
+          git add -A
+          git commit -m "Monitor run $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          git push origin monitor-data
