@@ -29,6 +29,7 @@ The editor reviews against this list and annotates. The editor never rewrites an
 18. Intro answers the question in the first two sentences and says who is answering (Technify, by Ramy Radad) where it reads naturally, so an AI citation can attach a name.
 19. Tables hold plain-text facts readable without JavaScript; verdicts give facts for every item, never facts only for some.
 20. Article JSON-LD valid; datePublished and dateModified real; no stale prices or plan terms (the same-day source rule).
+21. Mobile check before release and after deploy: open the page at 390px width, scroll the whole article. Every table must sit inside the column and scroll sideways with a visible scrollbar or shadow; no text or image may push the page wider than the screen. Check any new tool or checklist page the same way. Record the check in READY. (Added Dec 5 after the VPN table overflowed on phones.)
 
 ## Policy
 15. AdSense-safe: original, sourced, credited, no fake engagement, no link schemes, no pay-per-post.
