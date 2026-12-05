@@ -27,6 +27,16 @@ export default function AboutPage() {
         </section>
         <section className={styles.section}>
           <div className={styles.contentBlock}>
+            <h2 className={styles.sectionTitle}>About the author</h2>
+            <p>
+              <strong>Ramy Radad, IT System Specialist.</strong> Technify is written and run by Ramy Radad, who works in IT systems
+              and writes these guides on software, IT support and security. You can reach him at{' '}
+              <a href="mailto:ramyradad10@gmail.com">ramyradad10@gmail.com</a> or through the <Link href="/contact">contact page</Link>.
+            </p>
+          </div>
+        </section>
+        <section className={styles.section}>
+          <div className={styles.contentBlock}>
             <h2 className={styles.sectionTitle}>How we write</h2>
             <p>
               Every article is written for readers, not copied from other sites. How-to steps are based on vendor documentation or
@@ -49,4 +59,3 @@ export default function AboutPage() {
     </div>
   );
 }
-
