@@ -43,6 +43,18 @@ export async function likeArticle(slug: string) {
   return { success: true, count: Number(data) };
 }
 
+export async function trackArticleView(slug: string, vid: string) {
+  const { data, error } = await supabase.rpc('track_article_view', { p_slug: slug, p_vid: vid });
+  if (error || data === null) return { success: false, count: null as number | null };
+  return { success: true, count: Number(data) };
+}
+
+export async function getArticleViews(slug: string) {
+  const { data, error } = await supabase.rpc('get_article_views', { p_slug: slug });
+  if (error || data === null) return { success: false, count: null as number | null };
+  return { success: true, count: Number(data) };
+}
+
 export async function subscribeNewsletter(email: string) {
   const { data, error } = await supabase.rpc('subscribe_newsletter', { p_email: email });
   if (error) return { ok: false, status: 'error' };

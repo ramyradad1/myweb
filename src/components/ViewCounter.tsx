@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { supabase } from '@/lib/supabase';
+import { trackArticleView, getArticleViews } from '@/app/actions/comments';
 
 const BOT_RE = /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|phantom|puppeteer|playwright|selenium|curl|wget|python|node-fetch|axios|preview/i;
 
@@ -28,9 +28,9 @@ export default function ViewCounter({ slug }: { slug: string }) {
     const vid = visitorId();
     const run = async () => {
       const res = !isBot && vid
-        ? await supabase.rpc('track_article_view', { p_slug: slug, p_vid: vid })
-        : await supabase.rpc('get_article_views', { p_slug: slug });
-      if (!cancelled && !res.error && res.data !== null) setViews(Number(res.data));
+        ? await trackArticleView(slug, vid)
+        : await getArticleViews(slug);
+      if (!cancelled && res.success && res.count !== null) setViews(res.count);
     };
     run();
     return () => { cancelled = true; };
