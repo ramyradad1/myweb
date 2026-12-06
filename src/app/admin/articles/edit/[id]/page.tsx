@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import { useRouter, useParams } from 'next/navigation';
 import Link from 'next/link';
 import { supabase } from '../../../../../lib/supabase';
+import { HUB_CATEGORY_NAMES } from '../../../../../lib/categories';
 import styles from '../../../admin.module.css';
 
 export default function EditArticle() {
@@ -15,7 +16,7 @@ export default function EditArticle() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState({
     title: '',
-    category: 'Technology',
+    category: 'Software Guides',
     imageUrl: '',
     content: '',
     metaDescription: '',
@@ -36,7 +37,7 @@ export default function EditArticle() {
         if (data) {
           setFormData({
             title: data.title || '',
-            category: data.category || 'Technology',
+            category: data.category || 'Software Guides',
             imageUrl: data.heroImage || '',
             content: data.content || '',
             metaDescription: data.metaDescription || '',
@@ -153,12 +154,9 @@ export default function EditArticle() {
                   value={formData.category}
                   onChange={e => setFormData({...formData, category: e.target.value})}
                 >
-                  <option value="Technology">Technology</option>
-                  <option value="Business">Business</option>
-                  <option value="Science">Science</option>
-                  <option value="Culture">Culture</option>
-                  <option value="Design">Design</option>
-                  <option value="AI">AI</option>
+                  {HUB_CATEGORY_NAMES.map((name) => (
+                    <option key={name} value={name}>{name}</option>
+                  ))}
                 </select>
               </div>
               <div>
