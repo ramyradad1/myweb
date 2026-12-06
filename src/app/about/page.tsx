@@ -28,7 +28,7 @@ export default function AboutPage() {
         <section className={styles.section}>
           <div className={styles.contentBlock}>
             <p>
-              independent, not affiliated with any other company named Technify
+              Independent, not affiliated with any other company named Technify.
             </p>
           </div>
         </section>
