@@ -37,7 +37,22 @@ export default function ViewCounter({ slug }: { slug: string }) {
   }, [slug]);
 
   return (
-    <span style={{ display: 'inline-block', minWidth: '5.5em' }} aria-label={views === null ? 'View count loading' : `${views} views`}>
+    <span
+      style={{
+        display: 'inline-block',
+        // Reserve the full loaded width up front. The loaded text ("eye 1,234 views")
+        // is ~7em wide, but the old reserve was only 5.5em, so when the count arrived
+        // the span grew and, in the wrapping .metaInfo flex row, could drop to a new
+        // line — growing the header and pushing the hero down (CLS). 9em covers counts
+        // up to 5 digits; minHeight + fixed lineHeight keep the box height identical
+        // before and after the count loads. whiteSpace nowrap stops the text itself
+        // wrapping inside the span.
+        minWidth: '9em',
+        minHeight: '1.5em',
+        lineHeight: 1.5,
+        whiteSpace: 'nowrap',
+      }}
+      aria-label={views === null ? 'View count loading' : `${views} views`}>
       {views === null ? '\u00a0' : `\u{1F441}\uFE0F ${views.toLocaleString('en-US')} ${views === 1 ? 'view' : 'views'}`}
     </span>
   );
