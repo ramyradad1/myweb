@@ -20,7 +20,7 @@ The editor reviews against this list and annotates. The editor never rewrites an
 9. Slug is lowercase-hyphenated, contains the target keyword, and is not already taken (check the keyword map).
 10. Title and meta description fit the keyword map entry; no keyword stuffing; no duplicate title or near-duplicate topic of a live article (cannibalization check).
 11. Category is one of the five indexable hubs unless agreed otherwise; tags link nowhere new.
-12. Body uses one h1 (the page title) and h2 sections only; images carry alt text; hero SVG exists and is credited.
+12. Body uses one h1 (the page title) and h2 sections only; images carry alt text; hero is a real licensed photo with credit line, license and alt text (items 27-30).
 13. No affiliate links before AdSense approval. No links to Technify Inc or any employer property.
 14. Internal links point to live slugs only (verify each one exists).
 
@@ -41,3 +41,9 @@ The editor reviews against this list and annotates. The editor never rewrites an
 24. Dated freshness line in the intro (sources opened on a stated date) and a "How we checked" section that lists what was NOT verified.
 25. Every source is opened the day of writing and listed with its URL. No update date is written that the page does not show. Source conflicts are stated and resolved to the primary source.
 26. Every quote is verbatim or clearly paraphrased with attribution. Counts and lists (steps, signers, versions) are checked against the source text before publish.
+
+## Real images (Ramy, Dec 6, 2026; applies to every article, ours and Muse's)
+27. The hero is a real photo from a freely licensed source (Unsplash, Pexels, Pixabay, Wikimedia Commons with CC0/CC BY/CC BY-SA/public domain, or a press kit that allows reuse). Open the source page and confirm the license yourself.
+28. Credit line under the photo names the author, source and license with a link to the original page. Alt text describes the picture in 8-20 plain words.
+29. The photo is honest: generic topic image, caption does not claim it is the product, breach or person unless the source shows that. No unlicensed, scraped, AI-generated-as-real, or logo-as-decoration images. At most 1 hero plus 2 inline photos.
+30. Image file is committed in public/images/articles/, 1200x630 hero, under 200 KB, and the live page shows the image and the credit line (check at 390px and desktop).
