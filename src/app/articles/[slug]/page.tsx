@@ -104,22 +104,72 @@ async function getArticle(slug: string) {
             const a = cleanAnswer(lines.slice(1).join(' '));
             if (q && a) faq.push({ q, a });
           }
-          // Format B: plain-line questions (old articles, e.g. top-5-free-vpn-plans-compared-2026):
-          // the FAQ body is blank-line-separated blocks; a single-line block ending in '?'
-          // followed by an answer block is a Q/A pair. Without this, those articles
-          // emit no FAQPage at all even though they visibly have an FAQ section.
+          // Format B: plain-line questions (old articles, e.g. top-5-free-vpn-plans-compared-2026).
+          // Format B1: a single-line block ending in '?' followed by an answer block.
+          // Format B2 (live format on the VPN article): one paragraph per item,
+          // "Question?<br>Answer" — i.e. a block whose first line ends in '?' and
+          // whose remaining lines are the answer (marked renders the single
+          // newline as <br>). PR #6 only handled B1, so it returned 0 for this
+          // article even though the FAQ section is visibly there.
+          // Format B3: no blank lines at all — Q/A lines alternate in one block.
           if (faq.length === 0) {
+            const isQuestionLine = (s: string) => /^[^#\n]+\?\s*$/.test(s);
+            const cleanQuestion = (s: string) =>
+              s.replace(/^###\s+/, '').replace(/[*_`#]/g, '').replace(/\s+/g, ' ').trim();
+            const parseLines = (lines: string[]) => {
+              let current: { q: string; a: string[] } | null = null;
+              const flush = () => {
+                if (current) {
+                  const a = cleanAnswer(current.a.join(' '));
+                  if (a) faq.push({ q: cleanQuestion(current.q), a });
+                }
+                current = null;
+              };
+              for (const raw of lines) {
+                const line = raw.trim();
+                if (!line) continue;
+                if (isQuestionLine(line)) {
+                  flush();
+                  current = { q: line, a: [] };
+                } else if (current) {
+                  current.a.push(line);
+                }
+              }
+              flush();
+            };
             const blocks = m[1].split(/\n\s*\n/).map((b: string) => b.trim()).filter(Boolean);
             let i = 0;
-            while (i + 1 < blocks.length) {
-              const qBlock = blocks[i];
-              if (!/^[^#\n]+\?\s*$/.test(qBlock)) {
+            while (i < blocks.length) {
+              const lines = blocks[i].split('\n').map((s: string) => s.trim()).filter(Boolean);
+              if (lines.length === 0) { i += 1; continue; }
+              // B2/B3: a block containing more than one question line is a
+              // run of alternating Q/A lines — parse it line by line.
+              if (lines.filter((l: string) => isQuestionLine(l)).length > 1) {
+                parseLines(lines);
                 i += 1;
                 continue;
               }
-              const a = cleanAnswer(blocks[i + 1]);
-              if (a && !/^[^#\n]+\?\s*$/.test(blocks[i + 1])) faq.push({ q: qBlock.replace(/\s+/g, ' ').trim(), a });
-              i += 2;
+              if (isQuestionLine(lines[0])) {
+                if (lines.length > 1) {
+                  // B2: "Question?" on the first line, answer on the rest.
+                  const a = cleanAnswer(lines.slice(1).join(' '));
+                  if (a) faq.push({ q: cleanQuestion(lines[0]), a });
+                  i += 1;
+                } else if (i + 1 < blocks.length && !isQuestionLine(blocks[i + 1])) {
+                  // B1: single-line question block followed by an answer block.
+                  const a = cleanAnswer(blocks[i + 1]);
+                  if (a) faq.push({ q: cleanQuestion(lines[0]), a });
+                  i += 2;
+                } else {
+                  i += 1;
+                }
+              } else {
+                i += 1;
+              }
+            }
+            // B3 fallback: the whole FAQ body as one run of Q/A lines.
+            if (faq.length === 0) {
+              parseLines(m[1].split('\n'));
             }
           }
         }
