@@ -95,11 +95,32 @@ async function getArticle(slug: string) {
       if (typeof data.content === 'string') {
         const m = data.content.match(/##\s+(?:FAQ|Frequently asked questions)[^\n]*\n([\s\S]*?)(?=\n##\s[^#]|$)/i);
         if (m) {
+          const cleanAnswer = (s: string) =>
+            s.replace(/[*_`#]/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\s+/g, ' ').trim();
+          // Format A: '###' questions (newer articles, WRITER-RULES R13).
           for (const part of m[1].split(/\n###\s+/).slice(m[1].trim().startsWith('###') ? 0 : 1)) {
             const lines = part.replace(/^###\s+/, '').split('\n');
             const q = lines[0].trim();
-            const a = lines.slice(1).join(' ').replace(/[*_`#]/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\s+/g, ' ').trim();
+            const a = cleanAnswer(lines.slice(1).join(' '));
             if (q && a) faq.push({ q, a });
+          }
+          // Format B: plain-line questions (old articles, e.g. top-5-free-vpn-plans-compared-2026):
+          // the FAQ body is blank-line-separated blocks; a single-line block ending in '?'
+          // followed by an answer block is a Q/A pair. Without this, those articles
+          // emit no FAQPage at all even though they visibly have an FAQ section.
+          if (faq.length === 0) {
+            const blocks = m[1].split(/\n\s*\n/).map((b) => b.trim()).filter(Boolean);
+            let i = 0;
+            while (i + 1 < blocks.length) {
+              const qBlock = blocks[i];
+              if (!/^[^#\n]+\?\s*$/.test(qBlock)) {
+                i += 1;
+                continue;
+              }
+              const a = cleanAnswer(blocks[i + 1]);
+              if (a && !/^[^#\n]+\?\s*$/.test(blocks[i + 1])) faq.push({ q: qBlock.replace(/\s+/g, ' ').trim(), a });
+              i += 2;
+            }
           }
         }
       }
@@ -233,6 +254,7 @@ export default async function ArticlePage({ params }: Props) {
       '@type': 'WebPage',
       '@id': canonical,
     },
+    url: canonical,
     articleSection: article.category,
     keywords: article.tags.join(', '),
     wordCount: article.wordCount,
