@@ -1,20 +1,7 @@
 {
- "generated": "2026-12-06T02:19:24.180898+00:00",
- "run": 2,
+ "generated": "2026-12-06T11:46:43.887564+00:00",
+ "run": 3,
  "items": [
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "date": "2026-12-05T20:33:30+00:00",
-   "score": 4,
-   "topics": [
-    "scams/phishing",
-    "zero-day/patch"
-   ]
-  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -28,27 +15,27 @@
    ]
   },
   {
-   "source": "How-To Geek",
+   "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "I ditched OneDrive on Windows 11 for this free, open-source app and stopped hitting storage limits",
-   "url": "https://www.howtogeek.com/ditched-onedrive-for-open-source-app-stopped-hitting-storage-limits/",
-   "date": "2026-12-05T23:00:15+00:00",
+   "title": "40 Hidden Windows 11 Features Microsoft Isn't Telling You About",
+   "url": "https://www.pcmag.com/explainers/40-hidden-windows-11-features-microsoft-isnt-telling-you-about",
+   "date": "2026-12-06T11:06:56+00:00",
    "score": 2,
    "topics": [
     "windows"
    ]
   },
   {
-   "source": "How-To Geek",
+   "source": "Tom's Guide",
    "kind": "competitor",
    "how": "rss",
-   "title": "I tested different router antenna angles, and one fixed my bedroom Wi-Fi dead zone",
-   "url": "https://www.howtogeek.com/i-tested-different-router-antenna-angles-and-one-fixed-my-bedroom-wi-fi-dead-zone/",
-   "date": "2026-12-05T19:30:16+00:00",
-   "score": 2,
+   "title": "I gave ChatGPT Dots 5 things I've been putting off all year \u2014 here's what happened",
+   "url": "https://www.tomsguide.com/ai/i-gave-chatgpt-dots-5-things-ive-been-putting-off-all-year-heres-what-happened",
+   "date": "2026-12-06T05:30:00+00:00",
+   "score": 1,
    "topics": [
-    "home network"
+    "ai tools"
    ]
   }
  ],
