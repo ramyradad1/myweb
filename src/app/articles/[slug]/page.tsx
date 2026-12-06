@@ -204,14 +204,50 @@ export default async function ArticlePage({ params }: Props) {
   const ogImage = articleOgImage(article.id, article.modifiedIso, article.title);
   const schemaImages = heroImage === ogImage.url ? [heroImage] : [heroImage, ogImage.url];
 
+  // Related guides: scored by topic closeness, not just recency. The old
+  // code took the 30 newest articles and showed the first 3 in the same
+  // category, so a VPN guide could link to the newest Security article
+  // instead of the other VPN guides, and the oldest articles could never
+  // appear at all (pool was capped at 30). Bodies live in Supabase, so
+  // in-body links are not edited here; this section is the repo-level
+  // internal linking, and every link is a real slug from this query.
   const { data: relRows } = await supabase
     .from('articles')
-    .select('id,slug,title,category,heroImage,publishedAt,metaDescription')
+    .select('id,slug,title,category,tags,heroImage,publishedAt,metaDescription,status')
     .neq('slug', slug)
     .order('publishedAt', { ascending: false })
-    .limit(30);
-  const rel = (relRows || []) as any[]; // eslint-disable-line @typescript-eslint/no-explicit-any
-  const related = [...rel.filter((r) => r.category === article.category), ...rel.filter((r) => r.category !== article.category)].slice(0, 3);
+    .limit(100);
+  const rel = ((relRows || []) as any[]).filter((r) => // eslint-disable-line @typescript-eslint/no-explicit-any
+    r.slug && r.title && isPublicArticleStatus(r.status),
+  );
+  const STOPWORDS = new Set(['what', 'when', 'which', 'should', 'with', 'your', 'guide', 'free', 'best']);
+  const titleWords = (value: string) =>
+    new Set(
+      value
+        .toLowerCase()
+        .replace(/[^a-z0-9\s]/g, ' ')
+        .split(/\s+/)
+        .filter((w) => w.length > 3 && !STOPWORDS.has(w)),
+    );
+  const articleWords = titleWords(article.title);
+  const articleTags = new Set(
+    (article.tags || []).map((tag: string) => String(tag).trim().toLowerCase()).filter(Boolean),
+  );
+  const scored = rel.map((r) => {
+    const rTags = new Set(
+      (Array.isArray(r.tags) ? r.tags : []).map((tag: string) => String(tag).trim().toLowerCase()).filter(Boolean),
+    );
+    const sharedTags = [...articleTags].filter((tag) => rTags.has(tag)).length;
+    const sharedWords = [...articleWords].filter((w) => titleWords(r.title).has(w)).length;
+    const score =
+      (r.category === article.category ? 4 : 0) +
+      3 * sharedTags +
+      Math.min(3, sharedWords);
+    return { ...r, score };
+  });
+  const related = scored
+    .sort((a, b) => b.score - a.score || String(b.publishedAt || '').localeCompare(String(a.publishedAt || '')) || String(a.slug).localeCompare(String(b.slug)))
+    .slice(0, 3);
 
   // Enhanced JSON-LD Schema (AdSense Ready)
   const jsonLd = {
