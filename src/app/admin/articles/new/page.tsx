@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { supabase } from '../../../../lib/supabase';
+import { HUB_CATEGORY_NAMES } from '../../../../lib/categories';
 import styles from '../../admin.module.css';
 
 export default function NewArticle() {
@@ -11,7 +12,7 @@ export default function NewArticle() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState({
     title: '',
-    category: 'Technology',
+    category: 'Software Guides',
     imageUrl: '',
     content: '',
     metaDescription: '',
@@ -105,11 +106,9 @@ export default function NewArticle() {
                   value={formData.category}
                   onChange={e => setFormData({...formData, category: e.target.value})}
                 >
-                  <option value="Technology">Technology</option>
-                  <option value="Business">Business</option>
-                  <option value="Science">Science</option>
-                  <option value="Culture">Culture</option>
-                  <option value="Design">Design</option>
+                  {HUB_CATEGORY_NAMES.map((name) => (
+                    <option key={name} value={name}>{name}</option>
+                  ))}
                 </select>
               </div>
               <div>
