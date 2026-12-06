@@ -17,13 +17,18 @@ function ago(iso: string, now: number): string {
   return `${y} year${y === 1 ? '' : 's'} ago`;
 }
 
-export default function RelativeTime({ iso }: { iso: string }) {
-  const [now, setNow] = useState<number | null>(null);
+export default function RelativeTime({ iso, initialNow }: { iso: string; initialNow?: number }) {
+  // initialNow is the server's render-time clock, passed by the article page.
+  // With it, the " · X ago" suffix is already in the SSR HTML, so the text
+  // never grows on hydration and the meta row never re-wraps. Without it
+  // (other usages), the suffix appears after mount as before.
+  const [now, setNow] = useState<number | null>(initialNow ?? null);
 
   useEffect(() => {
-    setNow(Date.now());
+    if (initialNow === undefined) setNow(Date.now());
     const t = setInterval(() => setNow(Date.now()), 30000);
     return () => clearInterval(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   if (!iso) return <span>Recent</span>;
