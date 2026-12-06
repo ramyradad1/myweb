@@ -109,7 +109,7 @@ async function getArticle(slug: string) {
           // followed by an answer block is a Q/A pair. Without this, those articles
           // emit no FAQPage at all even though they visibly have an FAQ section.
           if (faq.length === 0) {
-            const blocks = m[1].split(/\n\s*\n/).map((b) => b.trim()).filter(Boolean);
+            const blocks = m[1].split(/\n\s*\n/).map((b: string) => b.trim()).filter(Boolean);
             let i = 0;
             while (i + 1 < blocks.length) {
               const qBlock = blocks[i];
