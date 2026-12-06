@@ -27,6 +27,13 @@ export default function AboutPage() {
         </section>
         <section className={styles.section}>
           <div className={styles.contentBlock}>
+            <p>
+              independent, not affiliated with any other company named Technify
+            </p>
+          </div>
+        </section>
+        <section className={styles.section}>
+          <div className={styles.contentBlock}>
             <h2 className={styles.sectionTitle}>About the author</h2>
             <p>
               <strong>Ramy Radad, IT System Specialist.</strong> Technify is written and run by Ramy Radad, who works in IT systems
