@@ -36,8 +36,14 @@ export default function ViewCounter({ slug }: { slug: string }) {
     return () => { cancelled = true; };
   }, [slug]);
 
+  // Reserve the final width up front (covers counts up to 6 digits): the box
+  // is the same size while loading and after the count arrives. This alone
+  // was PR #10 and made CLS worse, because the row's other growing element
+  // (RelativeTime) still grew on hydration; RelativeTime now renders its
+  // final text in the SSR HTML (initialNow), so the row layout is identical
+  // before and after hydration.
   return (
-    <span style={{ display: 'inline-block', minWidth: '5.5em' }} aria-label={views === null ? 'View count loading' : `${views} views`}>
+    <span style={{ display: 'inline-block', minWidth: '9em', minHeight: '1.5em', lineHeight: 1.5, whiteSpace: 'nowrap' }} aria-label={views === null ? 'View count loading' : `${views} views`}>
       {views === null ? '\u00a0' : `\u{1F441}\uFE0F ${views.toLocaleString('en-US')} ${views === 1 ? 'view' : 'views'}`}
     </span>
   );

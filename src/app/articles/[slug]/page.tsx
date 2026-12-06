@@ -382,6 +382,10 @@ export default async function ArticlePage({ params }: Props) {
     })),
   } : null;
 
+  // One clock for the header: both RelativeTime uses render their
+  // final " · X ago" text in the SSR HTML, so the meta row never grows.
+  const renderNow = Date.now();
+
   return (
     <article className={styles.articleContainer}>
       {faqJsonLd && (
@@ -412,9 +416,9 @@ export default async function ArticlePage({ params }: Props) {
               <span>{article.author}</span>
             )}
           </div>
-          <span>📅 <RelativeTime iso={article.isoDate} /></span>
+          <span>📅 <RelativeTime iso={article.isoDate} initialNow={renderNow} /></span>
           {article.modifiedIso !== article.isoDate && (
-            <span>Updated <RelativeTime iso={article.modifiedIso} /></span>
+            <span>Updated <RelativeTime iso={article.modifiedIso} initialNow={renderNow} /></span>
           )}
           <span>⏱️ {article.readTime}</span>
           <ViewCounter slug={article.id} />
