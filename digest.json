@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T20:25:59.231901+00:00",
- "run": 4,
+ "generated": "2026-12-07T02:30:45.614845+00:00",
+ "run": 5,
  "items": [
   {
    "source": "security.org pages",
@@ -18,84 +18,12 @@
    "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-   "date": "2026-12-06T18:36:49+00:00",
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "date": "2026-12-06T21:01:30+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Tired of Windows 11's ads? These Linux distros feel the most like Windows",
-   "url": "https://www.howtogeek.com/tired-of-windows-11s-ads-these-linux-distros-feel-the-most-like-windows/",
-   "date": "2026-12-06T17:30:16+00:00",
-   "score": 2,
-   "topics": [
-    "windows"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "FBI urges automated defenses against AI-powered cyberattacks",
-   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "date": "2026-12-06T17:23:14+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Monash IVF data breach exposes fertility, patient data",
-   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-   "date": "2026-12-06T15:13:25+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "You Can Own 6TB of Encrypted Cloud Storage for $126 Right Now",
-   "url": "https://www.pcmag.com/deals/you-can-own-6tb-of-encrypted-cloud-storage-for-126-right-now",
-   "date": "2026-12-06T14:00:00+00:00",
-   "score": 2,
-   "topics": [
-    "backup"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "My morning routine now runs on one Gemini prompt instead of five apps",
-   "url": "https://www.howtogeek.com/morning-routine-now-runs-on-one-gemini-prompt-instead-of-five-apps/",
-   "date": "2026-12-06T18:30:15+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "This Chinese Open-Source AI Tool Was Reportedly Used in Government Hacks",
-   "url": "https://www.pcmag.com/news/this-chinese-open-source-ai-tool-was-reportedly-used-in-government-hacks",
-   "date": "2026-12-06T16:48:46+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
    ]
   }
  ],
