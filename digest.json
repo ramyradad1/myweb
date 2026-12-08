@@ -1,46 +1,58 @@
 {
- "generated": "2026-12-07T13:12:01.255474+00:00",
- "run": 6,
+ "generated": "2026-12-08T04:20:34.326580+00:00",
+ "run": 7,
  "items": [
   {
-   "source": "Tom's Guide",
+   "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "I tested the Anthros V2 ergonomic office chair and its pelvic support actually improved my posture",
-   "url": "https://www.tomsguide.com/home/home-office/anthros-v2-ergonomic-chair-review",
-   "date": "2026-12-07T09:00:00+00:00",
-   "score": 9,
+   "title": "Keep Your Holidays Scam-Free With Webroot Total Protection for 50% Off",
+   "url": "https://www.pcmag.com/deals/keep-your-holidays-scam-free-with-webroot-total-protection-for-50-off",
+   "date": "2026-12-07T18:55:58+00:00",
+   "score": 7,
    "topics": [
-    "password manager",
+    "vpn",
     "antivirus",
-    "home network",
     "scams/phishing"
    ]
   },
   {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-   "date": "2026-12-07T08:30:41+00:00",
-   "score": 4,
+   "source": "security.org pages",
+   "kind": "competitor",
+   "how": "sitemap: new page",
+   "title": "Identity Theft / Coveron Vs Surfshark Alert",
+   "url": "https://www.security.org/identity-theft/coveron-vs-surfshark-alert/",
+   "date": "2026-12-07T22:27:08+00:00",
+   "score": 5,
    "topics": [
-    "windows",
-    "zero-day/patch"
+    "vpn",
+    "scams/phishing"
    ]
   },
   {
    "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "date": "2026-12-07T06:16:21+00:00",
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "date": "2026-12-07T17:50:04+00:00",
    "score": 4,
    "topics": [
+    "2fa/authenticator",
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "RingCentral RingEX Review: A Feature-Packed VoIP Platform With Standout AI",
+   "url": "https://www.pcmag.com/reviews/ringcentral-ringex",
+   "date": "2026-12-07T16:54:54+00:00",
+   "score": 3,
+   "topics": [
     "windows",
-    "zero-day/patch"
+    "ai tools"
    ]
   },
   {
@@ -56,123 +68,159 @@
    ]
   },
   {
-   "source": "SecurityWeek",
+   "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "US Power Giant NRG Reveals Customer Data Theft",
-   "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-   "date": "2026-12-07T12:49:10+00:00",
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "date": "2026-12-07T22:32:02+00:00",
    "score": 2,
    "topics": [
     "antivirus"
    ]
   },
   {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-   "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-   "date": "2026-12-07T12:00:38+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "NRG Energy discloses data breach exposing customer information",
-   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-   "date": "2026-12-07T11:18:27+00:00",
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "date": "2026-12-07T22:15:18+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
    ]
   },
   {
-   "source": "SecurityWeek",
-   "kind": "trend",
+   "source": "PCMag",
+   "kind": "competitor",
    "how": "rss",
-   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-   "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-   "date": "2026-12-07T11:03:36+00:00",
+   "title": "'Acted in Bad Faith.' Investor Sues Nvidia's Board for Re-Hiring Jensen Huang",
+   "url": "https://www.pcmag.com/news/acted-in-bad-faith-investor-sues-nvidias-board-for-re-hiring-jensen-huang",
+   "date": "2026-12-07T22:12:11+00:00",
    "score": 2,
    "topics": [
-    "zero-day/patch"
+    "scams/phishing"
    ]
   },
   {
-   "source": "SecurityWeek",
-   "kind": "trend",
+   "source": "PCMag",
+   "kind": "competitor",
    "how": "rss",
-   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-   "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-   "date": "2026-12-07T10:49:47+00:00",
+   "title": "Block Ads on 9 Devices Forever: AdGuard\u2019s Family Plan Is Only $15",
+   "url": "https://www.pcmag.com/deals/block-ads-on-9-devices-forever-adguards-family-plan-is-only-15",
+   "date": "2026-12-07T22:00:00+00:00",
    "score": 2,
    "topics": [
-    "zero-day/patch"
+    "scams/phishing"
    ]
   },
   {
    "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-   "date": "2026-12-07T09:34:17+00:00",
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "date": "2026-12-07T18:25:28+00:00",
    "score": 2,
    "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-   "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-   "date": "2026-12-07T07:48:45+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
+    "scams/phishing"
    ]
   },
   {
    "source": "Tom's Guide",
    "kind": "competitor",
    "how": "rss",
-   "title": "I\u2019m hesitant about giving my phone to strangers because I\u2019m afraid of being scammed \u2014 here\u2019s how you can protect yourself from people snooping",
-   "url": "https://www.tomsguide.com/phones/im-hesitant-about-giving-my-phone-to-strangers-because-im-afraid-of-being-scammed-heres-how-you-can-protect-yourself-from-people-snooping",
-   "date": "2026-12-07T07:15:00+00:00",
+   "title": "DoorDash suffers massive data breach in AI-powered cyberattack: 273 million users exposed",
+   "url": "https://www.tomsguide.com/computing/online-security/doordash-suffers-massive-data-breach-in-ai-powered-cyberattack-273-million-users-exposed",
+   "date": "2026-12-07T18:09:06+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "AI Agents Can Now Act on Your Behalf. Here\u2019s What to Watch Out For",
+   "url": "https://www.pcmag.com/articles/ai-agents-can-now-act-on-your-behalf-heres-what-to-watch-out-for",
+   "date": "2026-12-07T16:43:28+00:00",
+   "score": 2,
+   "topics": [
+    "antivirus"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "DoorDash Breach Potentially Affected 274 Million Users",
+   "url": "https://www.pcmag.com/news/doordash-breach-potentially-affected-274-million-users",
+   "date": "2026-12-07T16:07:36+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "date": "2026-12-07T15:00:10+00:00",
+   "score": 2,
+   "topics": [
+    "antivirus"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "date": "2026-12-07T14:51:42+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Get 6 Months Of RingCentral's Exceptional VoIP Phone Service for Free When You Switch Now",
+   "url": "https://www.pcmag.com/deals/get-6-months-of-ringcentrals-exceptional-voip-phone-service-for-free-when",
+   "date": "2026-12-07T13:28:58+00:00",
+   "score": 2,
+   "topics": [
+    "windows"
    ]
   },
   {
    "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "date": "2026-12-07T05:42:14+00:00",
+   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "date": "2026-12-07T12:56:26+00:00",
    "score": 2,
    "topics": [
     "zero-day/patch"
    ]
   },
   {
-   "source": "Tom's Guide",
-   "kind": "competitor",
+   "source": "BleepingComputer",
+   "kind": "trend",
    "how": "rss",
-   "title": "I let ChatGPT plan my Elf on the Shelf mischief \u2014 these 5 ideas are genius",
-   "url": "https://www.tomsguide.com/ai/chatgpt/i-let-chatgpt-plan-my-elf-on-the-shelf-mischief-these-5-ideas-are-genius",
-   "date": "2026-12-07T06:00:00+00:00",
-   "score": 1,
+   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+   "date": "2026-12-07T09:34:17+00:00",
+   "score": 2,
    "topics": [
-    "ai tools"
+    "zero-day/patch"
    ]
   }
  ],

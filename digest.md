@@ -1,38 +1,42 @@
 # Technify monitor digest
 
-Run 6 at 2026-12-07 13:12 UTC. 14 matching items.
+Run 7 at 2026-12-08 04:20 UTC. 18 matching items.
 
 ## Trend articles (last 72 hours)
 
-- [Microsoft warns of Exchange Server zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/) | BleepingComputer | 2026-12-07 | windows, zero-day/patch | score 4 | rss
-- [New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html) | The Hacker News | 2026-12-07 | windows, zero-day/patch | score 4 | rss
-- [US Power Giant NRG Reveals Customer Data Theft](https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/) | SecurityWeek | 2026-12-07 | antivirus | score 2 | rss
-- [Mixpanel Resets Credentials in Response to Cyberattack](https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/) | SecurityWeek | 2026-12-07 | zero-day/patch | score 2 | rss
-- [NRG Energy discloses data breach exposing customer information](https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/) | BleepingComputer | 2026-12-07 | scams/phishing | score 2 | rss
-- [CISA Adds Exploited Azure API Management Vulnerability to KEV](https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/) | SecurityWeek | 2026-12-07 | zero-day/patch | score 2 | rss
-- [Critical PingIDM Vulnerabilities Exploited in Attacks](https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/) | SecurityWeek | 2026-12-07 | zero-day/patch | score 2 | rss
-- [CISA warns of actively exploited Microsoft Azure vulnerability](https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/) | BleepingComputer | 2026-12-07 | zero-day/patch | score 2 | rss
-- [Microsoft Warns of Exploited Exchange Zero-Day](https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/) | SecurityWeek | 2026-12-07 | zero-day/patch | score 2 | rss
-- [Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned](https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html) | The Hacker News | 2026-12-07 | zero-day/patch | score 2 | rss
+- [AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html) | The Hacker News | 2026-12-07 | 2fa/authenticator, scams/phishing | score 4 | rss
+- [Hackers flood GitHub with fake Windows apps to spread infostealers](https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/) | BleepingComputer | 2026-12-07 | antivirus | score 2 | rss
+- [Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/) | BleepingComputer | 2026-12-07 | scams/phishing | score 2 | rss
+- [HashiCorp GitHub breach exposes keys used to publish software](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/) | BleepingComputer | 2026-12-07 | scams/phishing | score 2 | rss
+- [Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem](https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/) | BleepingComputer | 2026-12-07 | antivirus | score 2 | rss
+- [DoorDash hack allegedly exposed 274 million email addresses](https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/) | BleepingComputer | 2026-12-07 | scams/phishing | score 2 | rss
+- [TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html) | The Hacker News | 2026-12-07 | zero-day/patch | score 2 | rss
+- [CISA warns of Microsoft Azure vulnerability exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/) | BleepingComputer | 2026-12-07 | zero-day/patch | score 2 | rss
 
 ## Competitor articles and page updates
 
-- [I tested the Anthros V2 ergonomic office chair and its pelvic support actually improved my posture](https://www.tomsguide.com/home/home-office/anthros-v2-ergonomic-chair-review) | Tom's Guide | 2026-12-07 | password manager, antivirus, home network, scams/phishing | score 9 | rss
+- [Keep Your Holidays Scam-Free With Webroot Total Protection for 50% Off](https://www.pcmag.com/deals/keep-your-holidays-scam-free-with-webroot-total-protection-for-50-off) | PCMag | 2026-12-07 | vpn, antivirus, scams/phishing | score 7 | rss
+- [Identity Theft / Coveron Vs Surfshark Alert](https://www.security.org/identity-theft/coveron-vs-surfshark-alert/) | security.org pages | 2026-12-07 | vpn, scams/phishing | score 5 | sitemap: new page
+- [RingCentral RingEX Review: A Feature-Packed VoIP Platform With Standout AI](https://www.pcmag.com/reviews/ringcentral-ringex) | PCMag | 2026-12-07 | windows, ai tools | score 3 | rss
 - [Vpn / Ddos](https://www.security.org/vpn/ddos/) | security.org pages | 2022-04-22 | vpn | score 3 | sitemap: page updated
-- [I’m hesitant about giving my phone to strangers because I’m afraid of being scammed — here’s how you can protect yourself from people snooping](https://www.tomsguide.com/phones/im-hesitant-about-giving-my-phone-to-strangers-because-im-afraid-of-being-scammed-heres-how-you-can-protect-yourself-from-people-snooping) | Tom's Guide | 2026-12-07 | scams/phishing | score 2 | rss
-- [I let ChatGPT plan my Elf on the Shelf mischief — these 5 ideas are genius](https://www.tomsguide.com/ai/chatgpt/i-let-chatgpt-plan-my-elf-on-the-shelf-mischief-these-5-ideas-are-genius) | Tom's Guide | 2026-12-07 | ai tools | score 1 | rss
+- ['Acted in Bad Faith.' Investor Sues Nvidia's Board for Re-Hiring Jensen Huang](https://www.pcmag.com/news/acted-in-bad-faith-investor-sues-nvidias-board-for-re-hiring-jensen-huang) | PCMag | 2026-12-07 | scams/phishing | score 2 | rss
+- [Block Ads on 9 Devices Forever: AdGuard’s Family Plan Is Only $15](https://www.pcmag.com/deals/block-ads-on-9-devices-forever-adguards-family-plan-is-only-15) | PCMag | 2026-12-07 | scams/phishing | score 2 | rss
+- [DoorDash suffers massive data breach in AI-powered cyberattack: 273 million users exposed](https://www.tomsguide.com/computing/online-security/doordash-suffers-massive-data-breach-in-ai-powered-cyberattack-273-million-users-exposed) | Tom's Guide | 2026-12-07 | scams/phishing | score 2 | rss
+- [AI Agents Can Now Act on Your Behalf. Here’s What to Watch Out For](https://www.pcmag.com/articles/ai-agents-can-now-act-on-your-behalf-heres-what-to-watch-out-for) | PCMag | 2026-12-07 | antivirus | score 2 | rss
+- [DoorDash Breach Potentially Affected 274 Million Users](https://www.pcmag.com/news/doordash-breach-potentially-affected-274-million-users) | PCMag | 2026-12-07 | scams/phishing | score 2 | rss
+- [Get 6 Months Of RingCentral's Exceptional VoIP Phone Service for Free When You Switch Now](https://www.pcmag.com/deals/get-6-months-of-ringcentrals-exceptional-voip-phone-service-for-free-when) | PCMag | 2026-12-07 | windows | score 2 | rss
 
 ## Source status
 
-- BleepingComputer: ok, 15 entries read, 3 matched
+- BleepingComputer: ok, 15 entries read, 6 matched
 - The Hacker News: ok, 50 entries read, 2 matched
 - Krebs on Security: ok, 10 entries read, 0 matched
-- SecurityWeek: ok, 10 entries read, 5 matched
+- SecurityWeek: ok, 10 entries read, 0 matched
 - Malwarebytes Labs: ok, 20 entries read, 0 matched
 - Wired Security: ok, 20 entries read, 0 matched
 - How-To Geek: ok, 10 entries read, 0 matched
 - Comparitech: ok, 10 entries read, 0 matched
-- PCMag: ok, 100 entries read, 0 matched
-- Tom's Guide: ok, 50 entries read, 3 matched
-- security.org pages: ok, 980 entries read, 1 matched
+- PCMag: ok, 100 entries read, 7 matched
+- Tom's Guide: ok, 50 entries read, 1 matched
+- security.org pages: ok, 983 entries read, 2 matched
 - security.org resources: ok, 59 entries read, 0 matched
