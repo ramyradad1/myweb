@@ -1,57 +1,68 @@
 # Technify monitor digest
 
-Run 12 at 2026-12-11 05:49 UTC. 33 matching items.
+Run 13 at 2026-12-11 23:21 UTC. 46 matching items.
 
 ## Trend articles (last 72 hours)
 
-- [Exposed ransomware server reveals 238 compromised FortiGate firewalls](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/) | BleepingComputer | 2026-12-10 | antivirus, scams/phishing | score 4 | rss
-- [Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html) | The Hacker News | 2026-12-11 | zero-day/patch | score 2 | rss
-- [New TurnTag ICS malware changed settings in attacks on water utilities](https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/) | BleepingComputer | 2026-12-10 | antivirus | score 2 | rss
-- [Microsoft releases emergency patch for new IIS zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/) | BleepingComputer | 2026-12-10 | zero-day/patch | score 2 | rss
-- [ShinyHunters FBI breach exposed sensitive data of at least 100,000 people](https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/) | BleepingComputer | 2026-12-10 | scams/phishing | score 2 | rss
-- [Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html) | The Hacker News | 2026-12-10 | zero-day/patch | score 2 | rss
-- [Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html) | The Hacker News | 2026-12-10 | zero-day/patch | score 2 | rss
-- [ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories](https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html) | The Hacker News | 2026-12-10 | antivirus | score 2 | rss
-- [Fortinet warns of critical FortiManager flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/) | BleepingComputer | 2026-12-10 | zero-day/patch | score 2 | rss
-- [Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace](https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html) | The Hacker News | 2026-12-10 | antivirus | score 2 | rss
-- [Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV](https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/) | SecurityWeek | 2026-12-10 | zero-day/patch | score 2 | rss
-- [Nestlé confirms cyberattack impacting customer, partner data](https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/) | BleepingComputer | 2026-12-10 | scams/phishing | score 2 | rss
-- [Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html) | The Hacker News | 2026-12-10 | zero-day/patch | score 2 | rss
-- [Malwarebytes earns PCMag Editors’ Choice, five Readers’ Choice wins, and a perfect AV-TEST score](https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-pcmag-editors-choice-five-readers-choice-wins-and-a-perfect-av-test-score) | Malwarebytes Labs | 2026-12-10 | antivirus | score 2 | rss
-- [New Mac malware hides your browser from you while hackers use it](https://www.malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it) | Malwarebytes Labs | 2026-12-10 | antivirus | score 2 | rss
-- [10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs](https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/) | SecurityWeek | 2026-12-10 | antivirus | score 2 | rss
-- [Fortinet Warns of Exploited FortiManager Vulnerability](https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/) | SecurityWeek | 2026-12-10 | zero-day/patch | score 2 | rss
-- [The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It](https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html) | The Hacker News | 2026-12-10 | antivirus | score 2 | rss
-- [Microsoft fixes printing issues triggered by security updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/) | BleepingComputer | 2026-12-10 | zero-day/patch | score 2 | rss
-- [F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities](https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/) | SecurityWeek | 2026-12-10 | zero-day/patch | score 2 | rss
-- [Cisco warns of new Secure Email Gateway zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/) | BleepingComputer | 2026-12-10 | zero-day/patch | score 2 | rss
-- [Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday](https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday) | Malwarebytes Labs | 2026-12-10 | ai tools | score 1 | rss
-- [ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix](https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/) | BleepingComputer | 2026-12-10 | ai tools | score 1 | rss
+- [Hackers reportedly breached two Pentagon networks](https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks) | Malwarebytes Labs | 2026-12-11 | scams/phishing, ai tools | score 3 | rss
+- [Ryanair data breach at payment provider impacts 500,000 passengers](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/) | BleepingComputer | 2026-12-11 | scams/phishing | score 2 | rss
+- [FL Studio tells users 'please update' to fix code execution flaw](https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/) | BleepingComputer | 2026-12-11 | zero-day/patch | score 2 | rss
+- [Police seize Chaos ransomware sites, confirm link to BlackSuit](https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/) | BleepingComputer | 2026-12-11 | antivirus | score 2 | rss
+- [Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html) | The Hacker News | 2026-12-11 | zero-day/patch | score 2 | rss
+- [In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban](https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/) | SecurityWeek | 2026-12-11 | antivirus | score 2 | rss
+- [Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html) | The Hacker News | 2026-12-11 | zero-day/patch | score 2 | rss
+- [Authorities Dismantle Chaos Ransomware Infrastructure](https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/) | SecurityWeek | 2026-12-11 | antivirus | score 2 | rss
+- [GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html) | The Hacker News | 2026-12-11 | scams/phishing | score 2 | rss
+- [Avant Data Breach Impacts Close to 11 Million People](https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/) | SecurityWeek | 2026-12-11 | scams/phishing | score 2 | rss
+- [GitHub says hackers breached 4,300 internal repos in May incident](https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/) | BleepingComputer | 2026-12-11 | scams/phishing | score 2 | rss
+- [Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability](https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/) | SecurityWeek | 2026-12-11 | zero-day/patch | score 2 | rss
+- [F5 warns of BIG-IP APM, AI security zero-days exploited in attacks](https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/) | BleepingComputer | 2026-12-11 | zero-day/patch | score 2 | rss
+- [SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html) | The Hacker News | 2026-12-11 | zero-day/patch | score 2 | rss
+- [Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw](https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/) | SecurityWeek | 2026-12-11 | zero-day/patch | score 2 | rss
+- [Microsoft confirms Windows Hello issues after December updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/) | BleepingComputer | 2026-12-11 | zero-day/patch | score 2 | rss
+- [Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass](https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html) | The Hacker News | 2026-12-11 | zero-day/patch | score 2 | rss
+- [Hackers reportedly breach US Cyber Command, target Pentagon](https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/) | BleepingComputer | 2026-12-11 | scams/phishing | score 2 | rss
+- [Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud](https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html) | The Hacker News | 2026-12-11 | scams/phishing | score 2 | rss
 
 ## Competitor articles and page updates
 
-- [NemesIIS Flaw in Windows Server Software Now Widely Exploited](https://www.pcmag.com/news/nemesiis-flaw-in-windows-server-software-now-widely-exploited) | PCMag | 2026-12-10 | antivirus, zero-day/patch | score 4 | rss
-- [Vpn / Surfshark Vs Avast Vpn](https://www.security.org/vpn/surfshark-vs-avast-vpn/) | security.org pages | 2026-12-10 | vpn | score 3 | sitemap: page updated
+- [Vpn / Best / Router](https://www.security.org/vpn/best/router/) | security.org pages | 2026-12-11 | vpn, home network | score 5 | sitemap: page updated
+- [Antivirus / Best / Vpn](https://www.security.org/antivirus/best/vpn/) | security.org pages | 2026-12-11 | vpn, antivirus | score 5 | sitemap: page updated
+- [Hackers Stole Your DoorDash Address, Your PC Needs an Emergency Patch, and Your Mac Might Be Watched](https://www.pcmag.com/news/hackers-stole-your-doordash-address-your-pc-needs-an-emergency-patch-and) | PCMag | 2026-12-11 | antivirus, scams/phishing | score 4 | rss
+- [Vpn / Best / Crypto](https://www.security.org/vpn/best/crypto/) | security.org pages | 2026-12-11 | vpn | score 3 | sitemap: page updated
+- [Vpn / Best / No Log](https://www.security.org/vpn/best/no-log/) | security.org pages | 2026-12-11 | vpn | score 3 | sitemap: page updated
+- [Vpn / Best / Korea](https://www.security.org/vpn/best/korea/) | security.org pages | 2026-12-11 | vpn | score 3 | sitemap: page updated
+- [Vpn / Best / Japan](https://www.security.org/vpn/best/japan/) | security.org pages | 2026-12-11 | vpn | score 3 | sitemap: page updated
+- [Vpn / Best / Tiktok](https://www.security.org/vpn/best/tiktok/) | security.org pages | 2026-12-11 | vpn | score 3 | sitemap: page updated
+- [Vpn / Best / Singapore](https://www.security.org/vpn/best/singapore/) | security.org pages | 2026-12-11 | vpn | score 3 | sitemap: page updated
+- [Vpn / Best / Multi Device](https://www.security.org/vpn/best/multi-device/) | security.org pages | 2026-12-11 | vpn | score 3 | sitemap: page updated
+- [Vpn / Best / Lifetime](https://www.security.org/vpn/best/lifetime/) | security.org pages | 2026-12-11 | vpn | score 3 | sitemap: page updated
+- [Vpn / Best / Australia](https://www.security.org/vpn/best/australia/) | security.org pages | 2026-12-11 | vpn | score 3 | sitemap: page updated
+- [Vpn / Best / Germany](https://www.security.org/vpn/best/germany/) | security.org pages | 2026-12-11 | vpn | score 3 | sitemap: page updated
+- [Vpn / Best / Free Torrenting](https://www.security.org/vpn/best/free-torrenting/) | security.org pages | 2026-12-11 | vpn | score 3 | sitemap: page updated
+- [Vpn / Ssid](https://www.security.org/vpn/ssid/) | security.org pages | 2026-12-11 | vpn | score 3 | sitemap: page updated
+- [Vpn / Ipvanish](https://www.security.org/vpn/ipvanish/) | security.org pages | 2026-12-11 | vpn | score 3 | sitemap: page updated
+- [Vpn / Change Iphone Location](https://www.security.org/vpn/change-iphone-location/) | security.org pages | 2026-12-11 | vpn | score 3 | sitemap: page updated
+- [Vpn / Vpnsecure / Review](https://www.security.org/vpn/vpnsecure/review/) | security.org pages | 2026-12-11 | vpn | score 3 | sitemap: page updated
+- [Vpn / Expressvpn / Fortify](https://www.security.org/vpn/expressvpn/fortify/) | security.org pages | 2026-12-11 | vpn | score 3 | sitemap: new page
 - [Vpn / Ddos](https://www.security.org/vpn/ddos/) | security.org pages | 2022-04-22 | vpn | score 3 | sitemap: page updated
-- [Not Just NemesIIS: Microsoft Discloses Similar Flaw Also Being Exploited](https://www.pcmag.com/news/not-just-nemesiis-microsoft-discloses-similar-flaw-also-being-exploited) | PCMag | 2026-12-10 | zero-day/patch | score 2 | rss
-- [Microsoft rushes out an emergency IIS patch for a zero-day under active attack](https://www.howtogeek.com/microsoft-rushes-out-an-emergency-iis-patch-for-a-zero-day-under-active-attack/) | How-To Geek | 2026-12-10 | zero-day/patch | score 2 | rss
-- [Microsoft’s latest Windows 11 patch mutes Bluetooth calls for Phone Link users](https://www.howtogeek.com/microsoft-windows-11-patch-breaks-bluetooth-calling/) | How-To Geek | 2026-12-10 | windows | score 2 | rss
-- [DoorDash Faces Class-Action Lawsuit Over Data Breach](https://www.pcmag.com/news/doordash-faces-class-action-lawsuit-over-data-breach) | PCMag | 2026-12-10 | scams/phishing | score 2 | rss
-- [Holiday Savings Are Still Live: Get Gemini, Claude, and More Forever For $70](https://www.pcmag.com/deals/holiday-savings-are-still-live-get-gemini-claude-and-more-forever-for-70) | PCMag | 2026-12-10 | ai tools | score 1 | rss
-- [ChatGPT Now Steps in When Users Are 'Fixated on Violence'](https://www.pcmag.com/news/chatgpt-now-steps-in-when-users-are-fixated-on-violence) | PCMag | 2026-12-10 | ai tools | score 1 | rss
-- [Google 'Minis' Are Gemini AI Agents Built for Small, Repeatable Work Tasks](https://www.pcmag.com/news/google-minis-are-gemini-ai-agents-built-for-small-repeatable-work-tasks) | PCMag | 2026-12-10 | ai tools | score 1 | rss
+- [20TB of End-to-End Encrypted Cloud Storage Drops to $315 for Life](https://www.pcmag.com/deals/20tb-of-end-to-end-encrypted-cloud-storage-drops-to-315-for-life) | PCMag | 2026-12-11 | backup | score 2 | rss
+- [Microsoft releases emergency Windows 11 patch to fix a huge flaw that attackers are already using](https://www.tomsguide.com/computing/windows-operating-systems/microsoft-releases-emergency-windows-11-patch-to-fix-a-huge-flaw-that-attackers-are-already-using) | Tom's Guide | 2026-12-11 | windows | score 2 | rss
+- [ChatGPT is learning to hear the things you leave unsaid](https://www.howtogeek.com/chatgpt-is-learning-to-hear-the-things-you-leave-unsaid/) | How-To Geek | 2026-12-11 | ai tools | score 1 | rss
+- [Data Removal / Chatgpt](https://www.security.org/data-removal/chatgpt/) | security.org pages | 2026-12-11 | ai tools | score 1 | sitemap: new page
+- [Apple HomeView Adds Support for ChatGPT, Gemini, Claude with 27.3 Update](https://www.pcmag.com/news/apple-homeview-adds-support-for-chatgpt-gemini-claude-with-273-update) | PCMag | 2026-12-11 | ai tools | score 1 | rss
 
 ## Source status
 
-- BleepingComputer: ok, 15 entries read, 9 matched
-- The Hacker News: ok, 50 entries read, 7 matched
+- BleepingComputer: ok, 15 entries read, 7 matched
+- The Hacker News: ok, 50 entries read, 6 matched
 - Krebs on Security: ok, 10 entries read, 0 matched
-- SecurityWeek: ok, 10 entries read, 4 matched
-- Malwarebytes Labs: ok, 20 entries read, 3 matched
+- SecurityWeek: ok, 10 entries read, 5 matched
+- Malwarebytes Labs: ok, 20 entries read, 1 matched
 - Wired Security: ok, 20 entries read, 0 matched
-- How-To Geek: ok, 10 entries read, 2 matched
+- How-To Geek: ok, 10 entries read, 1 matched
 - Comparitech: ok, 10 entries read, 0 matched
-- PCMag: ok, 100 entries read, 6 matched
-- Tom's Guide: ok, 50 entries read, 0 matched
-- security.org pages: ok, 985 entries read, 2 matched
+- PCMag: ok, 100 entries read, 3 matched
+- Tom's Guide: ok, 50 entries read, 3 matched
+- security.org pages: ok, 987 entries read, 20 matched
 - security.org resources: ok, 59 entries read, 0 matched
