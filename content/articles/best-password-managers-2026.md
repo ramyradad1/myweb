@@ -32,7 +32,7 @@ News checked December 11, 2026. On November 25, 2026, 1Password disclosed an inc
 
 1Password said it never asks for your account password or Secret Key. On December 2, a fake 1Password email claimed a vault export had started, with 64 items.
 
-This is the same playbook from January. LastPass warned that hackers were impersonating it in fake maintenance emails telling users to back up their vaults in 24 hours. The campaign began January 19, 2026. The emails linked a button that read "Create Backup Now".
+This is the same playbook from January. LastPass warned that hackers were impersonating it in fake maintenance emails telling users to back up their vaults in 24 hours. The campaign, Operation VaultBackup, began January 19, 2026. The emails linked a button that read "Create Backup Now".
 
 No password manager asks you to back up your vault by email link. Do not click. Open the app yourself.
 
