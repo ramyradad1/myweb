@@ -1,249 +1,33 @@
 {
- "generated": "2026-12-11T23:21:57.693911+00:00",
- "run": 13,
+ "generated": "2026-12-12T14:43:57.201507+00:00",
+ "run": 14,
  "items": [
   {
-   "source": "security.org pages",
+   "source": "Tom's Guide",
    "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Router",
-   "url": "https://www.security.org/vpn/best/router/",
-   "date": "2026-12-11T23:05:39+00:00",
-   "score": 5,
+   "how": "rss",
+   "title": "I just installed my first flush-mounted TV \u2014 here\u2019s what I got right and what I got wrong",
+   "url": "https://www.tomsguide.com/tvs/i-just-installed-my-first-flush-mounted-tv-heres-what-i-got-right-and-what-i-got-wrong",
+   "date": "2026-12-12T10:00:00+00:00",
+   "score": 9,
    "topics": [
-    "vpn",
-    "home network"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Antivirus / Best / Vpn",
-   "url": "https://www.security.org/antivirus/best/vpn/",
-   "date": "2026-12-11T22:31:51+00:00",
-   "score": 5,
-   "topics": [
-    "vpn",
-    "antivirus"
+    "password manager",
+    "antivirus",
+    "home network",
+    "scams/phishing"
    ]
   },
   {
    "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "Hackers Stole Your DoorDash Address, Your PC Needs an Emergency Patch, and Your Mac Might Be Watched",
-   "url": "https://www.pcmag.com/news/hackers-stole-your-doordash-address-your-pc-needs-an-emergency-patch-and",
-   "date": "2026-12-11T13:00:00+00:00",
-   "score": 4,
+   "title": "I Tested VPNs With Built-In Antivirus. One Missed Nearly a Third of Malware",
+   "url": "https://www.pcmag.com/explainers/i-tested-vpns-with-built-in-antivirus-one-missed-nearly-a-third-of-malware",
+   "date": "2026-12-12T13:00:00+00:00",
+   "score": 5,
    "topics": [
-    "antivirus",
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Crypto",
-   "url": "https://www.security.org/vpn/best/crypto/",
-   "date": "2026-12-11T23:03:01+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / No Log",
-   "url": "https://www.security.org/vpn/best/no-log/",
-   "date": "2026-12-11T23:01:27+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Korea",
-   "url": "https://www.security.org/vpn/best/korea/",
-   "date": "2026-12-11T22:57:38+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Japan",
-   "url": "https://www.security.org/vpn/best/japan/",
-   "date": "2026-12-11T22:55:55+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Tiktok",
-   "url": "https://www.security.org/vpn/best/tiktok/",
-   "date": "2026-12-11T22:54:14+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Singapore",
-   "url": "https://www.security.org/vpn/best/singapore/",
-   "date": "2026-12-11T22:51:58+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Multi Device",
-   "url": "https://www.security.org/vpn/best/multi-device/",
-   "date": "2026-12-11T22:48:59+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Lifetime",
-   "url": "https://www.security.org/vpn/best/lifetime/",
-   "date": "2026-12-11T22:45:19+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Australia",
-   "url": "https://www.security.org/vpn/best/australia/",
-   "date": "2026-12-11T22:40:45+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Germany",
-   "url": "https://www.security.org/vpn/best/germany/",
-   "date": "2026-12-11T22:38:07+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Free Torrenting",
-   "url": "https://www.security.org/vpn/best/free-torrenting/",
-   "date": "2026-12-11T22:27:56+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Ssid",
-   "url": "https://www.security.org/vpn/ssid/",
-   "date": "2026-12-11T22:23:49+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Ipvanish",
-   "url": "https://www.security.org/vpn/ipvanish/",
-   "date": "2026-12-11T22:18:20+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Change Iphone Location",
-   "url": "https://www.security.org/vpn/change-iphone-location/",
-   "date": "2026-12-11T22:15:28+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Vpnsecure / Review",
-   "url": "https://www.security.org/vpn/vpnsecure/review/",
-   "date": "2026-12-11T22:11:36+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: new page",
-   "title": "Vpn / Expressvpn / Fortify",
-   "url": "https://www.security.org/vpn/expressvpn/fortify/",
-   "date": "2026-12-11T19:16:15+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "Malwarebytes Labs",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Hackers reportedly breached two Pentagon networks",
-   "url": "https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks",
-   "date": "2026-12-11T14:30:18+00:00",
-   "score": 3,
-   "topics": [
-    "scams/phishing",
-    "ai tools"
+    "vpn",
+    "antivirus"
    ]
   },
   {
@@ -259,240 +43,24 @@
    ]
   },
   {
-   "source": "PCMag",
+   "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "20TB of End-to-End Encrypted Cloud Storage Drops to $315 for Life",
-   "url": "https://www.pcmag.com/deals/20tb-of-end-to-end-encrypted-cloud-storage-drops-to-315-for-life",
-   "date": "2026-12-11T23:00:00+00:00",
+   "title": "How to turn your Windows PC into a Wi-Fi hotspot",
+   "url": "https://www.howtogeek.com/214080/how-to-turn-your-windows-pc-into-a-wi-fi-hotspot/",
+   "date": "2026-12-12T14:15:14+00:00",
    "score": 2,
    "topics": [
-    "backup"
+    "home network"
    ]
   },
   {
    "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "date": "2026-12-11T20:16:48+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "Tom's Guide",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Microsoft releases emergency Windows 11 patch to fix a huge flaw that attackers are already using",
-   "url": "https://www.tomsguide.com/computing/windows-operating-systems/microsoft-releases-emergency-windows-11-patch-to-fix-a-huge-flaw-that-attackers-are-already-using",
-   "date": "2026-12-11T19:21:13+00:00",
-   "score": 2,
-   "topics": [
-    "windows"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "FL Studio tells users 'please update' to fix code execution flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "date": "2026-12-11T17:30:58+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-   "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-   "date": "2026-12-11T17:09:20+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-   "date": "2026-12-11T16:41:37+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
-   "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
-   "date": "2026-12-11T15:25:18+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-   "date": "2026-12-11T13:37:18+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-   "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-   "date": "2026-12-11T12:15:28+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-   "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-   "date": "2026-12-11T12:00:03+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Avant Data Breach Impacts Close to 11 Million People",
-   "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-   "date": "2026-12-11T11:54:55+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-   "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-   "date": "2026-12-11T10:58:58+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-   "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
-   "date": "2026-12-11T10:42:05+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-   "date": "2026-12-11T09:34:17+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-   "date": "2026-12-11T09:19:37+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-   "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-   "date": "2026-12-11T08:56:38+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Microsoft confirms Windows Hello issues after December updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-   "date": "2026-12-11T08:23:15+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-   "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-   "date": "2026-12-11T07:06:30+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-   "date": "2026-12-11T07:04:46+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-   "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-   "date": "2026-12-11T06:35:13+00:00",
+   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "date": "2026-12-12T14:10:19+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
@@ -502,33 +70,45 @@
    "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "ChatGPT is learning to hear the things you leave unsaid",
-   "url": "https://www.howtogeek.com/chatgpt-is-learning-to-hear-the-things-you-leave-unsaid/",
-   "date": "2026-12-11T21:26:15+00:00",
-   "score": 1,
+   "title": "5 free, open-source alternatives to Google Authenticator",
+   "url": "https://www.howtogeek.com/5-free-open-source-alternatives-to-google-authenticator/",
+   "date": "2026-12-12T14:00:15+00:00",
+   "score": 2,
    "topics": [
-    "ai tools"
+    "2fa/authenticator"
    ]
   },
   {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: new page",
-   "title": "Data Removal / Chatgpt",
-   "url": "https://www.security.org/data-removal/chatgpt/",
-   "date": "2026-12-11T20:14:05+00:00",
-   "score": 1,
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "date": "2026-12-12T10:53:27+00:00",
+   "score": 2,
    "topics": [
-    "ai tools"
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "How-To Geek",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "How to log In as administrator on Windows 11 or 10",
+   "url": "https://www.howtogeek.com/786907/how-to-log-in-as-administrator-on-windows-10-or-11/",
+   "date": "2026-12-12T01:05:15+00:00",
+   "score": 2,
+   "topics": [
+    "windows"
    ]
   },
   {
    "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "Apple HomeView Adds Support for ChatGPT, Gemini, Claude with 27.3 Update",
-   "url": "https://www.pcmag.com/news/apple-homeview-adds-support-for-chatgpt-gemini-claude-with-273-update",
-   "date": "2026-12-11T12:52:09+00:00",
+   "title": "Nano Banana 3 Is Eerily Good at Editing Photos: 10 Tricks to Try in Gemini",
+   "url": "https://www.pcmag.com/news/nano-banana-3-is-eerily-good-at-editing-photos-10-tricks-to-try-in-gemini",
+   "date": "2026-12-12T13:00:00+00:00",
    "score": 1,
    "topics": [
     "ai tools"
@@ -538,21 +118,9 @@
    "source": "Tom's Guide",
    "kind": "competitor",
    "how": "rss",
-   "title": "Apple HomeView gets a major update \u2014 ChatGPT, Claude, Gemini and more are coming to the smart home hub",
-   "url": "https://www.tomsguide.com/home/smart-home/apple-homeview-gets-a-major-update-chatgpt-claude-gemini-and-more-are-coming-to-the-smart-home-hub",
-   "date": "2026-12-11T12:17:14+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
-   ]
-  },
-  {
-   "source": "Tom's Guide",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "ChatGPT Dots can now hunt for jobs while you sleep \u2014 here's how to set it up",
-   "url": "https://www.tomsguide.com/ai/chatgpt-dots-can-now-hunt-for-jobs-while-you-sleep-heres-how-to-set-it-up",
-   "date": "2026-12-11T06:15:00+00:00",
+   "title": "Google's new Gemini models can transcribe 8 hours of audio \u2014 I put them to the test",
+   "url": "https://www.tomsguide.com/ai/google-gemini/googles-new-gemini-models-can-transcribe-8-hours-of-audio-i-put-them-to-the-test",
+   "date": "2026-12-12T05:45:00+00:00",
    "score": 1,
    "topics": [
     "ai tools"
