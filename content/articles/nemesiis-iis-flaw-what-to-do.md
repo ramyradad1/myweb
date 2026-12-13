@@ -1,7 +1,7 @@
 ---
 slug: nemesiis-iis-flaw-what-to-do
 title: "NemesIIS IIS Flaw: Patch, Reboot, Then Check"
-metaDescription: "The NemesIIS flaw in Microsoft IIS is being exploited now, with ransomware reported December 12, 2026. Here is what server owners must patch, reboot, and check."
+metaDescription: "The NemesIIS flaw in Microsoft IIS is being exploited, with ransomware reported December 12, 2026. Here is what server owners must patch, reboot, and check."
 category: security-privacy
 tags:
   - nemesiis
