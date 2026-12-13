@@ -13,6 +13,7 @@ export const REPO_FALLBACK_SLUGS = [
   'best-free-vpn-2026',
   'nordvpn-vs-expressvpn-2026',
   'vite-dev-server-flaw-cve-2026-140097-what-to-do',
+  'nemesiis-iis-flaw-what-to-do',
 ];
 
 function parseFrontmatter(raw: string) {
