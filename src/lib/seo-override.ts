@@ -11,6 +11,7 @@ export const SEO_OVERRIDES: Record<
     metaDescription: string;
     updatedAt?: string;
     faq?: { q: string; a: string }[];
+    contentReplacements?: [string, string][];
   }
 > = {
   'bitwarden-vs-1password-which-password-manager': {
@@ -64,5 +65,8 @@ export const SEO_OVERRIDES: Record<
     metaDescription:
       'Renew an expired Entra app registration certificate safely: add the new cert, update the app, verify the Key ID, then remove the old one.',
     updatedAt: '2026-12-13T00:00:00.000Z',
+    contentReplacements: [
+      ['Last updated: December 9, 2026', 'Last updated: December 13, 2026'],
+    ],
   },
 };
