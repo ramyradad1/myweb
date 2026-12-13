@@ -61,6 +61,7 @@ export async function loadRepoFallbackArticle(slug: string) {
       tags: Array.isArray(meta.tags) ? meta.tags : [],
       author: meta.author,
       heroImage: meta.hero,
+      heroCredit: meta.heroCredit,
       status: 'published',
       publishedAt: `${date}T00:00:00.000Z`,
       createdAt: `${date}T00:00:00.000Z`,
