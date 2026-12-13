@@ -14,6 +14,8 @@ export const REPO_FALLBACK_SLUGS = [
   'nordvpn-vs-expressvpn-2026',
   'vite-dev-server-flaw-cve-2026-140097-what-to-do',
   'nemesiis-iis-flaw-what-to-do',
+  'ledger-taproot-flaw-move-funds',
+  'teamviewer-critical-flaw-update',
 ];
 
 function parseFrontmatter(raw: string) {
