@@ -71,6 +71,11 @@ async function getArticle(slug: string) {
         data.title = seoOverride.title;
         data.metaDescription = seoOverride.metaDescription;
         if (seoOverride.updatedAt) data.updatedAt = seoOverride.updatedAt;
+        if (seoOverride.contentReplacements && typeof data.content === 'string') {
+          for (const [from, to] of seoOverride.contentReplacements) {
+            data.content = data.content.split(from).join(to);
+          }
+        }
       }
       if (!isPublicArticleStatus(data.status)) return null;
       const dates = articleTimestamps(data as Record<string, unknown>);
