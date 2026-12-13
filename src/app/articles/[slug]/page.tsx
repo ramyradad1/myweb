@@ -4,6 +4,7 @@ import { notFound, permanentRedirect } from 'next/navigation';
 import styles from './page.module.css';
 import { supabase } from '@/lib/supabase';
 import { loadRepoFallbackArticle } from '@/lib/repo-fallback';
+import { SEO_OVERRIDES } from '@/lib/seo-override';
 import { categoryPath, displayCategory } from '@/lib/categories';
 import {
   absoluteUrl,
@@ -64,6 +65,13 @@ async function getArticle(slug: string) {
 
     if (rows && rows.length > 0) {
       const data = rows[0];
+      // Temporary SEO override (13 Dec 2026): remove with src/lib/seo-override.ts.
+      const seoOverride = SEO_OVERRIDES[slug];
+      if (seoOverride) {
+        data.title = seoOverride.title;
+        data.metaDescription = seoOverride.metaDescription;
+        if (seoOverride.updatedAt) data.updatedAt = seoOverride.updatedAt;
+      }
       if (!isPublicArticleStatus(data.status)) return null;
       const dates = articleTimestamps(data as Record<string, unknown>);
       const pubDate = new Date(dates.published);
@@ -183,6 +191,10 @@ async function getArticle(slug: string) {
         }
       }
 
+      if (seoOverride?.faq) {
+        faq.length = 0;
+        faq.push(...seoOverride.faq);
+      }
       const { data: likeCount } = await supabase.rpc('article_like_count', { p_slug: data.slug });
       const readMins = Math.max(1, Math.ceil(htmlContent.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length / 200));
       // Extract a text-only description for meta tags
