@@ -1,33 +1,18 @@
 {
- "generated": "2026-12-12T14:43:57.201507+00:00",
- "run": 14,
+ "generated": "2026-12-13T05:57:07.087122+00:00",
+ "run": 15,
  "items": [
-  {
-   "source": "Tom's Guide",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "I just installed my first flush-mounted TV \u2014 here\u2019s what I got right and what I got wrong",
-   "url": "https://www.tomsguide.com/tvs/i-just-installed-my-first-flush-mounted-tv-heres-what-i-got-right-and-what-i-got-wrong",
-   "date": "2026-12-12T10:00:00+00:00",
-   "score": 9,
-   "topics": [
-    "password manager",
-    "antivirus",
-    "home network",
-    "scams/phishing"
-   ]
-  },
   {
    "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "I Tested VPNs With Built-In Antivirus. One Missed Nearly a Third of Malware",
-   "url": "https://www.pcmag.com/explainers/i-tested-vpns-with-built-in-antivirus-one-missed-nearly-a-third-of-malware",
-   "date": "2026-12-12T13:00:00+00:00",
-   "score": 5,
+   "title": "Score an Easy PC Upgrade With Windows 11 Pro for Just $10",
+   "url": "https://www.pcmag.com/deals/score-an-easy-pc-upgrade-with-windows-11-pro-for-just-10",
+   "date": "2026-12-12T15:00:00+00:00",
+   "score": 3,
    "topics": [
-    "vpn",
-    "antivirus"
+    "windows",
+    "ai tools"
    ]
   },
   {
@@ -46,81 +31,57 @@
    "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "How to turn your Windows PC into a Wi-Fi hotspot",
-   "url": "https://www.howtogeek.com/214080/how-to-turn-your-windows-pc-into-a-wi-fi-hotspot/",
-   "date": "2026-12-12T14:15:14+00:00",
-   "score": 2,
-   "topics": [
-    "home network"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-   "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-   "date": "2026-12-12T14:10:19+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "5 free, open-source alternatives to Google Authenticator",
-   "url": "https://www.howtogeek.com/5-free-open-source-alternatives-to-google-authenticator/",
-   "date": "2026-12-12T14:00:15+00:00",
-   "score": 2,
-   "topics": [
-    "2fa/authenticator"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-   "date": "2026-12-12T10:53:27+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "How to log In as administrator on Windows 11 or 10",
-   "url": "https://www.howtogeek.com/786907/how-to-log-in-as-administrator-on-windows-10-or-11/",
-   "date": "2026-12-12T01:05:15+00:00",
+   "title": "How to turn on a microphone on Windows 10 and 11",
+   "url": "https://www.howtogeek.com/817994/turn-on-microphone-windows/",
+   "date": "2026-12-13T02:04:36+00:00",
    "score": 2,
    "topics": [
     "windows"
    ]
   },
   {
-   "source": "PCMag",
+   "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "Nano Banana 3 Is Eerily Good at Editing Photos: 10 Tricks to Try in Gemini",
-   "url": "https://www.pcmag.com/news/nano-banana-3-is-eerily-good-at-editing-photos-10-tricks-to-try-in-gemini",
-   "date": "2026-12-12T13:00:00+00:00",
-   "score": 1,
+   "title": "6 Windows tools from the 1990s that still ship with Windows 11",
+   "url": "https://www.howtogeek.com/6-windows-tools-from-the-1990s-that-still-ship-with-windows-11/",
+   "date": "2026-12-12T21:00:14+00:00",
+   "score": 2,
    "topics": [
-    "ai tools"
+    "windows"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "date": "2026-12-12T17:50:56+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
    ]
   },
   {
    "source": "Tom's Guide",
    "kind": "competitor",
    "how": "rss",
-   "title": "Google's new Gemini models can transcribe 8 hours of audio \u2014 I put them to the test",
-   "url": "https://www.tomsguide.com/ai/google-gemini/googles-new-gemini-models-can-transcribe-8-hours-of-audio-i-put-them-to-the-test",
-   "date": "2026-12-12T05:45:00+00:00",
+   "title": "Already over GTA VI? This free AI tool lets you make your own video games in minutes",
+   "url": "https://www.tomsguide.com/ai/already-over-gta-vi-this-free-ai-tool-lets-you-make-your-own-video-games-in-minutes",
+   "date": "2026-12-13T05:45:00+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
+   ]
+  },
+  {
+   "source": "How-To Geek",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "I\u2019ve used ChatGPT Dots and Meta Muse, but Hark is the AI assistant I keep coming back to",
+   "url": "https://www.howtogeek.com/used-chatgpt-dots-meta-muse-but-hark-ai-assistant-keep-coming-back-to/",
+   "date": "2026-12-12T22:00:14+00:00",
    "score": 1,
    "topics": [
     "ai tools"
