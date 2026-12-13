@@ -8,8 +8,7 @@ import path from 'path';
 export const REPO_FALLBACK_SLUGS = [
   'free-vpn-safety-checklist',
   'best-free-antivirus-windows-2026',
-  'best-password-managers-2026',
-  'best-free-vpn-2026',
+  'password-manager-vs-browser-built-in',
 ];
 
 function parseFrontmatter(raw: string) {
