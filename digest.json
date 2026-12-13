@@ -1,20 +1,7 @@
 {
- "generated": "2026-12-13T05:57:07.087122+00:00",
- "run": 15,
+ "generated": "2026-12-13T21:25:45.542148+00:00",
+ "run": 16,
  "items": [
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Score an Easy PC Upgrade With Windows 11 Pro for Just $10",
-   "url": "https://www.pcmag.com/deals/score-an-easy-pc-upgrade-with-windows-11-pro-for-just-10",
-   "date": "2026-12-12T15:00:00+00:00",
-   "score": 3,
-   "topics": [
-    "windows",
-    "ai tools"
-   ]
-  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -28,60 +15,60 @@
    ]
   },
   {
-   "source": "How-To Geek",
+   "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "How to turn on a microphone on Windows 10 and 11",
-   "url": "https://www.howtogeek.com/817994/turn-on-microphone-windows/",
-   "date": "2026-12-13T02:04:36+00:00",
+   "title": "Asus ROG USB-BE92 Review: A Simple Way to Add Wi-Fi 7 to a Windows PC",
+   "url": "https://www.pcmag.com/reviews/asus-rog-usb-be92",
+   "date": "2026-12-13T17:00:00+00:00",
+   "score": 2,
+   "topics": [
+    "home network"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Score Office Professional 2021 and Windows 11 Pro for Just $36",
+   "url": "https://www.pcmag.com/deals/score-office-professional-2021-and-windows-11-pro-for-just-36",
+   "date": "2026-12-13T15:00:00+00:00",
    "score": 2,
    "topics": [
     "windows"
    ]
   },
   {
-   "source": "How-To Geek",
+   "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "6 Windows tools from the 1990s that still ship with Windows 11",
-   "url": "https://www.howtogeek.com/6-windows-tools-from-the-1990s-that-still-ship-with-windows-11/",
-   "date": "2026-12-12T21:00:14+00:00",
-   "score": 2,
-   "topics": [
-    "windows"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "EVE Online data breach exposes players' real-world identities",
-   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-   "date": "2026-12-12T17:50:56+00:00",
+   "title": "Virus Alert on Your Screen? It's Probably a Scam. Here's What to Do Next",
+   "url": "https://www.pcmag.com/explainers/virus-alert-on-your-screen-its-probably-a-scam-heres-what-to-do-next",
+   "date": "2026-12-13T13:00:00+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
    ]
   },
   {
-   "source": "Tom's Guide",
-   "kind": "competitor",
+   "source": "The Hacker News",
+   "kind": "trend",
    "how": "rss",
-   "title": "Already over GTA VI? This free AI tool lets you make your own video games in minutes",
-   "url": "https://www.tomsguide.com/ai/already-over-gta-vi-this-free-ai-tool-lets-you-make-your-own-video-games-in-minutes",
-   "date": "2026-12-13T05:45:00+00:00",
-   "score": 1,
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "date": "2026-12-13T06:14:43+00:00",
+   "score": 2,
    "topics": [
-    "ai tools"
+    "scams/phishing"
    ]
   },
   {
-   "source": "How-To Geek",
+   "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "I\u2019ve used ChatGPT Dots and Meta Muse, but Hark is the AI assistant I keep coming back to",
-   "url": "https://www.howtogeek.com/used-chatgpt-dots-meta-muse-but-hark-ai-assistant-keep-coming-back-to/",
-   "date": "2026-12-12T22:00:14+00:00",
+   "title": "Compare GPT, Claude, and Gemini Side by Side for Only $40",
+   "url": "https://www.pcmag.com/deals/compare-gpt-claude-and-gemini-side-by-side-for-only-40",
+   "date": "2026-12-13T12:00:00+00:00",
    "score": 1,
    "topics": [
     "ai tools"
