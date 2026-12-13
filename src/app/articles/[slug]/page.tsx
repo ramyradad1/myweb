@@ -214,6 +214,7 @@ async function getArticle(slug: string) {
         date: dateStr,
         readTime: `${readMins} min read`,
         imageUrl: data.heroImage || data.imageUrl || 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80',
+        heroCredit: typeof data.heroCredit === 'string' ? data.heroCredit : '',
         content: htmlContent || '<p>Content is being prepared...</p>',
         metaDescription,
         tags: data.tags || [displayCategory(data.category)],
@@ -453,6 +454,9 @@ export default async function ArticlePage({ params }: Props) {
       <div className={styles.heroImageContainer}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={article.imageUrl} alt={article.title} className={styles.heroImage} />
+        {article.heroCredit && (
+          <p style={{ fontSize: '0.8rem', opacity: 0.75, marginTop: '0.4rem' }}>{article.heroCredit}</p>
+        )}
       </div>
 
       {article.toc.length >= 3 && (
