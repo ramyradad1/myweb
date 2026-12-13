@@ -5,7 +5,12 @@ import path from 'path';
 // articles only when the slug is absent from Supabase, while publisher
 // access is repaired. Supabase always wins. Remove this file and its two
 // call sites once the articles are inserted into Supabase.
-export const REPO_FALLBACK_SLUGS = ['free-vpn-safety-checklist'];
+export const REPO_FALLBACK_SLUGS = [
+  'free-vpn-safety-checklist',
+  'best-free-antivirus-windows-2026',
+  'best-password-managers-2026',
+  'best-free-vpn-2026',
+];
 
 function parseFrontmatter(raw: string) {
   const match = raw.match(/^---\n([\s\S]*?)\n---\n?/);
