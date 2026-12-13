@@ -1,0 +1,68 @@
+// Temporary SEO overrides (Ramy order 13 Dec 2026 17:07): title/meta/FAQ/
+// update-date for high-impression zero-click pages while Supabase publisher
+// access is repaired (401). Remove this file and its call site in
+// src/app/articles/[slug]/page.tsx once the values are written to Supabase.
+// Spec: ~/workspace/seo-technify-clicks-urgent-2026-12-13.md (skills:
+// seo-specialist + seo-content-writer + schema-markup).
+export const SEO_OVERRIDES: Record<
+  string,
+  {
+    title: string;
+    metaDescription: string;
+    updatedAt?: string;
+    faq?: { q: string; a: string }[];
+  }
+> = {
+  'bitwarden-vs-1password-which-password-manager': {
+    title: '1Password vs Bitwarden 2026: Free vs $2.99',
+    metaDescription:
+      'Bitwarden is free forever; 1Password starts at $2.99/month. Compare 2026 pricing, security, Watchtower, Travel Mode and recovery before you choose.',
+    updatedAt: '2026-12-13T00:00:00.000Z',
+    faq: [
+      {
+        q: 'Does Bitwarden have a free plan?',
+        a: 'Yes. Bitwarden free includes unlimited passwords on unlimited devices with sync and no time limit. 1Password has no free plan, only a 14-day trial.',
+      },
+      {
+        q: 'Which is cheaper, Bitwarden or 1Password?',
+        a: 'Bitwarden Premium is $1.65/month billed annually; 1Password Individual starts at $2.99/month. Bitwarden Families is $3.99/month for 6 people versus 1Password Families from $4.49/month for 5.',
+      },
+      {
+        q: 'Is Bitwarden open source?',
+        a: 'Yes, Bitwarden application code is public on GitHub and it offers self-hosting. 1Password is closed source and adds a 34-character Secret Key on new devices.',
+      },
+      {
+        q: 'What does 1Password do better?',
+        a: '1Password Watchtower automatically flags weak, reused and leaked passwords, Travel Mode hides selected vaults, and recovery uses an Emergency Kit plus admin-assisted recovery on family and team plans.',
+      },
+      {
+        q: 'Which should you choose in 2026?',
+        a: 'Choose Bitwarden for free unlimited use, lowest price, open source or self-hosting. Choose 1Password for smoother apps, automatic breach alerts, Travel Mode and easier recovery.',
+      },
+    ],
+  },
+  'do-you-need-antivirus-windows-11-defender-enough': {
+    title: 'Windows 11 Defender: Is Paid Antivirus Worth It?',
+    metaDescription:
+      'Defender scored 6/6 in AV-TEST. See when Windows 11 built-in antivirus is enough, and when a paid suite is actually worth paying for.',
+    updatedAt: '2026-12-13T00:00:00.000Z',
+  },
+  'post-quantum-encryption-vpn-what-changed-december-2026': {
+    title: 'Post-Quantum VPN: What Changed in December 2026',
+    metaDescription:
+      'The NSA accelerated post-quantum migration on Dec 2, 2026. What VPN users should check now, and what can safely wait.',
+    updatedAt: '2026-12-13T00:00:00.000Z',
+  },
+  'windows-365-admin-assistant-should-you-turn-it-on': {
+    title: 'Windows 365 Admin Assistant: On by Default',
+    metaDescription:
+      'Windows 365 Admin Assistant is on by default for Cloud PC admins. What it can check, what it cannot change, and how to test it.',
+    updatedAt: '2026-12-13T00:00:00.000Z',
+  },
+  'renew-expired-entra-app-registration-certificate': {
+    title: 'Renew an Expired Entra App Certificate',
+    metaDescription:
+      'Renew an expired Entra app registration certificate safely: add the new cert, update the app, verify the Key ID, then remove the old one.',
+    updatedAt: '2026-12-13T00:00:00.000Z',
+  },
+};
