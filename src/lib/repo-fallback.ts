@@ -1,0 +1,61 @@
+import { readFile } from 'fs/promises';
+import path from 'path';
+
+// Temporary fallback (Sebastian decision, 13 Dec 2026): render these repo
+// articles only when the slug is absent from Supabase, while publisher
+// access is repaired. Supabase always wins. Remove this file and its two
+// call sites once the articles are inserted into Supabase.
+export const REPO_FALLBACK_SLUGS = ['free-vpn-safety-checklist'];
+
+function parseFrontmatter(raw: string) {
+  const match = raw.match(/^---\n([\s\S]*?)\n---\n?/);
+  if (!match) return { meta: {} as Record<string, string | string[]>, body: raw };
+  const meta: Record<string, string | string[]> = {};
+  let listKey: string | null = null;
+  for (const line of match[1].split('\n')) {
+    const item = line.match(/^\s+-\s+(.*)$/);
+    if (item && listKey) {
+      (meta[listKey] as string[]).push(item[1].trim());
+      continue;
+    }
+    const kv = line.match(/^([A-Za-z]+):\s*(.*)$/);
+    if (!kv) continue;
+    const value = kv[2].trim().replace(/^"|"$/g, '');
+    if (value === '') {
+      meta[kv[1]] = [];
+      listKey = kv[1];
+    } else {
+      meta[kv[1]] = value;
+      listKey = null;
+    }
+  }
+  return { meta, body: raw.slice(match[0].length) };
+}
+
+export async function loadRepoFallbackArticle(slug: string) {
+  if (!REPO_FALLBACK_SLUGS.includes(slug)) return null;
+  try {
+    const raw = await readFile(
+      path.join(process.cwd(), 'content', 'articles', `${slug}.md`),
+      'utf8'
+    );
+    const { meta, body } = parseFrontmatter(raw);
+    const date = typeof meta.date === 'string' ? meta.date : '2026-12-13';
+    return {
+      slug,
+      title: meta.title,
+      metaDescription: meta.metaDescription,
+      content: body,
+      category: meta.category,
+      tags: Array.isArray(meta.tags) ? meta.tags : [],
+      author: meta.author,
+      heroImage: meta.hero,
+      status: 'published',
+      publishedAt: `${date}T00:00:00.000Z`,
+      createdAt: `${date}T00:00:00.000Z`,
+      updatedAt: `${typeof meta.lastUpdated === 'string' ? meta.lastUpdated : date}T00:00:00.000Z`,
+    };
+  } catch {
+    return null;
+  }
+}
