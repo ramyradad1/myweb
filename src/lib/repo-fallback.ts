@@ -9,6 +9,10 @@ export const REPO_FALLBACK_SLUGS = [
   'free-vpn-safety-checklist',
   'best-free-antivirus-windows-2026',
   'password-manager-vs-browser-built-in',
+  'best-password-managers-2026',
+  'best-free-vpn-2026',
+  'nordvpn-vs-expressvpn-2026',
+  'vite-dev-server-flaw-cve-2026-140097-what-to-do',
 ];
 
 function parseFrontmatter(raw: string) {
