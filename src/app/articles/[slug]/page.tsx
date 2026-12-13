@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound, permanentRedirect } from 'next/navigation';
 import styles from './page.module.css';
 import { supabase } from '@/lib/supabase';
+import { loadRepoFallbackArticle } from '@/lib/repo-fallback';
 import { categoryPath, displayCategory } from '@/lib/categories';
 import {
   absoluteUrl,
@@ -52,6 +53,13 @@ async function getArticle(slug: string) {
           .limit(1);
         rows = byId;
       }
+    }
+
+    // Temporary repo fallback (13 Dec 2026): Supabase first, repo file only
+    // when the slug is absent there. Remove with src/lib/repo-fallback.ts.
+    if (!rows || rows.length === 0) {
+      const fallback = await loadRepoFallbackArticle(slug);
+      if (fallback) rows = [fallback];
     }
 
     if (rows && rows.length > 0) {
