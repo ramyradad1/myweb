@@ -1,6 +1,6 @@
 ---
 slug: teamviewer-critical-flaw-update
-title: "TeamViewer Flaw 10.0: Update to 15.84.7 Now"
+title: "TeamViewer Flaw Rated 10.0: Update to 15.84.7"
 metaDescription: "TeamViewer fixed a 10.0 severity flaw chain on December 7, 2026. Update every install to 15.84.7 or stop the service. Here are the fixed versions."
 category: security-privacy
 tags:

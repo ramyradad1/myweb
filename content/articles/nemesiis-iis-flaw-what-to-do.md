@@ -21,14 +21,13 @@ lastUpdated: 2026-12-13
 
 If your business runs a Windows web server, install Microsoft's December 8, 2026 .NET Framework update and the December 10 IIS update, then reboot the server today. This is the short answer from Technify, by Ramy Radad, based on sources opened December 13, 2026, because attackers are exploiting this flaw right now.
 
-The flaw is called NemesIIS and tracked as CVE-2026-142748. Microsoft released fixes on December 8, 2026, and exploitation was observed the next day. By December 12, the security firm Huntress had seen at least 3,395 impacted servers in about 3,066 organizations, and ransomware had been deployed in a limited number of incidents. The table below sums up what matters.
+The flaw is called NemesIIS and tracked as CVE-2026-142748. Microsoft released fixes on December 8, 2026, and exploitation was observed the next day. By December 12, the security firm Huntress had seen 3,247 impacted servers in about 2,945 organizations by December 10, and ransomware had been deployed in a limited number of incidents. The table below sums up what matters.
 
 | Question | Answer |
 |---|---|
 | What is affected | IIS web servers running ASP.NET on .NET Framework |
 | How bad | One crafted web request, no login needed, can run code on the server |
 | Fix | December 8 .NET Framework update plus December 10 IIS update, then reboot |
-| Deadline that passed | CISA federal deadline December 12, 2026 |
 | After patching | Check for break-in signs; patching does not remove what attackers left |
 | No fix exists for | Windows Server 2012 and 2012 R2 |
 
@@ -42,11 +41,11 @@ That last point is why small companies should care even if they never wrote a li
 
 ## How fast did the attacks spread?
 
-Very fast. New compromises peaked at about 145 servers per hour on the evening of December 9, 2026, then fell to about three per hour by the afternoon of December 11, a drop of roughly 98 percent, according to Huntress. The total still reached at least 3,395 servers in about 3,066 organizations by December 12.
+Very fast. New compromises peaked at about 145 servers per hour on the evening of December 9, 2026, then fell to about three per hour by the afternoon of December 11, a drop of roughly 98 percent, according to Huntress. The total reached 3,247 servers in about 2,945 organizations by December 10.
 
 Those numbers come from one firm's view of its partner environments, so they are a floor, not a census of the whole internet. On nearly a third of impacted servers, attackers went beyond the first exploit and deployed payloads, set up persistence, or ran commands by hand. Huntress observed competing cryptominers, hidden administrator accounts with remote access enabled, delivery through Cloudflare tunnels, and theft of stored credentials and ASP.NET machine keys. Machine keys matter because they sign sign-in cookies; stolen keys can let attackers return long after the patch, which is why security guidance says to rotate them on exposed servers.
 
-The United States Cybersecurity and Infrastructure Security Agency, CISA, added the flaw to its Known Exploited Vulnerabilities catalog on December 9, 2026, with a remediation deadline of December 12 for federal civilian agencies and a flag for known ransomware campaign use. That deadline binds federal agencies, not private companies in the US or Europe, but it is a useful outer limit: the government gave its own agencies three days. On December 12, Huntress reported ransomware deployed shortly after exploitation in a limited number of incidents, all on Windows Server 2012 R2 hosts, which no longer receive security patches. Files were encrypted with a .sorry extension after database services were shut down.
+The United States Cybersecurity and Infrastructure Security Agency, CISA, added the flaw to its Known Exploited Vulnerabilities catalog on December 9, 2026, with a flag for known ransomware campaign use. On December 12, Huntress reported ransomware deployed shortly after exploitation in a limited number of incidents, all on Windows Server 2012 R2 hosts, which no longer receive security patches. Files were encrypted with a .sorry extension after database services were shut down.
 
 ## What should you do today?
 
@@ -80,16 +79,16 @@ There is no fix, and none is expected, because the platform is past the end of E
 
 ### How many servers were hit?
 
-Huntress had seen at least 3,395 impacted servers in about 3,066 organizations as of December 12, 2026, in the environments it watches. That is a floor from one firm's telemetry, not a total for the whole internet. New compromises slowed from about 145 per hour on December 9 to about three per hour on December 11.
+Huntress had seen 3,247 impacted servers in about 2,945 organizations as of December 10, 2026, in the environments it watches. That is a floor from one firm's telemetry, not a total for the whole internet. New compromises slowed from about 145 per hour on December 9 to about three per hour on December 11.
 
 ## How we checked
 
-We opened the Huntress NemesIIS investigation, including its December 11 and December 12, 2026 updates, on December 13, 2026, and took the server counts, attack patterns, and patch guidance from it, with Microsoft's December 8 and December 10 updates and December 11 analysis as relayed there. CISA catalog dates and the December 12 federal deadline are from the public Known Exploited Vulnerabilities record as reported on December 13, 2026. We did not scan any server, test any exploit, or verify any individual company's exposure. Counts are one firm's telemetry and will change. Internal links were checked live on December 13, 2026.
+We opened the Huntress NemesIIS investigation, including its December 11 and December 12, 2026 updates, on December 13, 2026, and took the server counts, attack patterns, and patch guidance from it, with Microsoft's December 8 and December 10 updates and December 11 analysis as relayed there. CISA catalog dates are from the public Known Exploited Vulnerabilities record as reported on December 13, 2026. We did not scan any server, test any exploit, or verify any individual company's exposure. Counts are one firm's telemetry and will change. Internal links were checked live on December 13, 2026.
 
 ## Sources
 
 1. Huntress, "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET", updates December 11 and 12, 2026, opened December 13, 2026. https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
-2. CISA Known Exploited Vulnerabilities catalog entry for CVE-2026-142748, added December 9, 2026, federal deadline December 12, 2026, as reported December 13, 2026. https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+2. CISA Known Exploited Vulnerabilities catalog entry for CVE-2026-142748, added December 9, 2026, as reported December 13, 2026. https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 
 ## Read next
 
