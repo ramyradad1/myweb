@@ -18,6 +18,10 @@ export const REPO_FALLBACK_SLUGS = [
   'teamviewer-critical-flaw-update',
   'eve-online-data-breach-what-to-do',
   'fortimanager-flaw-exploited-what-to-do',
+  'exchange-owa-zero-day-mitigation',
+  'hcp-terraform-breach-what-to-do',
+  'how-to-check-if-your-email-was-in-a-data-breach',
+  'windows-11-privacy-settings-to-change-first',
 ];
 
 function parseFrontmatter(raw: string) {
