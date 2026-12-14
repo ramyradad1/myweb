@@ -82,6 +82,9 @@ export const SEO_OVERRIDES: Record<
     updatedAt: '2026-12-14',
   },
   'aadsts7000215-invalid-client-secret-provided': {
+    title: 'AADSTS7000215: Invalid Client Secret Provided, How to Fix It',
+    metaDescription:
+      'AADSTS7000215 means the secret your app sent is not the value Entra holds for that app. Check the ID-versus-value mistake, a bad copy, or the wrong app.',
     contentReplacements: [
       [
         'listed an invalid or expired secret and special characters in the value, and suggested generating a new secret.',
