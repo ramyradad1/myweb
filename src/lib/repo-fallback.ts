@@ -16,6 +16,8 @@ export const REPO_FALLBACK_SLUGS = [
   'nemesiis-iis-flaw-what-to-do',
   'ledger-taproot-flaw-move-funds',
   'teamviewer-critical-flaw-update',
+  'eve-online-data-breach-what-to-do',
+  'fortimanager-flaw-exploited-what-to-do',
 ];
 
 function parseFrontmatter(raw: string) {
