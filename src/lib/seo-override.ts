@@ -69,4 +69,24 @@ export const SEO_OVERRIDES: Record<
       ['Last updated: December 9, 2026', 'Last updated: December 13, 2026'],
     ],
   },
+  'fix-aadsts7000222-client-secret-expired': {
+    title: 'AADSTS7000222 Fix: Expired Client Secret',
+    metaDescription:
+      'Fix AADSTS7000222 in Entra: create a new client secret, update the app, verify sign-in, then delete the expired secret safely.',
+    updatedAt: '2026-12-14',
+  },
+  'fix-no-internet-secured-windows-11': {
+    title: 'No Internet, Secured on Windows 11? Fix It',
+    metaDescription:
+      'Windows 11 Wi-Fi says No Internet, Secured? Run these checks in order, from restart and DNS to resetting the network stack.',
+    updatedAt: '2026-12-14',
+  },
+  'aadsts7000215-invalid-client-secret-provided': {
+    contentReplacements: [
+      [
+        'listed an invalid or expired secret and special characters in the value, and suggested generating a new secret.',
+        'listed an invalid or expired secret and special characters in the value, and suggested generating a new secret. If the secret has expired instead, [fix AADSTS7000222](/articles/fix-aadsts7000222-client-secret-expired).',
+      ],
+    ],
+  },
 };
