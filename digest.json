@@ -1,7 +1,48 @@
 {
- "generated": "2026-12-13T21:25:45.542148+00:00",
- "run": 16,
+ "generated": "2026-12-14T13:57:50.454560+00:00",
+ "run": 17,
  "items": [
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "I tested the Lenovo Pro 9n and this sleek RTX Spark-powered laptop is a MacBook Pro alternative you can actually game on",
+   "url": "https://www.tomsguide.com/computing/laptops/lenovo-pro-9n-review",
+   "date": "2026-12-14T08:44:46+00:00",
+   "score": 9,
+   "topics": [
+    "password manager",
+    "antivirus",
+    "home network",
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "date": "2026-12-14T10:03:00+00:00",
+   "score": 4,
+   "topics": [
+    "scams/phishing",
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+   "date": "2026-12-14T08:44:29+00:00",
+   "score": 4,
+   "topics": [
+    "windows",
+    "zero-day/patch"
+   ]
+  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -15,36 +56,132 @@
    ]
   },
   {
-   "source": "PCMag",
-   "kind": "competitor",
+   "source": "SecurityWeek",
+   "kind": "trend",
    "how": "rss",
-   "title": "Asus ROG USB-BE92 Review: A Simple Way to Add Wi-Fi 7 to a Windows PC",
-   "url": "https://www.pcmag.com/reviews/asus-rog-usb-be92",
-   "date": "2026-12-13T17:00:00+00:00",
+   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+   "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+   "date": "2026-12-14T13:30:05+00:00",
    "score": 2,
    "topics": [
-    "home network"
+    "zero-day/patch"
    ]
   },
   {
-   "source": "PCMag",
-   "kind": "competitor",
+   "source": "The Hacker News",
+   "kind": "trend",
    "how": "rss",
-   "title": "Score Office Professional 2021 and Windows 11 Pro for Just $36",
-   "url": "https://www.pcmag.com/deals/score-office-professional-2021-and-windows-11-pro-for-just-36",
-   "date": "2026-12-13T15:00:00+00:00",
+   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "date": "2026-12-14T13:16:33+00:00",
    "score": 2,
    "topics": [
-    "windows"
+    "zero-day/patch"
    ]
   },
   {
-   "source": "PCMag",
-   "kind": "competitor",
+   "source": "The Hacker News",
+   "kind": "trend",
    "how": "rss",
-   "title": "Virus Alert on Your Screen? It's Probably a Scam. Here's What to Do Next",
-   "url": "https://www.pcmag.com/explainers/virus-alert-on-your-screen-its-probably-a-scam-heres-what-to-do-next",
-   "date": "2026-12-13T13:00:00+00:00",
+   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "date": "2026-12-14T13:16:08+00:00",
+   "score": 2,
+   "topics": [
+    "antivirus"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+   "date": "2026-12-14T12:53:26+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "MedCom Solutions Data Breach Affects 500,000 People",
+   "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+   "date": "2026-12-14T12:19:01+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+   "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+   "date": "2026-12-14T12:06:52+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Microsoft says December security updates may fail on some PCs",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+   "date": "2026-12-14T11:46:23+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+   "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+   "date": "2026-12-14T11:03:06+00:00",
+   "score": 2,
+   "topics": [
+    "antivirus"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+   "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+   "date": "2026-12-14T10:59:08+00:00",
+   "score": 2,
+   "topics": [
+    "antivirus"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "date": "2026-12-14T10:40:07+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Five European Airlines Disclose Customer Data Breaches",
+   "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+   "date": "2026-12-14T09:02:47+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
@@ -54,21 +191,33 @@
    "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-   "date": "2026-12-13T06:14:43+00:00",
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "date": "2026-12-14T07:48:35+00:00",
    "score": 2,
    "topics": [
-    "scams/phishing"
+    "zero-day/patch"
    ]
   },
   {
-   "source": "PCMag",
-   "kind": "competitor",
+   "source": "SecurityWeek",
+   "kind": "trend",
    "how": "rss",
-   "title": "Compare GPT, Claude, and Gemini Side by Side for Only $40",
-   "url": "https://www.pcmag.com/deals/compare-gpt-claude-and-gemini-side-by-side-for-only-40",
-   "date": "2026-12-13T12:00:00+00:00",
+   "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+   "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+   "date": "2026-12-14T09:26:25+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "date": "2026-12-14T07:57:25+00:00",
    "score": 1,
    "topics": [
     "ai tools"
