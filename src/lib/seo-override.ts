@@ -98,8 +98,8 @@ export const SEO_OVERRIDES: Record<
       'A traditional VPN routes traffic through a company server. A Tailscale-style mesh links devices directly. Compare setup, traffic visibility, and prices.',
     contentReplacements: [
       [
-        'Our VPN guide explains the tunnel in plain terms.',
-        'Our VPN guide explains the tunnel in plain terms. For the accounts behind those sign-ins, see [1Password vs Bitwarden 2026](/articles/bitwarden-vs-1password-which-password-manager).',
+        'explains the tunnel in plain terms.',
+        'explains the tunnel in plain terms. For the accounts behind those sign-ins, see <a href="/articles/bitwarden-vs-1password-which-password-manager">1Password vs Bitwarden 2026</a>.',
       ],
     ],
   },
