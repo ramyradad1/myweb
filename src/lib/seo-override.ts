@@ -55,15 +55,15 @@ export const SEO_OVERRIDES: Record<
     updatedAt: '2026-12-13T00:00:00.000Z',
   },
   'windows-365-admin-assistant-should-you-turn-it-on': {
-    title: 'Windows 365 Admin Assistant: On by Default',
+    title: 'Windows 365 Admin Assistant: Turn It On?',
     metaDescription:
-      'Windows 365 Admin Assistant is on by default for Cloud PC admins. What it can check, what it cannot change, and how to test it.',
+      'Should you turn on Windows 365 Admin Assistant? It is on by default for Cloud PC admins. See what it checks, what it cannot change, and how to test it.',
     updatedAt: '2026-12-13T00:00:00.000Z',
   },
   'renew-expired-entra-app-registration-certificate': {
-    title: 'Renew an Expired Entra App Certificate',
+    title: 'Entra App Certificate Expired? Renew It',
     metaDescription:
-      'Renew an expired Entra app registration certificate safely: add the new cert, update the app, verify the Key ID, then remove the old one.',
+      'Entra app registration certificate expired? Renew it safely: add the new certificate, update the app, verify the Key ID, then remove the old one.',
     updatedAt: '2026-12-13T00:00:00.000Z',
     contentReplacements: [
       ['Last updated: December 9, 2026', 'Last updated: December 13, 2026'],
