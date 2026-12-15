@@ -15,9 +15,9 @@ export const SEO_OVERRIDES: Record<
   }
 > = {
   'bitwarden-vs-1password-which-password-manager': {
-    title: '1Password vs Bitwarden 2026: Free vs $2.99',
+    title: '1Password vs Bitwarden (2026): Which Should You Use?',
     metaDescription:
-      'Which password manager wins in 2026? Bitwarden is free and unlimited; 1Password starts at $2.99/month. See the verdict on price, security and recovery.',
+      'Bitwarden is free forever; 1Password starts at $2.99/month. Compare 2026 pricing, security, Watchtower, Travel Mode and recovery before you choose.',
     updatedAt: '2026-12-13T00:00:00.000Z',
     faq: [
       {
