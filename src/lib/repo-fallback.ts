@@ -22,6 +22,13 @@ export const REPO_FALLBACK_SLUGS = [
   'hcp-terraform-breach-what-to-do',
   'how-to-check-if-your-email-was-in-a-data-breach',
   'windows-11-privacy-settings-to-change-first',
+  'mailbird-installer-malware-update',
+  'softseal-microsoft-365-spoofing',
+  'best-backup-software-for-home-users-2026',
+  'zotero-mcp-malware-pin-version',
+  'akira-ransomware-disrupted',
+  'bitlocker-vs-veracrypt-which-encryption',
+  'how-to-secure-your-google-account-2026',
 ];
 
 function parseFrontmatter(raw: string) {
