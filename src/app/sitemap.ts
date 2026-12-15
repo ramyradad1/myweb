@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next';
 import { supabase } from '@/lib/supabase';
-import { REPO_FALLBACK_SLUGS } from '@/lib/repo-fallback';
+import { REPO_FALLBACK_SLUGS, loadRepoFallbackArticle } from '@/lib/repo-fallback';
 import { categoryPath, isHubCategory } from '@/lib/categories';
 import { articleTimestamps, isPublicArticleStatus, SITE_URL } from '@/lib/seo';
 
@@ -152,14 +152,22 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // Temporary repo fallback (13 Dec 2026): include fallback slugs absent
   // from Supabase. Remove with src/lib/repo-fallback.ts.
-  const fallbackRoutes: MetadataRoute.Sitemap = REPO_FALLBACK_SLUGS
-    .filter((slug) => !articles.some((article) => article.slug === slug))
-    .map((slug) => ({
-      url: `${baseUrl}/articles/${slug}`,
-      lastModified: new Date('2026-12-13T00:00:00Z'),
-      changeFrequency: 'weekly' as const,
-      priority: 0.8,
-    }));
+  const fallbackRoutes: MetadataRoute.Sitemap = (
+    await Promise.all(
+      REPO_FALLBACK_SLUGS
+        .filter((slug) => !articles.some((article) => article.slug === slug))
+        .map(async (slug) => {
+          const row = await loadRepoFallbackArticle(slug);
+          const stamp = row?.updatedAt || row?.publishedAt || row?.createdAt;
+          return {
+            url: `${baseUrl}/articles/${slug}`,
+            lastModified: stamp ? new Date(stamp) : new Date('2026-12-13T00:00:00Z'),
+            changeFrequency: 'weekly' as const,
+            priority: 0.8,
+          };
+        })
+    )
+  );
 
   return [...staticRoutes, ...articleRoutes, ...fallbackRoutes, ...categoryRoutes];
 }
