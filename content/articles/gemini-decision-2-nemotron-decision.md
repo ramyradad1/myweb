@@ -38,6 +38,11 @@ A decision model scores options you supply and returns probabilities, rather tha
 
 That sounds narrow until you count how much of an AI agent's work is choosing: routing requests, checking whether an action is safe, prioritising tickets, grading content, reranking search results, and triaging compliance cases. Generative models do those jobs slowly and expensively because they produce paragraphs where a probability would do, and their answers need parsing before software can act on them. A decision model returns numbers software can threshold directly: route automatically above 90 percent confidence, send to a human between 60 and 90, reject below. Latency is the other half of the story. At 120 to 170 milliseconds, or about 18 milliseconds median for NVIDIA's open model on suitable hardware, decisions fit inside interactive products and high-volume pipelines where a multi-second chat completion never could. Multimodal input up to 256K tokens means the options can be judged against long documents, images, audio, video, and PDFs in the same call. For teams already using AI tools, our [AI tools privacy checklist for small teams](/articles/ai-tools-privacy-checklist-small-teams) covers what to check before sending business data to any model API.
 
+
+![200-Qubit Starmon-Fluxonium Quantum Processor Chip.png](/images/articles/gemini-decision-2-nemotron-decision-inline-1.jpg)
+
+*Photo: 200-Qubit Starmon-Fluxonium Quantum Processor Chip.png (CC BY 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3A200-Qubit_Starmon-Fluxonium_Quantum_Processor_Chip.png).*
+
 ## Which one should a small team try first?
 
 Try Gemini Decision 2 first if you want an API today with no hardware, and Nemotron 3.5 Decision if you need open weights, on-premise control, or the lowest latency. The honest answer depends on where your data may go and how many decisions you make.
@@ -57,6 +62,11 @@ A sensible first week with any new AI tool looks the same: pick one real workflo
 Tell the team what you are testing and why, in one short message, before the trial starts. People who understand the experiment report problems honestly; people who discover a new tool mid-workflow route around it quietly and the trial measures resistance instead of value. Name the workflow, the week it runs, how success will be judged, and where to send complaints. That small announcement costs minutes and buys clean evidence, which is the whole point of testing before adopting.
 
 Start with the decision you make most often, not the most impressive one. Volume is where millisecond latency and per-token pricing actually show up in the monthly bill, and where a measured accuracy gain compounds into hours saved. Rare, high-stakes decisions belong with humans longer, whatever the model scores.
+
+
+![Extron DMP 128 - board - Microchip 24LC512-9701.jpg](/images/articles/gemini-decision-2-nemotron-decision-inline-2.jpg)
+
+*Photo: Extron DMP 128 - board - Microchip 24LC512-9701.jpg (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AExtron_DMP_128_-_board_-_Microchip_24LC512-9701.jpg).*
 
 ## FAQ
 
