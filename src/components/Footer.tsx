@@ -45,6 +45,7 @@ export default function Footer() {
               <li><Link href={categoryPath('AI Tools')}>AI Tools</Link></li>
               <li><Link href={categoryPath('News & Analysis')}>News &amp; Analysis</Link></li>
               <li><Link href={categoryPath('Mobile')}>Mobile</Link></li>
+              <li><Link href={categoryPath('Technology')}>Technology</Link></li>
             </ul>
           </div>
 
