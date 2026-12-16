@@ -29,6 +29,13 @@ export const REPO_FALLBACK_SLUGS = [
   'akira-ransomware-disrupted',
   'bitlocker-vs-veracrypt-which-encryption',
   'how-to-secure-your-google-account-2026',
+  'ios-27-3-update-security-fixes',
+  'phone-slow-after-update-fixes',
+  'vmware-vcenter-flaw-exploited-patch',
+  'onlyoffice-workspace-flaw-upgrade',
+  'citrix-netscaler-flaws-patch',
+  'deutz-serdia-update-malware',
+  'trend-micro-partner-portal-breach',
 ];
 
 function parseFrontmatter(raw: string) {
