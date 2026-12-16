@@ -5,6 +5,7 @@ import ArticleCard from '@/components/ArticleCard';
 import { supabase } from '@/lib/supabase';
 import { categoryPath, displayCategory } from '@/lib/categories';
 import { SITE_OG_IMAGE, SITE_URL } from '@/lib/seo';
+import { REPO_FALLBACK_SLUGS, loadRepoFallbackArticle } from '@/lib/repo-fallback';
 
 interface Article {
   id: string;
@@ -42,6 +43,19 @@ export const metadata: Metadata = {
 };
 
 async function getLatestArticles(): Promise<Article[]> {
+  // Technology/Mobile/Gaming first on the homepage (Sebastian, Dec 16):
+  // newest repo-fallback articles in those categories lead, then Supabase.
+  const techCats = new Set(['technology', 'mobile', 'pc-gaming', 'ai-tools']);
+  const fallbackRows = (await Promise.all(REPO_FALLBACK_SLUGS.map((s) => loadRepoFallbackArticle(s))))
+    .filter((r): r is NonNullable<typeof r> => Boolean(r) && techCats.has(String(r?.category || '').toLowerCase()))
+    .sort((a, b) => String(b.publishedAt).localeCompare(String(a.publishedAt)))
+    .slice(0, 6)
+    .map((r) => ({
+      id: r.slug, title: String(r.title || ''), excerpt: String(r.metaDescription || ''),
+      imageUrl: String(r.heroImage || ''), category: String(r.category || 'Technology'),
+      date: r.publishedAt || '', readTime: '5 min read', slug: r.slug,
+    }));
+  if (fallbackRows.length >= 6) return fallbackRows;
   try {
     const { data, error } = await supabase
       .from('articles')
@@ -53,7 +67,7 @@ async function getLatestArticles(): Promise<Article[]> {
 
     if (data && data.length > 0) {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      return data.map((article: any) => {
+      const supa = data.map((article: any) => {
         const pubDate = article.publishedAt ? new Date(article.publishedAt) : null;
         const dateStr = pubDate ? pubDate.toISOString() : '';
 
@@ -73,6 +87,7 @@ async function getLatestArticles(): Promise<Article[]> {
           slug: article.slug || article.id,
         };
       });
+      return [...fallbackRows, ...supa].slice(0, 6);
     }
   } catch (err) {
     console.error('Failed to fetch latest articles:', err);
