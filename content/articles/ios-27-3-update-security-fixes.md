@@ -35,7 +35,7 @@ Apple released iOS 27.3 and iPadOS 27.3 on December 14, 2026, one of its largest
 
 Two fixes explain the urgency. A BackBoardServices flaw could let an unprivileged app log keystrokes typed in other apps, including apps using secure input mode, which is exactly where passwords and banking details are typed. A kernel use-after-free flaw could let an app gain root privileges and step outside the permission limits normally enforced by the system.
 
-Around those sit a FaceTime sandbox escape, a Messages flaw that could leak a user's credentials, WebKit fixes for the engine behind Safari, and a CoreAudio bug that could expose data in an app's memory when processing harmful web content. Across Apple's operating systems, the December releases address 331 distinct vulnerabilities by one count, with another count putting Apple fixes at 347; either way, this is a broad sweep, not a single-issue patch. Version 27.3 also expands Siri AI actions across Apple apps, including organizing photos and moving email, and switches on the first Apple Intelligence features for users in China. Features are the headline Apple prefers; the security list is the reason to install promptly rather than at the next convenient month.
+Around those sit a FaceTime sandbox escape, a Messages flaw that could expose a user's credentials, WebKit fixes for the engine behind Safari, and a CoreAudio bug that could expose data in an app's memory when processing harmful web content. Across Apple's operating systems, the December releases address 331 distinct vulnerabilities by one count, with another count putting Apple fixes at 347; either way, this is a broad sweep, not a single-issue patch. Version 27.3 also expands Siri AI actions across Apple apps, including organizing photos and moving email, and switches on the first Apple Intelligence features for users in China. Features are the headline Apple prefers; the security list is the reason to install promptly rather than at the next convenient month.
 
 Timing matters for a second reason this month. WhatsApp has begun logging out iPhone users on vulnerable versions when it detects signs a phone may be compromised, requiring an iOS update before sign-in, because attack kits known as Coruna and DarkSword can infect an iPhone through a booby-trapped website or malicious ad, targeting older iOS ranges. An up-to-date iPhone is therefore not just patched; it is also less likely to be locked out of the apps people rely on daily. If your phone no longer receives updates at all, it is time to replace it, especially if you use it for work email or banking.
 
@@ -79,7 +79,7 @@ Yes. Apple released iOS and iPadOS 26.7.4 alongside 27.3 for devices staying on 
 
 ### What are the most serious flaws fixed?
 
-A BackBoardServices flaw allowing an unprivileged app to log keystrokes in other apps, including secure input, and a kernel flaw allowing an app to gain root privileges. FaceTime sandbox escape, Messages credential leak, and WebKit fixes are also in the list of more than 125.
+A BackBoardServices flaw allowing an unprivileged app to log keystrokes in other apps, including secure input, and a kernel flaw allowing an app to gain root privileges. FaceTime sandbox escape, Messages credential exposure, and WebKit fixes are also in the list of more than 125.
 
 ### My phone is slow after updating. Is that normal?
 
