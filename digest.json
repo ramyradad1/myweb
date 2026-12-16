@@ -1,17 +1,30 @@
 {
- "generated": "2026-12-15T11:59:43.118157+00:00",
- "run": 18,
+ "generated": "2026-12-16T05:54:54.122584+00:00",
+ "run": 19,
  "items": [
   {
-   "source": "The Hacker News",
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Score Lifetime Fastest VPN Pro Access for 15 Devices for Just $28 With Code GIFT30",
+   "url": "https://www.pcmag.com/deals/score-lifetime-fastest-vpn-pro-access-for-15-devices-for-just-28-with-code",
+   "date": "2026-12-15T20:00:00+00:00",
+   "score": 6,
+   "topics": [
+    "password manager",
+    "vpn"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
    "kind": "trend",
    "how": "rss",
-   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-   "date": "2026-12-15T09:27:30+00:00",
-   "score": 4,
+   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+   "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+   "date": "2026-12-15T12:28:46+00:00",
+   "score": 5,
    "topics": [
-    "scams/phishing",
+    "password manager",
     "zero-day/patch"
    ]
   },
@@ -19,35 +32,9 @@
    "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-   "date": "2026-12-15T08:55:30+00:00",
-   "score": 4,
-   "topics": [
-    "antivirus",
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Backup is now a security control: Building the 2027 MSP stack",
-   "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-   "date": "2026-12-14T15:01:11+00:00",
-   "score": 4,
-   "topics": [
-    "antivirus",
-    "backup"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "date": "2026-12-14T14:04:56+00:00",
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+   "date": "2026-12-15T16:18:25+00:00",
    "score": 4,
    "topics": [
     "windows",
@@ -55,12 +42,51 @@
    ]
   },
   {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "date": "2026-12-15T16:00:30+00:00",
+   "score": 4,
+   "topics": [
+    "scams/phishing",
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "NemesIIS Windows Server Flaw Used to Breach Antivirus Provider Trend Micro",
+   "url": "https://www.pcmag.com/news/nemesiis-windows-server-flaw-used-to-breach-antivirus-provider-trend-micro",
+   "date": "2026-12-15T14:06:34+00:00",
+   "score": 4,
+   "topics": [
+    "antivirus",
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "Malwarebytes Labs",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Out There: See what a scammer can do with your exposed information",
+   "url": "https://www.malwarebytes.com/blog/product/2026/12/out-there-see-what-a-scammer-can-do-with-your-exposed-information",
+   "date": "2026-12-15T13:45:00+00:00",
+   "score": 4,
+   "topics": [
+    "antivirus",
+    "scams/phishing"
+   ]
+  },
+  {
    "source": "security.org pages",
    "kind": "competitor",
    "how": "sitemap: page updated",
-   "title": "Vpn / Best / Chrome",
-   "url": "https://www.security.org/vpn/best/chrome/",
-   "date": "2026-12-14T23:04:32+00:00",
+   "title": "Vpn / Expressvpn / Fortify",
+   "url": "https://www.security.org/vpn/expressvpn/fortify/",
+   "date": "2026-12-15T20:38:44+00:00",
    "score": 3,
    "topics": [
     "vpn"
@@ -69,238 +95,10 @@
   {
    "source": "security.org pages",
    "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Roblox",
-   "url": "https://www.security.org/vpn/best/roblox/",
-   "date": "2026-12-14T23:03:31+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Fortnite",
-   "url": "https://www.security.org/vpn/best/fortnite/",
-   "date": "2026-12-14T23:02:41+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Linux",
-   "url": "https://www.security.org/vpn/best/linux/",
-   "date": "2026-12-14T23:01:56+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Netflix",
-   "url": "https://www.security.org/vpn/best/netflix/",
-   "date": "2026-12-14T23:00:56+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Gamers",
-   "url": "https://www.security.org/vpn/best/gamers/",
-   "date": "2026-12-14T22:59:18+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Streaming",
-   "url": "https://www.security.org/vpn/best/streaming/",
-   "date": "2026-12-14T22:58:08+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Youtube Tv",
-   "url": "https://www.security.org/vpn/best/youtube-tv/",
-   "date": "2026-12-14T22:56:20+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Ipad",
-   "url": "https://www.security.org/vpn/best/ipad/",
-   "date": "2026-12-14T22:53:30+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Espn Plus",
-   "url": "https://www.security.org/vpn/best/espn-plus/",
-   "date": "2026-12-14T22:52:13+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Android",
-   "url": "https://www.security.org/vpn/best/android/",
-   "date": "2026-12-14T22:51:06+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Prime Video",
-   "url": "https://www.security.org/vpn/best/prime-video/",
-   "date": "2026-12-14T22:49:45+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Apple Tv",
-   "url": "https://www.security.org/vpn/best/apple-tv/",
-   "date": "2026-12-14T22:48:31+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Disney Plus",
-   "url": "https://www.security.org/vpn/best/disney-plus/",
-   "date": "2026-12-14T22:43:34+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Travel",
-   "url": "https://www.security.org/vpn/best/travel/",
-   "date": "2026-12-14T22:41:51+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Spain",
-   "url": "https://www.security.org/vpn/best/spain/",
-   "date": "2026-12-14T22:40:26+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / France",
-   "url": "https://www.security.org/vpn/best/france/",
-   "date": "2026-12-14T22:39:18+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Hong Kong",
-   "url": "https://www.security.org/vpn/best/hong-kong/",
-   "date": "2026-12-14T22:38:03+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Cheap",
-   "url": "https://www.security.org/vpn/best/cheap/",
-   "date": "2026-12-14T22:37:01+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Nvidia Shield",
-   "url": "https://www.security.org/vpn/best/nvidia-shield/",
-   "date": "2026-12-14T22:35:56+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Netherlands",
-   "url": "https://www.security.org/vpn/best/netherlands/",
-   "date": "2026-12-14T22:34:47+00:00",
+   "how": "sitemap: new page",
+   "title": "Vpn / Expressvpn / Firestick",
+   "url": "https://www.security.org/vpn/expressvpn/firestick/",
+   "date": "2026-12-15T18:35:24+00:00",
    "score": 3,
    "topics": [
     "vpn"
@@ -310,201 +108,9 @@
    "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "Hide.me VPN Review: Customization Done Right",
-   "url": "https://www.pcmag.com/reviews/hideme-vpn",
-   "date": "2026-12-14T21:00:16+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Warzone",
-   "url": "https://www.security.org/vpn/best/warzone/",
-   "date": "2026-12-14T20:10:49+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Att",
-   "url": "https://www.security.org/vpn/best/att/",
-   "date": "2026-12-14T20:09:24+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Canada",
-   "url": "https://www.security.org/vpn/best/canada/",
-   "date": "2026-12-14T20:04:07+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Change Bumble Location",
-   "url": "https://www.security.org/vpn/change-bumble-location/",
-   "date": "2026-12-14T20:01:27+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Android",
-   "url": "https://www.security.org/vpn/android/",
-   "date": "2026-12-14T19:56:30+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Mexico",
-   "url": "https://www.security.org/vpn/best/mexico/",
-   "date": "2026-12-14T19:53:38+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Private Internet Access Vs Expressvpn",
-   "url": "https://www.security.org/vpn/private-internet-access-vs-expressvpn/",
-   "date": "2026-12-14T19:50:38+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Change Tinder Location",
-   "url": "https://www.security.org/vpn/change-tinder-location/",
-   "date": "2026-12-14T19:44:28+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Business",
-   "url": "https://www.security.org/vpn/best/business/",
-   "date": "2026-12-14T19:41:26+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Nordvpn Vs Hotspot Shield",
-   "url": "https://www.security.org/vpn/nordvpn-vs-hotspot-shield/",
-   "date": "2026-12-14T19:40:05+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Norton",
-   "url": "https://www.security.org/vpn/norton/",
-   "date": "2026-12-14T19:37:33+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Uae",
-   "url": "https://www.security.org/vpn/best/uae/",
-   "date": "2026-12-14T19:35:01+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Torrenting",
-   "url": "https://www.security.org/vpn/best/torrenting/",
-   "date": "2026-12-14T19:30:53+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / School",
-   "url": "https://www.security.org/vpn/best/school/",
-   "date": "2026-12-14T19:26:56+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Trials",
-   "url": "https://www.security.org/vpn/best/trials/",
-   "date": "2026-12-14T19:20:53+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Facebook",
-   "url": "https://www.security.org/vpn/best/facebook/",
-   "date": "2026-12-14T19:16:04+00:00",
+   "title": "Snag 3 Years of Surfshark VPN on Unlimited Devices for Just $59",
+   "url": "https://www.pcmag.com/deals/snag-3-years-of-surfshark-vpn-on-unlimited-devices-for-just-59",
+   "date": "2026-12-15T18:00:00+00:00",
    "score": 3,
    "topics": [
     "vpn"
@@ -523,60 +129,48 @@
    ]
   },
   {
-   "source": "SecurityWeek",
+   "source": "Krebs on Security",
    "kind": "trend",
    "how": "rss",
-   "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-   "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-   "date": "2026-12-15T11:37:57+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-   "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
-   "date": "2026-12-15T11:29:22+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "Malwarebytes Labs",
-   "kind": "trend",
-   "how": "rss",
-   "title": "EVE Online breach exposes players\u2019 real names",
-   "url": "https://www.malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names",
-   "date": "2026-12-15T10:32:54+00:00",
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "date": "2026-12-16T03:00:29+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
    ]
   },
   {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-   "date": "2026-12-15T09:54:27+00:00",
+   "source": "security.org pages",
+   "kind": "competitor",
+   "how": "sitemap: new page",
+   "title": "Antivirus / Cryptojacking",
+   "url": "https://www.security.org/antivirus/cryptojacking/",
+   "date": "2026-12-15T23:10:52+00:00",
    "score": 2,
    "topics": [
-    "zero-day/patch"
+    "antivirus"
+   ]
+  },
+  {
+   "source": "security.org pages",
+   "kind": "competitor",
+   "how": "sitemap: new page",
+   "title": "Antivirus / Rootkit",
+   "url": "https://www.security.org/antivirus/rootkit/",
+   "date": "2026-12-15T22:26:55+00:00",
+   "score": 2,
+   "topics": [
+    "antivirus"
    ]
   },
   {
    "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "Barnes & Noble discloses data breach exposing customer info",
-   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-   "date": "2026-12-15T07:29:12+00:00",
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "date": "2026-12-15T20:53:52+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
@@ -586,165 +180,117 @@
    "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "Samsung Portable SSD P7 Review: An Elite SSD for the Rest of Us",
-   "url": "https://www.pcmag.com/reviews/samsung-portable-ssd-p7",
-   "date": "2026-12-15T00:12:15+00:00",
+   "title": "Annoyed by Apple's Inaction, Researcher Releases iOS Zero-Day Flaw",
+   "url": "https://www.pcmag.com/news/annoyed-by-apples-inaction-researcher-releases-ios-zero-day-flaw",
+   "date": "2026-12-15T20:51:12+00:00",
    "score": 2,
    "topics": [
-    "backup"
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "date": "2026-12-15T20:00:03+00:00",
+   "score": 2,
+   "topics": [
+    "antivirus"
    ]
   },
   {
    "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "LocalSend is the free AirDrop alternative for Mac and Android",
-   "url": "https://www.howtogeek.com/localsend-is-airdrop-alternative-wish-found-years-ago-for-mac-android/",
-   "date": "2026-12-15T00:00:15+00:00",
-   "score": 2,
-   "topics": [
-    "home network"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "date": "2026-12-14T20:59:49+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-   "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-   "date": "2026-12-14T17:01:55+00:00",
+   "title": "Microsoft pulls the plug on Legacy BIOS boot support in future Windows 11 releases",
+   "url": "https://www.howtogeek.com/microsoft-windows-11-future-updates-refuse-to-boot-without-uefi/",
+   "date": "2026-12-15T19:39:15+00:00",
    "score": 2,
    "topics": [
     "windows"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
-   "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-   "date": "2026-12-14T16:52:05+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-   "date": "2026-12-14T16:36:17+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
    ]
   },
   {
    "source": "SecurityWeek",
    "kind": "trend",
    "how": "rss",
-   "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-   "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-   "date": "2026-12-14T14:27:10+00:00",
+   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+   "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+   "date": "2026-12-15T17:26:33+00:00",
    "score": 2,
    "topics": [
-    "antivirus"
+    "scams/phishing"
    ]
   },
   {
-   "source": "PCMag",
-   "kind": "competitor",
+   "source": "SecurityWeek",
+   "kind": "trend",
    "how": "rss",
-   "title": "New Windows 11 PC? 4 Settings to Configure Right Away and 6 You Can Skip",
-   "url": "https://www.pcmag.com/how-to/new-windows-11-pc-4-settings-to-set-up-right-away-and-6-you-can-skip",
-   "date": "2026-12-14T14:11:34+00:00",
+   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia\u2019s Woolworths Grocery Stores",
+   "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+   "date": "2026-12-15T13:24:51+00:00",
    "score": 2,
    "topics": [
-    "windows"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "This Bundle Offers 1TB of Cloud Storage and Lifetime File Transfers for $90",
-   "url": "https://www.pcmag.com/deals/this-bundle-offers-1tb-of-cloud-storage-and-lifetime-file-transfers-for",
-   "date": "2026-12-14T14:00:00+00:00",
-   "score": 2,
-   "topics": [
-    "backup"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Gemini Live gets a free AI agent upgrade that works after you hang up",
-   "url": "https://www.howtogeek.com/google-gemini-live-receives-ai-agent/",
-   "date": "2026-12-14T23:40:30+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Amazon Alexa Tablet 8 Review: Small Screen, Modest Ambitions",
-   "url": "https://www.pcmag.com/reviews/amazon-alexa-tablet-8",
-   "date": "2026-12-14T19:32:54+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Enjoy Easier Productivity in 2027 With 5 AI Tools for Just $50",
-   "url": "https://www.pcmag.com/deals/enjoy-easier-productivity-in-2027-with-5-ai-tools-for-just-50",
-   "date": "2026-12-14T18:00:00+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "What to Know Before You Unleash an AI Agent on Your Holiday Shopping List",
-   "url": "https://www.pcmag.com/explainers/what-to-know-before-you-unleash-an-ai-agent-on-your-holiday-shopping-list",
-   "date": "2026-12-14T17:54:59+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
+    "scams/phishing"
    ]
   },
   {
    "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-   "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-   "date": "2026-12-14T15:37:39+00:00",
+   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+   "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+   "date": "2026-12-15T12:40:00+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "date": "2026-12-15T12:35:00+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "The Best AI Search Engines for 2027",
+   "url": "https://www.pcmag.com/picks/the-best-ai-search-engines",
+   "date": "2026-12-15T18:52:34+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Google's Free Gemini Agent Handles All Your Tasks in One Continuous Chat",
+   "url": "https://www.pcmag.com/news/googles-free-gemini-agent-handles-all-your-tasks-in-one-continuous-chat",
+   "date": "2026-12-15T14:31:26+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
+   ]
+  },
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "ChatGPT just added a feature nobody asked for \u2014 and I'd turn it off immediately",
+   "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-just-added-a-feature-nobody-asked-for-and-id-turn-it-off-immediately",
+   "date": "2026-12-15T13:07:42+00:00",
    "score": 1,
    "topics": [
     "ai tools"
