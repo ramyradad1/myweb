@@ -1,11 +1,9 @@
 import { MetadataRoute } from 'next';
 import { supabase } from '@/lib/supabase';
-import { REPO_FALLBACK_SLUGS, loadRepoFallbackArticle } from '@/lib/repo-fallback';
 import { categoryPath, HUB_CATEGORY_NAMES, isHubCategory } from '@/lib/categories';
 import { articleTimestamps, isPublicArticleStatus, SITE_URL } from '@/lib/seo';
 
 // Revalidate sitemap every 600 seconds (10 minutes) to reduce unnecessary re-crawls
-export const dynamic = 'force-dynamic';
 export const revalidate = 600;
 
 type SitemapArticle = {
@@ -64,7 +62,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes: MetadataRoute.Sitemap = [
     {
       url: baseUrl,
-      lastModified: staticLastModified,
+      lastModified: newestArticle || staticLastModified,
       changeFrequency: 'daily',
       priority: 1.0,
     },
@@ -91,6 +89,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: staticLastModified,
       changeFrequency: 'monthly',
       priority: 0.5,
+    },
+    {
+      url: `${baseUrl}/tools/vpn-comparison`,
+      lastModified: staticLastModified,
+      changeFrequency: 'weekly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/checklists/smb-cybersecurity-checklist`,
+      lastModified: staticLastModified,
+      changeFrequency: 'monthly',
+      priority: 0.6,
     },
     {
       url: `${baseUrl}/contact`,
@@ -154,24 +164,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
-  // Temporary repo fallback (13 Dec 2026): include fallback slugs absent
-  // from Supabase. Remove with src/lib/repo-fallback.ts.
-  const fallbackRoutes: MetadataRoute.Sitemap = (
-    await Promise.all(
-      REPO_FALLBACK_SLUGS
-        .filter((slug) => !articles.some((article) => article.slug === slug))
-        .map(async (slug) => {
-          const row = await loadRepoFallbackArticle(slug);
-          const stamp = row?.updatedAt || row?.publishedAt || row?.createdAt;
-          return {
-            url: `${baseUrl}/articles/${slug}`,
-            lastModified: stamp ? new Date(stamp) : new Date('2026-12-13T00:00:00Z'),
-            changeFrequency: 'weekly' as const,
-            priority: 0.8,
-          };
-        })
-    )
-  );
-
-  return [...staticRoutes, ...articleRoutes, ...fallbackRoutes, ...categoryRoutes];
+  return [...staticRoutes, ...articleRoutes, ...categoryRoutes];
 }

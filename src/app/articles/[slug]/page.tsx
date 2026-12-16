@@ -1,11 +1,11 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import { notFound, permanentRedirect } from 'next/navigation';
 import styles from './page.module.css';
 import { supabase } from '@/lib/supabase';
-import { loadRepoFallbackArticle } from '@/lib/repo-fallback';
-import { SEO_OVERRIDES } from '@/lib/seo-override';
-import { categoryPath, displayCategory } from '@/lib/categories';
+import { categoryPath, displayCategory, isHubCategory } from '@/lib/categories';
+import { isOptimizableImage } from '@/lib/image';
 import {
   absoluteUrl,
   articleOgImage,
@@ -26,25 +26,47 @@ import ArticleCard from '@/components/ArticleCard';
 import ServiceCta from '@/components/ServiceCta';
 import AuthorBox from '@/components/AuthorBox';
 import ViewCounter from '@/components/ViewCounter';
+import ReadingProgress from '@/components/ReadingProgress';
+import ShareButtons from '@/components/ShareButtons';
 
-// Define the expected params for Next.js App Router
+export const revalidate = 300;
+
 type Props = {
   params: Promise<{ slug: string }>;
 };
 
+export async function generateStaticParams() {
+  try {
+    const { data } = await supabase
+      .from('articles')
+      .select('slug')
+      .eq('status', 'published')
+      .order('publishedAt', { ascending: false })
+      .limit(100);
 
+    return (data || [])
+      .filter((row): row is { slug: string } => typeof row.slug === 'string' && row.slug.length > 0)
+      .map((row) => ({ slug: row.slug }));
+  } catch {
+    return [];
+  }
+}
 
-// Fetch article data (Server-side)
+function getInitials(name: string): string {
+  const parts = String(name || 'Technify').trim().split(/\s+/).filter(Boolean);
+  if (parts.length === 0) return 'T';
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+}
+
 async function getArticle(slug: string) {
   try {
-    // Try fetching by slug
     let { data: rows } = await supabase
       .from('articles')
       .select('*')
       .eq('slug', slug)
       .limit(1);
 
-    // If no match by slug, try fetching by id (UUID)
     if (!rows || rows.length === 0) {
       if (/^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$/.test(slug)) {
         const { data: byId } = await supabase
@@ -56,33 +78,21 @@ async function getArticle(slug: string) {
       }
     }
 
-    // Temporary repo fallback (13 Dec 2026): Supabase first, repo file only
-    // when the slug is absent there. Remove with src/lib/repo-fallback.ts.
-    if (!rows || rows.length === 0) {
-      const fallback = await loadRepoFallbackArticle(slug);
-      if (fallback) rows = [fallback];
-    }
-
     if (rows && rows.length > 0) {
       const data = rows[0];
-      // Temporary SEO override (13 Dec 2026): remove with src/lib/seo-override.ts.
-      const seoOverride = SEO_OVERRIDES[slug];
-      if (seoOverride) {
-        data.title = seoOverride.title;
-        data.metaDescription = seoOverride.metaDescription;
-        if (seoOverride.updatedAt) data.updatedAt = seoOverride.updatedAt;
-        if (seoOverride.contentReplacements && typeof data.content === 'string') {
-          for (const [from, to] of seoOverride.contentReplacements) {
-            data.content = data.content.split(from).join(to);
-          }
-        }
-      }
       if (!isPublicArticleStatus(data.status)) return null;
+
       const dates = articleTimestamps(data as Record<string, unknown>);
       const pubDate = new Date(dates.published);
       const dateStr = Number.isNaN(pubDate.getTime())
         ? 'Recent'
-        : pubDate.toLocaleString('en-US', { year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+        : pubDate.toLocaleString('en-US', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric',
+            hour: '2-digit',
+            minute: '2-digit',
+          });
 
       let htmlContent = '';
       if (data.content && typeof data.content === 'string' && data.content.trim().length > 0) {
@@ -104,6 +114,11 @@ async function getArticle(slug: string) {
         }
       }
 
+      htmlContent = htmlContent.trimStart().replace(
+        /^<p>(?:<strong>)?Short answer:?(?:<\/strong>)?([\s\S]*?)<\/p>/i,
+        '<div class="shortAnswerBox"><strong>Short answer:</strong>$1</div>'
+      );
+
       const toc: { id: string; text: string }[] = [];
       htmlContent = htmlContent.replace(/<h2>([\s\S]*?)<\/h2>/g, (_m: string, inner: string) => {
         const text = inner.replace(/<[^>]+>/g, '').trim();
@@ -113,26 +128,27 @@ async function getArticle(slug: string) {
       });
 
       const faq: { q: string; a: string }[] = [];
-      if (typeof data.content === 'string') {
+      if (Array.isArray(data.faq)) {
+        for (const entry of data.faq) {
+          if (!entry || typeof entry !== 'object') continue;
+          const item = entry as Record<string, unknown>;
+          const q = typeof item.q === 'string' ? item.q.trim() : typeof item.question === 'string' ? item.question.trim() : '';
+          const a = typeof item.a === 'string' ? item.a.trim() : typeof item.answer === 'string' ? item.answer.trim() : '';
+          if (q && a) faq.push({ q, a });
+        }
+      }
+
+      if (faq.length === 0 && typeof data.content === 'string') {
         const m = data.content.match(/##\s+(?:FAQ|Frequently asked questions)[^\n]*\n([\s\S]*?)(?=\n##\s[^#]|$)/i);
         if (m) {
           const cleanAnswer = (s: string) =>
             s.replace(/[*_`#]/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\s+/g, ' ').trim();
-          // Format A: '###' questions (newer articles, WRITER-RULES R13).
           for (const part of m[1].split(/\n###\s+/).slice(m[1].trim().startsWith('###') ? 0 : 1)) {
             const lines = part.replace(/^###\s+/, '').split('\n');
             const q = lines[0].trim();
             const a = cleanAnswer(lines.slice(1).join(' '));
             if (q && a) faq.push({ q, a });
           }
-          // Format B: plain-line questions (old articles, e.g. top-5-free-vpn-plans-compared-2026).
-          // Format B1: a single-line block ending in '?' followed by an answer block.
-          // Format B2 (live format on the VPN article): one paragraph per item,
-          // "Question?<br>Answer" — i.e. a block whose first line ends in '?' and
-          // whose remaining lines are the answer (marked renders the single
-          // newline as <br>). PR #6 only handled B1, so it returned 0 for this
-          // article even though the FAQ section is visibly there.
-          // Format B3: no blank lines at all — Q/A lines alternate in one block.
           if (faq.length === 0) {
             const isQuestionLine = (s: string) => /^[^#\n]+\?\s*$/.test(s);
             const cleanQuestion = (s: string) =>
@@ -162,9 +178,10 @@ async function getArticle(slug: string) {
             let i = 0;
             while (i < blocks.length) {
               const lines = blocks[i].split('\n').map((s: string) => s.trim()).filter(Boolean);
-              if (lines.length === 0) { i += 1; continue; }
-              // B2/B3: a block containing more than one question line is a
-              // run of alternating Q/A lines — parse it line by line.
+              if (lines.length === 0) {
+                i += 1;
+                continue;
+              }
               if (lines.filter((l: string) => isQuestionLine(l)).length > 1) {
                 parseLines(lines);
                 i += 1;
@@ -172,12 +189,10 @@ async function getArticle(slug: string) {
               }
               if (isQuestionLine(lines[0])) {
                 if (lines.length > 1) {
-                  // B2: "Question?" on the first line, answer on the rest.
                   const a = cleanAnswer(lines.slice(1).join(' '));
                   if (a) faq.push({ q: cleanQuestion(lines[0]), a });
                   i += 1;
                 } else if (i + 1 < blocks.length && !isQuestionLine(blocks[i + 1])) {
-                  // B1: single-line question block followed by an answer block.
                   const a = cleanAnswer(blocks[i + 1]);
                   if (a) faq.push({ q: cleanQuestion(lines[0]), a });
                   i += 2;
@@ -188,7 +203,6 @@ async function getArticle(slug: string) {
                 i += 1;
               }
             }
-            // B3 fallback: the whole FAQ body as one run of Q/A lines.
             if (faq.length === 0) {
               parseLines(m[1].split('\n'));
             }
@@ -196,15 +210,14 @@ async function getArticle(slug: string) {
         }
       }
 
-      if (seoOverride?.faq) {
-        faq.length = 0;
-        faq.push(...seoOverride.faq);
-      }
       const { data: likeCount } = await supabase.rpc('article_like_count', { p_slug: data.slug });
-      const readMins = Math.max(1, Math.ceil(htmlContent.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length / 200));
-      // Extract a text-only description for meta tags
-      const plainTextContent = htmlContent.replace(/<[^>]+>/g, '').trim();
-      const metaDescription = (typeof data.metaDescription === 'string' && data.metaDescription.trim().length > 40) ? data.metaDescription.trim() : plainTextContent.replace(/^Short answer:\s*/i, '').substring(0, 155).trim() + '...';
+      const plainTextContent = htmlContent.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+      const wordCount = plainTextContent ? plainTextContent.split(/\s+/).length : 0;
+      const readMins = Math.max(1, Math.ceil(wordCount / 200));
+      const metaDescription =
+        typeof data.metaDescription === 'string' && data.metaDescription.trim().length > 40
+          ? data.metaDescription.trim()
+          : plainTextContent.replace(/^Short answer:\s*/i, '').substring(0, 155).trim() + '...';
 
       return {
         id: data.slug as string,
@@ -217,30 +230,26 @@ async function getArticle(slug: string) {
         heroCredit: typeof data.heroCredit === 'string' ? data.heroCredit : '',
         content: htmlContent || '<p>Content is being prepared...</p>',
         metaDescription,
-        tags: data.tags || [displayCategory(data.category)],
+        tags: Array.isArray(data.tags) && data.tags.length > 0 ? data.tags : [displayCategory(data.category)],
         toc,
         faq,
         isoDate: dates.published,
         modifiedIso: dates.modified,
-        wordCount: plainTextContent.split(/\s+/).length,
-        reaction_like: Number(likeCount) || 0
+        wordCount,
+        reaction_like: Number(likeCount) || 0,
       };
     }
   } catch (error) {
     console.error('Failed to fetch article server-side:', error);
   }
-  
 
   return null;
 }
 
-// Generate Dynamic Metadata for SEO
-export async function generateMetadata(
-  { params }: Props
-): Promise<Metadata> {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const article = await getArticle(slug);
-  
+
   if (!article) {
     return {
       title: 'Article Not Found',
@@ -285,7 +294,6 @@ export async function generateMetadata(
   };
 }
 
-// Server Component
 export default async function ArticlePage({ params }: Props) {
   const { slug } = await params;
   const article = await getArticle(slug);
@@ -301,22 +309,16 @@ export default async function ArticlePage({ params }: Props) {
   const ogImage = articleOgImage(article.id, article.modifiedIso, article.title);
   const schemaImages = heroImage === ogImage.url ? [heroImage] : [heroImage, ogImage.url];
 
-  // Related guides: scored by topic closeness, not just recency. The old
-  // code took the 30 newest articles and showed the first 3 in the same
-  // category, so a VPN guide could link to the newest Security article
-  // instead of the other VPN guides, and the oldest articles could never
-  // appear at all (pool was capped at 30). Bodies live in Supabase, so
-  // in-body links are not edited here; this section is the repo-level
-  // internal linking, and every link is a real slug from this query.
   const { data: relRows } = await supabase
     .from('articles')
     .select('id,slug,title,category,tags,heroImage,publishedAt,metaDescription,status')
+    .eq('status', 'published')
     .neq('slug', slug)
     .order('publishedAt', { ascending: false })
     .limit(100);
-  const rel = ((relRows || []) as any[]).filter((r) => // eslint-disable-line @typescript-eslint/no-explicit-any
-    r.slug && r.title && isPublicArticleStatus(r.status),
-  );
+
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const rel = ((relRows || []) as any[]).filter((r) => r.slug && r.title && isPublicArticleStatus(r.status));
   const STOPWORDS = new Set(['what', 'when', 'which', 'should', 'with', 'your', 'guide', 'free', 'best']);
   const titleWords = (value: string) =>
     new Set(
@@ -324,29 +326,30 @@ export default async function ArticlePage({ params }: Props) {
         .toLowerCase()
         .replace(/[^a-z0-9\s]/g, ' ')
         .split(/\s+/)
-        .filter((w) => w.length > 3 && !STOPWORDS.has(w)),
+        .filter((w) => w.length > 3 && !STOPWORDS.has(w))
     );
   const articleWords = titleWords(article.title);
   const articleTags = new Set(
-    (article.tags || []).map((tag: string) => String(tag).trim().toLowerCase()).filter(Boolean),
+    (article.tags || []).map((tag: string) => String(tag).trim().toLowerCase()).filter(Boolean)
   );
   const scored = rel.map((r) => {
     const rTags = new Set(
-      (Array.isArray(r.tags) ? r.tags : []).map((tag: string) => String(tag).trim().toLowerCase()).filter(Boolean),
+      (Array.isArray(r.tags) ? r.tags : []).map((tag: string) => String(tag).trim().toLowerCase()).filter(Boolean)
     );
     const sharedTags = [...articleTags].filter((tag) => rTags.has(tag)).length;
     const sharedWords = [...articleWords].filter((w) => titleWords(r.title).has(w)).length;
-    const score =
-      (r.category === article.category ? 4 : 0) +
-      3 * sharedTags +
-      Math.min(3, sharedWords);
+    const score = (displayCategory(r.category) === article.category ? 4 : 0) + 3 * sharedTags + Math.min(3, sharedWords);
     return { ...r, score };
   });
   const related = scored
-    .sort((a, b) => b.score - a.score || String(b.publishedAt || '').localeCompare(String(a.publishedAt || '')) || String(a.slug).localeCompare(String(b.slug)))
+    .sort(
+      (a, b) =>
+        b.score - a.score ||
+        String(b.publishedAt || '').localeCompare(String(a.publishedAt || '')) ||
+        String(a.slug).localeCompare(String(b.slug))
+    )
     .slice(0, 3);
 
-  // Enhanced JSON-LD Schema (AdSense Ready)
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -370,152 +373,207 @@ export default async function ArticlePage({ params }: Props) {
     articleSection: article.category,
     keywords: article.tags.join(', '),
     wordCount: article.wordCount,
-    inLanguage: 'en-US'
+    inLanguage: 'en-US',
   };
 
   const breadcrumbsJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
-    'itemListElement': [
-      {
-        '@type': 'ListItem',
-        'position': 1,
-        'name': 'Home',
-        'item': 'https://technify.blog'
-      },
-      {
-        '@type': 'ListItem',
-        'position': 2,
-        'name': article.category,
-        'item': `${SITE_URL}${categoryPath(article.category)}`
-      },
-      {
-        '@type': 'ListItem',
-        'position': 3,
-        'name': article.title,
-        'item': canonical
-      }
-    ]
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+      { '@type': 'ListItem', position: 2, name: article.category, item: `${SITE_URL}${categoryPath(article.category)}` },
+      { '@type': 'ListItem', position: 3, name: article.title, item: canonical },
+    ],
   };
 
-  const faqJsonLd = article.faq.length > 0 ? {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: article.faq.map((f: { q: string; a: string }) => ({
-      '@type': 'Question',
-      name: f.q,
-      acceptedAnswer: { '@type': 'Answer', text: f.a },
-    })),
-  } : null;
+  const faqJsonLd =
+    article.faq.length > 0
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: article.faq.map((f: { q: string; a: string }) => ({
+            '@type': 'Question',
+            name: f.q,
+            acceptedAnswer: { '@type': 'Answer', text: f.a },
+          })),
+        }
+      : null;
 
-  // One clock for the header: both RelativeTime uses render their
-  // final " · X ago" text in the SSR HTML, so the meta row never grows.
   const renderNow = Date.now();
+  const canOptimizeHero = isOptimizableImage(article.imageUrl);
 
   return (
-    <article className={styles.articleContainer}>
-      {faqJsonLd && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-        />
-      )}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsJsonLd) }}
-      />
-      
-      <header className={styles.articleHeader}>
-        <Link href={categoryPath(article.category)} className={styles.categoryBadge}>{article.category}</Link>
-        <h1 className={styles.title}>{article.title}</h1>
-        
-        <div className={styles.metaInfo}>
-          <div className={styles.authorInfo}>
-            <div className={styles.authorAvatar}></div>
-            {isRamyRadad(article.author) ? (
-              <Link href="/author/ramy-radad">Ramy Radad</Link>
-            ) : (
-              <span>{article.author}</span>
-            )}
-          </div>
-          <span>📅 <RelativeTime iso={article.isoDate} initialNow={renderNow} /></span>
-          {article.modifiedIso !== article.isoDate && (
-            <span>Updated <RelativeTime iso={article.modifiedIso} initialNow={renderNow} /></span>
-          )}
-          <span>⏱️ {article.readTime}</span>
-          <ViewCounter slug={article.id} />
-        </div>
-      </header>
-
-      <div className={styles.heroImageContainer}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={article.imageUrl} alt={article.title} className={styles.heroImage} />
-        {article.heroCredit && (
-          <p style={{ fontSize: '0.8rem', opacity: 0.75, marginTop: '0.4rem' }}>{article.heroCredit}</p>
+    <>
+      <ReadingProgress />
+      <article className={styles.pageWrap}>
+        {faqJsonLd && (
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
         )}
-      </div>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsJsonLd) }} />
 
-      {article.toc.length >= 3 && (
-        <nav className={styles.toc} aria-label="Table of contents">
-          <strong>In this guide</strong>
-          <ol>
-            {article.toc.map((t: { id: string; text: string }) => (
-              <li key={t.id}><a href={`#${t.id}`}>{t.text}</a></li>
-            ))}
-          </ol>
-        </nav>
-      )}
+        <div className={styles.layoutGrid}>
+          <div className={styles.mainColumn}>
+            <nav className={styles.breadcrumb} aria-label="Breadcrumb">
+              <Link href="/">Home</Link>
+              <span aria-hidden="true">/</span>
+              <Link href={categoryPath(article.category)}>{article.category}</Link>
+              <span aria-hidden="true">/</span>
+              <span className={styles.breadcrumbCurrent}>{article.title}</span>
+            </nav>
 
-      <CopyableArticleBody content={article.content} />
+            <header className={styles.articleHeader}>
+              <Link href={categoryPath(article.category)} className={styles.categoryBadge}>
+                {article.category}
+              </Link>
+              <h1 className={styles.title}>{article.title}</h1>
 
-      <ServiceCta slug={article.id} />
+              <div className={styles.metaInfo}>
+                <div className={styles.authorInfo}>
+                  <span className={styles.authorAvatar} aria-hidden="true">
+                    {getInitials(article.author)}
+                  </span>
+                  {isRamyRadad(article.author) ? (
+                    <Link href="/author/ramy-radad" className={styles.authorLink}>
+                      Ramy Radad
+                    </Link>
+                  ) : (
+                    <span>{article.author}</span>
+                  )}
+                </div>
+                <span>
+                  Published <RelativeTime iso={article.isoDate} initialNow={renderNow} />
+                </span>
+                {article.modifiedIso !== article.isoDate && (
+                  <span>
+                    Updated <RelativeTime iso={article.modifiedIso} initialNow={renderNow} />
+                  </span>
+                )}
+                <span>{article.readTime}</span>
+                <ViewCounter slug={article.id} />
+              </div>
+            </header>
 
-      <div className={styles.tagsContainer}>
-        <span className={styles.tagLabel}>Tags:</span>
-        {article.tags.map((tag: string) => (
-          <Link 
-            key={tag} 
-            href={categoryPath(tag)} 
-            className={styles.tag}
-          >
-            {tag}
-          </Link>
-        ))}
-      </div>
+            <figure className={styles.heroFigure}>
+              <div className={styles.heroImageContainer}>
+                {canOptimizeHero ? (
+                  <Image
+                    src={article.imageUrl}
+                    alt={article.title}
+                    fill
+                    priority
+                    sizes="(max-width: 960px) 100vw, 760px"
+                    className={styles.heroImage}
+                  />
+                ) : (
+                  /* eslint-disable-next-line @next/next/no-img-element */
+                  <img
+                    src={article.imageUrl}
+                    alt={article.title}
+                    width={1200}
+                    height={675}
+                    fetchPriority="high"
+                    className={styles.heroImage}
+                  />
+                )}
+              </div>
+              {article.heroCredit && <figcaption className={styles.heroCredit}>{article.heroCredit}</figcaption>}
+            </figure>
 
-      <AuthorBox authorName={article.author} />
+            {article.toc.length >= 3 && (
+              <details className={styles.mobileToc}>
+                <summary className={styles.mobileTocSummary}>In this guide ({article.toc.length} sections)</summary>
+                <ol className={styles.mobileTocList}>
+                  {article.toc.map((t: { id: string; text: string }) => (
+                    <li key={t.id}>
+                      <a href={`#${t.id}`}>{t.text}</a>
+                    </li>
+                  ))}
+                </ol>
+              </details>
+            )}
 
-      <ArticleReactions 
-        articleId={article.id} 
-        initialCount={article.reaction_like}
-      />
+            <div className={styles.articleBody}>
+              <CopyableArticleBody content={article.content} />
+            </div>
 
-      {related.length > 0 && (
-        <section className={styles.related}>
-          <h2>Keep reading</h2>
-          <div className={styles.relatedGrid}>
-            {related.map((r) => (
-              <ArticleCard
-                key={r.slug}
-                id={r.id}
-                slug={r.slug}
-                title={r.title}
-                excerpt={r.metaDescription || ''}
-                imageUrl={r.heroImage || 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=500&q=80'}
-                category={r.category}
-                date={r.publishedAt || ''}
-                readTime=""
-              />
-            ))}
+            <ServiceCta slug={article.id} />
+
+            <div className={styles.tagsContainer}>
+              <span className={styles.tagLabel}>Tags:</span>
+              {article.tags.map((tag: string) => {
+                const href = isHubCategory(tag)
+                  ? categoryPath(tag)
+                  : `/search?q=${encodeURIComponent(tag)}`;
+                return (
+                  <Link key={tag} href={href} className={styles.tag}>
+                    {tag}
+                  </Link>
+                );
+              })}
+            </div>
+
+            <AuthorBox authorName={article.author} />
+
+            <ArticleReactions articleId={article.id} initialCount={article.reaction_like} />
+
+            {related.length > 0 && (
+              <section className={styles.related}>
+                <h2>Keep reading</h2>
+                <div className={styles.relatedGrid}>
+                  {related.map((r) => (
+                    <ArticleCard
+                      key={r.slug}
+                      id={r.id}
+                      slug={r.slug}
+                      title={r.title}
+                      excerpt={r.metaDescription || ''}
+                      imageUrl={r.heroImage || 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80'}
+                      category={displayCategory(r.category)}
+                      date={r.publishedAt || ''}
+                      readTime="5 min read"
+                    />
+                  ))}
+                </div>
+              </section>
+            )}
+
+            <CommentSection articleId={article.id} />
           </div>
-        </section>
-      )}
 
-      <CommentSection articleId={article.id} />
-    </article>
+          <aside className={styles.sidebar} aria-label="Guide navigation and tools">
+            <div className={styles.sidebarSticky}>
+              {article.toc.length >= 3 && (
+                <nav className={styles.sidebarToc} aria-label="Table of contents">
+                  <div className={styles.sidebarHeading}>On this page</div>
+                  <ol className={styles.sidebarTocList}>
+                    {article.toc.map((t: { id: string; text: string }) => (
+                      <li key={t.id}>
+                        <a href={`#${t.id}`}>{t.text}</a>
+                      </li>
+                    ))}
+                  </ol>
+                </nav>
+              )}
+
+              <div className={styles.sidebarCard}>
+                <div className={styles.sidebarHeading}>Share this guide</div>
+                <ShareButtons url={canonical} title={article.title} />
+              </div>
+
+              <div className={styles.sidebarCard}>
+                <div className={styles.sidebarHeading}>Need IT support?</div>
+                <p className={styles.sidebarCtaText}>
+                  Remote troubleshooting for Windows errors, backups, and malware cleanup.
+                </p>
+                <Link href="/services" className={styles.sidebarCtaBtn}>
+                  Explore IT services →
+                </Link>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </>
   );
 }

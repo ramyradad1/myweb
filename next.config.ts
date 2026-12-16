@@ -7,6 +7,18 @@ const nextConfig: NextConfig = {
   // Force consistent URLs (no trailing slash)
   trailingSlash: false,
 
+  images: {
+    formats: ['image/avif', 'image/webp'],
+    dangerouslyAllowSVG: true,
+    contentDispositionType: 'attachment',
+    remotePatterns: [
+      { protocol: 'https', hostname: 'images.unsplash.com' },
+      { protocol: 'https', hostname: 'images.pexels.com' },
+      { protocol: 'https', hostname: '**.supabase.co' },
+      { protocol: 'https', hostname: 'technify.blog' },
+    ],
+  },
+
   // Redirect www to non-www for canonical consistency
   async redirects() {
     return [

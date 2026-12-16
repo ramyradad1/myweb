@@ -6,7 +6,6 @@ import styles from '@/app/articles/page.module.css';
 import { supabase } from '@/lib/supabase';
 import { categoryLabel, categorySlug, isHubCategory } from '@/lib/categories';
 import { SITE_OG_IMAGE, SITE_URL } from '@/lib/seo';
-import { REPO_FALLBACK_SLUGS, loadRepoFallbackArticle } from '@/lib/repo-fallback';
 
 export const revalidate = 60;
 
@@ -38,7 +37,8 @@ const getCategoryArticles = cache(async (slug: string): Promise<{ label: string;
   try {
     const { data: categoryRows, error: categoryError } = await supabase
       .from('articles')
-      .select('category');
+      .select('category')
+      .eq('status', 'published');
 
     if (categoryError) throw categoryError;
 
@@ -50,26 +50,14 @@ const getCategoryArticles = cache(async (slug: string): Promise<{ label: string;
       )
     );
 
-    // Repo-fallback articles in this category (temporary, Dec 16 2026):
-    // category pages otherwise read Supabase only and render empty.
-    const fallbackArticles: Article[] = (
-      await Promise.all(REPO_FALLBACK_SLUGS.map((s) => loadRepoFallbackArticle(s)))
-    )
-      .filter((r): r is NonNullable<typeof r> => Boolean(r) && categorySlug(String(r?.category || '')) === slug)
-      .sort((a, b) => String(b.publishedAt).localeCompare(String(a.publishedAt)))
-      .map((r) => ({
-        id: r.slug, title: String(r.title || ''), excerpt: String(r.metaDescription || ''),
-        imageUrl: String(r.heroImage || ''), category: fallbackLabel,
-        date: r.publishedAt || '', readTime: '5 min read', slug: r.slug,
-      }));
-
     if (names.length === 0) {
-      return { label: fallbackLabel, articles: fallbackArticles };
+      return { label: fallbackLabel, articles: [] };
     }
 
     const { data, error } = await supabase
       .from('articles')
-      .select('*')
+      .select('id, title, slug, metaDescription, heroImage, category, publishedAt')
+      .eq('status', 'published')
       .in('category', names)
       .order('publishedAt', { ascending: false });
 
@@ -83,24 +71,21 @@ const getCategoryArticles = cache(async (slug: string): Promise<{ label: string;
     const articles = (data || []).map((article: any) => {
       const pubDate = article.publishedAt ? new Date(article.publishedAt) : null;
       const dateStr = pubDate ? pubDate.toISOString() : '';
-      const contentStr = typeof article.content === 'string' ? article.content : '';
-      const readMins = Math.max(1, Math.ceil(contentStr.length / 1100));
-      const excerpt = article.metaDescription || contentStr.replace(/<[^>]*>/g, '').substring(0, 160) + '...' || article.title;
+      const excerpt = article.metaDescription || article.title || 'Practical guide on Technify.';
 
       return {
         id: article.id,
         title: article.title || 'Untitled',
         excerpt,
-        imageUrl: article.heroImage || 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=500&q=80',
+        imageUrl: article.heroImage || 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80',
         category: article.category || label,
         date: dateStr,
-        readTime: `${readMins} min read`,
+        readTime: '5 min read',
         slug: article.slug || article.id,
       };
     });
 
-    const seen = new Set(articles.map((a) => a.slug));
-    return { label, articles: [...fallbackArticles.filter((a) => !seen.has(a.slug)), ...articles] };
+    return { label, articles };
   } catch (err) {
     console.error('Failed to fetch category articles:', err);
     return { label: fallbackLabel, articles: [] };

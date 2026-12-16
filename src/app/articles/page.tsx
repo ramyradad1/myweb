@@ -29,7 +29,8 @@ async function getAllArticles(): Promise<Article[]> {
   try {
     const { data: snapshot, error } = await supabase
       .from('articles')
-      .select('*')
+      .select('id, title, slug, metaDescription, heroImage, category, publishedAt, views')
+      .eq('status', 'published')
       .order('publishedAt', { ascending: false });
     
     if (error) throw error;
@@ -39,19 +40,16 @@ async function getAllArticles(): Promise<Article[]> {
       return snapshot.map((data: any) => {
         const pubDate = data.publishedAt ? new Date(data.publishedAt) : null;
         const dateStr = pubDate ? pubDate.toISOString() : '';
-        const contentStr = typeof data.content === 'string' ? data.content : '';
-        const contentLength = contentStr.length;
-        const readMins = Math.max(1, Math.ceil(contentLength / 1100));
-        const excerpt = data.metaDescription || contentStr.replace(/<[^>]*>/g, '').substring(0, 160) + '...' || data.title;
+        const excerpt = data.metaDescription || data.title || 'Practical guide on Technify.';
 
         return {
           id: data.id,
           title: data.title || 'Untitled',
           excerpt,
-          imageUrl: data.heroImage || 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=500&q=80',
+          imageUrl: data.heroImage || 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80',
           category: displayCategory(data.category),
           date: dateStr,
-          readTime: `${readMins} min read`,
+          readTime: '5 min read',
           slug: data.slug || data.id,
         };
       });
