@@ -6,6 +6,7 @@ export const HUB_CATEGORY_NAMES = [
   'AI Tools',
   'News & Analysis',
   'Mobile',
+  'Technology',
 ] as const;
 
 /**
