@@ -37,6 +37,11 @@ ONLYOFFICE Workspace on Mono fails to validate the integrity of ViewState data o
 
 That combination is why the score is 9.8 and why CISA's exploited listing matters. Document platforms hold exactly the material attackers want: contracts, spreadsheets, shared files, and the credentials and sessions around them. Command execution as the service account is a foothold from which an attacker reads stored documents, harvests configuration secrets, and moves toward connected systems. A second flaw, CVE-2026-142118, is fixed in the same upgrade, so there is no reason to stage the work. December's pattern is consistent: the [VMware vCenter flaw](/articles/vmware-vcenter-flaw-exploited-patch) and this one entered the exploited catalog the same day, both authentication failures on management or collaboration systems, both with three-day federal deadlines. Attackers are working the list of internet-facing systems that authenticate people, because bypassing that layer skips every control behind it.
 
+
+![Professional woman working at desk with laptop and documents in bright office setting.jpg](/images/articles/onlyoffice-workspace-flaw-upgrade-inline-1.jpg)
+
+*Photo: Professional woman working at desk with laptop and documents in bright office setting.jpg (CC BY 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AProfessional_woman_working_at_desk_with_laptop_and_documents_in_bright_office_setting.jpg).*
+
 ## What should administrators do today?
 
 Upgrade to 12.9.0, expect all users to sign in again, and review logs for signs of compromise given confirmed active exploitation. Warn users before the upgrade window so the sign-in reset reads as planned maintenance, not as a phishing prompt to be reported or, worse, imitated.
@@ -58,6 +63,11 @@ Schedule a second log review one week after the upgrade, comparing authenticatio
 A final word on evidence: keep the screenshots, version screens, log extracts, and reset confirmations from this work in one dated folder, however small your team is. When a customer, insurer, or auditor later asks what you did about a named December flaw, that folder is the answer, and reconstructing it from memory months later never convinces anyone. It also makes the next incident faster, because the new responder inherits facts instead of folklore. Good security work that leaves no record still protects you, but it cannot prove it, and proof is increasingly part of the job for firms of every size. Ten minutes of filing at the end of the incident is the cheapest credibility you will ever buy, and it turns urgent patching from a private scramble into a visible, repeatable habit that leadership can fund with confidence.
 
 Tell the people affected what you did, in plain language and without minimising. Staff and partners who hear clearly what happened, what changed, and what to watch for become part of the defence; people left to rumour fill the gap with worse stories and weaker habits. One honest paragraph, sent once, with a named contact for questions, is enough. It also sets the expectation that the next notice will be equally direct, which is how security communication earns the attention it needs when minutes matter.
+
+
+![Flickr - World Economic Forum - Journalists - Annual Meeting of the New Champions Tianjin 2008.jpg](/images/articles/onlyoffice-workspace-flaw-upgrade-inline-2.jpg)
+
+*Photo: Flickr - World Economic Forum - Journalists - Annual Meeting of the New Champions Tianjin 2008.jpg (CC BY-SA 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AFlickr_-_World_Economic_Forum_-_Journalists_-_Annual_Meeting_of_the_New_Champions_Tianjin_2008.jpg).*
 
 ## FAQ
 
