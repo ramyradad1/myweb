@@ -9,7 +9,7 @@ tags:
   - rumor
   - phone
 hero: /images/articles/huawei-mate-80-pro-max-rumor-specs-hero.jpg
-heroCredit: "Photo: Gzen92, Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Smartphone_Samsung_Galaxy_J3_2016.jpg). Older smartphone shown; the Mate 80 Pro Max is unannounced in reporting opened and no official photo was available."
+heroCredit: "Photo: Huawei Finger print unit A.jpg (CC0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File%3AHuawei_Finger_print_unit_A.jpg"
 heroAlt: "Smartphone held in hand outdoors in daylight"
 author: Ramy Radad
 date: 2026-12-16
