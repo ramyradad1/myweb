@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 import { supabase } from '@/lib/supabase';
 import { REPO_FALLBACK_SLUGS, loadRepoFallbackArticle } from '@/lib/repo-fallback';
-import { categoryPath, isHubCategory } from '@/lib/categories';
+import { categoryPath, HUB_CATEGORY_NAMES, isHubCategory } from '@/lib/categories';
 import { articleTimestamps, isPublicArticleStatus, SITE_URL } from '@/lib/seo';
 
 // Revalidate sitemap every 600 seconds (10 minutes) to reduce unnecessary re-crawls
@@ -143,6 +143,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     if (!current || modified > current) categoryModified.set(key, modified);
   });
 
+  for (const hub of HUB_CATEGORY_NAMES) {
+    const path = categoryPath(hub);
+    if (!categoryModified.has(path)) categoryModified.set(path, newestArticle || staticLastModified);
+  }
   const categoryRoutes: MetadataRoute.Sitemap = Array.from(categoryModified.entries()).map(([path, lastModified]) => ({
     url: `${baseUrl}${path}`,
     lastModified,
