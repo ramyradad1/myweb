@@ -8,6 +8,7 @@ export const HUB_CATEGORY_NAMES = [
   'Mobile',
   'Technology',
   'PC & Gaming',
+  'Entertainment',
 ] as const;
 
 /**
@@ -42,6 +43,7 @@ const KNOWN_LABELS: Record<string, string> = {
   'news-analysis': 'News & Analysis',
   mobile: 'Mobile',
   'pc-gaming': 'PC & Gaming',
+  entertainment: 'Entertainment',
   software: 'Software',
   cloud: 'Cloud',
   technology: 'Technology',
