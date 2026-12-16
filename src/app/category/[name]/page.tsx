@@ -6,6 +6,7 @@ import styles from '@/app/articles/page.module.css';
 import { supabase } from '@/lib/supabase';
 import { categoryLabel, categorySlug, isHubCategory } from '@/lib/categories';
 import { SITE_OG_IMAGE, SITE_URL } from '@/lib/seo';
+import { REPO_FALLBACK_SLUGS, loadRepoFallbackArticle } from '@/lib/repo-fallback';
 
 export const revalidate = 60;
 
@@ -49,8 +50,21 @@ const getCategoryArticles = cache(async (slug: string): Promise<{ label: string;
       )
     );
 
+    // Repo-fallback articles in this category (temporary, Dec 16 2026):
+    // category pages otherwise read Supabase only and render empty.
+    const fallbackArticles: Article[] = (
+      await Promise.all(REPO_FALLBACK_SLUGS.map((s) => loadRepoFallbackArticle(s)))
+    )
+      .filter((r): r is NonNullable<typeof r> => Boolean(r) && categorySlug(String(r?.category || '')) === slug)
+      .sort((a, b) => String(b.publishedAt).localeCompare(String(a.publishedAt)))
+      .map((r) => ({
+        id: r.slug, title: String(r.title || ''), excerpt: String(r.metaDescription || ''),
+        imageUrl: String(r.heroImage || ''), category: fallbackLabel,
+        date: r.publishedAt || '', readTime: '5 min read', slug: r.slug,
+      }));
+
     if (names.length === 0) {
-      return { label: fallbackLabel, articles: [] };
+      return { label: fallbackLabel, articles: fallbackArticles };
     }
 
     const { data, error } = await supabase
@@ -85,7 +99,8 @@ const getCategoryArticles = cache(async (slug: string): Promise<{ label: string;
       };
     });
 
-    return { label, articles };
+    const seen = new Set(articles.map((a) => a.slug));
+    return { label, articles: [...fallbackArticles.filter((a) => !seen.has(a.slug)), ...articles] };
   } catch (err) {
     console.error('Failed to fetch category articles:', err);
     return { label: fallbackLabel, articles: [] };
