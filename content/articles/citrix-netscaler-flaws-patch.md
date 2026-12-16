@@ -36,6 +36,11 @@ Because the gateway is the front door. NetScaler ADC and Gateway sit at the edge
 
 The lead flaw is in SVM, the management component, which is why the standing guidance matters as much as the patch: keep the SVM management interface off untrusted networks. Management interfaces reachable from the internet convert a serious flaw into an immediately scannable one, and December's exploited list is full of exactly that pattern, from [VMware vCenter](/articles/vmware-vcenter-flaw-exploited-patch) to [ONLYOFFICE Workspace](/articles/onlyoffice-workspace-flaw-upgrade) to the [FortiManager flaw](/articles/fortimanager-flaw-exploited-what-to-do). Reporting describes attackers exploiting the recently patched NetScaler flaw with what one firm believes was an AI pentest agent that spent six hours stealing configuration and testing bind shells. That attribution is unconfirmed, and this article treats it as such; the operational lesson does not depend on it. Configuration theft from a gateway is serious because configurations hold network maps, certificates references, authentication settings, and the shape of everything behind the edge. Six hours of quiet activity also underlines that edge appliances need logging and review, not just patching.
 
+
+![Kabelgewirr (10564703354).jpg](/images/articles/citrix-netscaler-flaws-patch-inline-1.jpg)
+
+*Photo: Kabelgewirr (10564703354).jpg (CC BY 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AKabelgewirr_%2810564703354%29.jpg).*
+
 ## What should administrators do today?
 
 Update every NetScaler ADC, Gateway and SVM instance to 14.1-73.64 or 13.1-64.43 as applicable, using the FIPS and NDcPP builds in Citrix CTX697390 where those apply, then verify versions on the appliances themselves. Include standby nodes, test appliances, and the unit at the branch office nobody remembers.
@@ -57,6 +62,11 @@ Schedule a second review one week after patching: authentication logs, configura
 A final word on evidence: keep the screenshots, version screens, log extracts, and reset confirmations from this work in one dated folder, however small your team is. When a customer, insurer, or auditor later asks what you did about a named December flaw, that folder is the answer, and reconstructing it from memory months later never convinces anyone. It also makes the next incident faster, because the new responder inherits facts instead of folklore. Good security work that leaves no record still protects you, but it cannot prove it, and proof is increasingly part of the job for firms of every size. Ten minutes of filing at the end of the incident is the cheapest credibility you will ever buy, and it turns urgent patching from a private scramble into a visible, repeatable habit that leadership can fund with confidence.
 
 Tell the people affected what you did, in plain language and without minimising. Staff and partners who hear clearly what happened, what changed, and what to watch for become part of the defence; people left to rumour fill the gap with worse stories and weaker habits. One honest paragraph, sent once, with a named contact for questions, is enough. It also sets the expectation that the next notice will be equally direct, which is how security communication earns the attention it needs when minutes matter.
+
+
+![19-inch rackmount Ethernet switches and patch panels.jpg](/images/articles/citrix-netscaler-flaws-patch-inline-2.jpg)
+
+*Photo: 19-inch rackmount Ethernet switches and patch panels.jpg (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3A19-inch_rackmount_Ethernet_switches_and_patch_panels.jpg).*
 
 ## FAQ
 
