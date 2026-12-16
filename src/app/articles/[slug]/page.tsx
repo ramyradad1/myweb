@@ -437,7 +437,7 @@ export default async function ArticlePage({ params }: Props) {
           <div className={styles.authorInfo}>
             <div className={styles.authorAvatar}></div>
             {isRamyRadad(article.author) ? (
-              <Link href="/author/ramy-radad">Ramy Radad, IT System Specialist</Link>
+              <Link href="/author/ramy-radad">Ramy Radad</Link>
             ) : (
               <span>{article.author}</span>
             )}
