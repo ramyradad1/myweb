@@ -38,6 +38,8 @@ export const REPO_FALLBACK_SLUGS = [
   'trend-micro-partner-portal-breach',
   'gemini-decision-2-nemotron-decision',
   'claude-code-voice-conversations',
+  'galaxy-s27-pro-leak-camera-design',
+  'gta-6-pc-unofficial-port-rtx-5080',
 ];
 
 function parseFrontmatter(raw: string) {
