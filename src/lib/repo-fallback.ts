@@ -36,6 +36,8 @@ export const REPO_FALLBACK_SLUGS = [
   'citrix-netscaler-flaws-patch',
   'deutz-serdia-update-malware',
   'trend-micro-partner-portal-breach',
+  'gemini-decision-2-nemotron-decision',
+  'claude-code-voice-conversations',
 ];
 
 function parseFrontmatter(raw: string) {
