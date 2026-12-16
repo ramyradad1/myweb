@@ -15,7 +15,7 @@ export default function AuthorBox({ authorName }: { authorName: string }) {
     >
       <strong>
         {isRamyRadad(authorName) ? (
-          <>By <Link href="/author/ramy-radad">Ramy Radad</Link>, IT System Specialist.</>
+          <>By <Link href="/author/ramy-radad">Ramy Radad</Link>.</>
         ) : (
           <>By {authorName}.</>
         )}
