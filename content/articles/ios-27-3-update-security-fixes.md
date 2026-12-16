@@ -39,6 +39,11 @@ Around those sit a FaceTime sandbox escape, a Messages flaw that could leak a us
 
 Timing matters for a second reason this month. WhatsApp has begun logging out iPhone users on vulnerable versions when it detects signs a phone may be compromised, requiring an iOS update before sign-in, because attack kits known as Coruna and DarkSword can infect an iPhone through a booby-trapped website or malicious ad, targeting older iOS ranges. An up-to-date iPhone is therefore not just patched; it is also less likely to be locked out of the apps people rely on daily. If your phone no longer receives updates at all, it is time to replace it, especially if you use it for work email or banking.
 
+
+![Blackview A60 Smartphone Android mobile phone and folio case.jpg](/images/articles/ios-27-3-update-security-fixes-inline-1.jpg)
+
+*Photo: Blackview A60 Smartphone Android mobile phone and folio case.jpg (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ABlackview_A60_Smartphone_Android_mobile_phone_and_folio_case.jpg).*
+
 ## Which version should you install?
 
 Install the update your device offers in Settings, General, Software Update, after backing up and connecting to power and Wi-Fi. iPhone 11 and later get iOS 27.3; devices staying on the older branch get 26.7.4, which also lists iPhone 11 and later.
@@ -56,6 +61,11 @@ While you are in settings, review the basics that updates do not fix for you: a 
 One caution from the December reporting: a separately disclosed iOS sandbox escape known as hotd0g did not appear to be addressed in the December release, and Apple's notes do not establish a connection. Installing 27.3 is still clearly right; it just is not a claim that every known issue is closed. Keep automatic updates on so the follow-up, whenever it ships, lands without another decision from you.
 
 A practical way to handle the update at home is to pick one evening, back up every family device, and update them together while they charge. Staggering updates across weeks leaves the oldest phone, often the one with the banking app and the weakest passcode, exposed longest. Doing them together also means any app that misbehaves afterward is noticed once, with the fix applied everywhere, instead of rediscovered phone by phone. Check storage before starting, because a full phone is the most common reason an update silently waits, and freeing a few gigabytes of old downloads is faster than troubleshooting a failed install. Afterward, open your banking, email, and authenticator apps once to confirm they still sign in cleanly, and note the new version number where you keep device records. That small closing routine turns an update from a notification you tapped into a verified state you can rely on, which is the difference between hoping a phone is patched and knowing it is. For a household with children or elderly parents, doing this together also prevents the classic outcome where everyone assumed someone else had updated the shared tablet.
+
+
+![Apple iPhone.jpg](/images/articles/ios-27-3-update-security-fixes-inline-2.jpg)
+
+*Photo: Apple iPhone.jpg (CC BY 2.5), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AApple_iPhone.jpg).*
 
 ## FAQ
 

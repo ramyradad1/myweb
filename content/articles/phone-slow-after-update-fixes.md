@@ -34,6 +34,11 @@ After the restart, both iOS and Android keep working in the background: search i
 
 On iOS you can watch it happen. In Settings, Battery, above Daily Usage, look for the Ongoing iOS Update insight; while it shows, slowness is expected. The fastest way through this phase is leaving the phone plugged in on Wi-Fi overnight, when indexing runs at full speed. Judging the update on the first afternoon is how people talk themselves into factory resets they never needed. Give it two nights, then judge. This matters right now because December brought large security updates on both platforms, including iOS 27.3 with more than 125 fixes, covered in our [iOS 27.3 update guide](/articles/ios-27-3-update-security-fixes), and Google's December Android bulletin. Installing those is the right call even if the phone feels busy for a day; skipping security updates to avoid a slow afternoon trades a temporary annoyance for permanent exposure.
 
+
+![Black smartphone in hand (Unsplash).jpg](/images/articles/phone-slow-after-update-fixes-inline-1.jpg)
+
+*Photo: Black smartphone in hand (Unsplash).jpg (CC0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ABlack_smartphone_in_hand_%28Unsplash%29.jpg).*
+
 ## Which fixes should you work through, in order?
 
 Restart the phone properly first, because a restart clears stuck background processes left by the update. On Face ID iPhones, hold the side button and either volume button, drag the power-off slider, wait 30 seconds, then hold the side button until the logo appears. On Pixel, hold Power and Volume up and tap Restart; on Samsung, side key and volume down; on Xiaomi, hold power and tap Restart.
@@ -53,6 +58,11 @@ Do not install cleaner or booster apps to fix post-update slowness. They add bac
 Keep a simple before-and-after note so you judge with evidence instead of mood. On the first evening, note battery percentage at bedtime, whether the phone feels warm at rest, and how long your three most-used apps take to open. Repeat on the third evening after two nights charging on Wi-Fi and a full round of app updates. If warmth and drain have settled and app opening feels normal, the update has finished its background work and no further fix is needed. If one app still lags while others recovered, treat that app alone. If everything is still slow with storage nearly full, free space before anything else, because updates need working room and a packed phone re-indexes slowly. This two-minute record also helps if you later ask a repair shop or support line for help, since exact symptoms with dates get better answers than a general feeling that the phone changed. It also protects you from the opposite error: blaming an update for a battery that was already worn, when the settings screen would have shown declining health months earlier.
 
 Finally, turn on automatic system and app updates once the phone settles, so the next security release installs in the background instead of arriving as a surprise you postpone. Postponed updates are how phones end up several versions behind, at which point the eventual jump is bigger, slower, and more likely to break an old app. Small, regular updates are gentler on performance than rare, large ones.
+
+
+![Android Development Phone 1 front with open keyboard.jpg](/images/articles/phone-slow-after-update-fixes-inline-2.jpg)
+
+*Photo: Android Development Phone 1 front with open keyboard.jpg (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AAndroid_Development_Phone_1_front_with_open_keyboard.jpg).*
 
 ## FAQ
 

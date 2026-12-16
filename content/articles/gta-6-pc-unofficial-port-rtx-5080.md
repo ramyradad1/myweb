@@ -36,6 +36,11 @@ The testing covers 4K and 1440p using NVIDIA DLSS 4.5 Balanced and Quality prese
 
 Read the caveats as part of the result. The benchmark did not establish which build was more stable or had fewer graphical artifacts. Matching console settings does not establish that the unofficial build looks the same as the official Xbox Series X or PlayStation 5 Pro release. Frame generation multipliers up to 6X were demonstrated, but generated frames are not rendered frames, and consistent 60 FPS without frame generation remains out of reach. Progress is still striking: earlier in December the same channel showed roughly 30 FPS at 1440p with ray tracing off, and weeks ago the builds ran far slower. The evening of December 15 brought further updates across the unofficial tools, including VODKA v0.7.4 and v0.7.5 with a rain rendering fix and experimental NVIDIA Reflex 2 Frame Warp for latency, plus launcher and AMD hotfix releases. Every layer remains unofficial and experimental, requires users' own console files, and Rockstar Games has announced no official PC edition of GTA 6. That status line belongs in every paragraph of coverage, including this one.
 
+
+![2023 MSI GeForce RTX 2080 Gaming X Trio (3).jpg](/images/articles/gta-6-pc-unofficial-port-rtx-5080-inline-1.jpg)
+
+*Photo: 2023 MSI GeForce RTX 2080 Gaming X Trio (3).jpg (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3A2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_%283%29.jpg).*
+
 ## Should PC players try the unofficial port?
 
 Only with clear eyes: it is experimental community software, not a Rockstar product, with stability, artifacts, and legality all on the user. Most players should wait for an official PC announcement and enjoy the console version or other games meanwhile.
@@ -57,6 +62,11 @@ Share the useful part, not just the headline. A rumor or benchmark passed along 
 Check back after the official announcement, whenever it comes, and compare it against what December claimed. That comparison, repeated across launches, is how a reader learns which sources to trust next season. We will update this article at that point rather than leaving the rumor standing as if it were the final word.
 
 Freshness is part of the promise here: this story is dated, sourced, and labelled so you can judge it today and check it against tomorrow. Technology news moves fast in December, and yesterday's certainty is often today's correction. Holding that line is slower than chasing every claim, and it is the only way the section earns repeat readers.
+
+
+![Das Innenleben eines Gaming-PCs aus 2021 20211126 HOF08240 RAW-Export 20220714004132.png](/images/articles/gta-6-pc-unofficial-port-rtx-5080-inline-2.jpg)
+
+*Photo: Das Innenleben eines Gaming-PCs aus 2021 20211126 HOF08240 RAW-Export 20220714004132.png (CC BY 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ADas_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08240_RAW-Export_20220714004132.png).*
 
 ## FAQ
 

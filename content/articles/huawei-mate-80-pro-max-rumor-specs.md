@@ -36,6 +36,11 @@ The rumor, published December 16, 2026, covers camera and display specifications
 
 Read the details with that calibration. A 6.9-inch 1.5K display on both models fits Huawei's flagship pattern of large, high-refresh panels, and 1.5K balances sharpness against battery in a way Chinese flagships have standardised on. A 50-megapixel primary sensor with dual telephoto shooters matches the multi-telephoto direction premium phones have taken, giving portrait and long-zoom options without digital cropping. Kirin 9030 in the Pro Max would continue Huawei's in-house silicon line, the most watched part of any Mate launch given years of supply constraints. None of that makes the numbers confirmed. Sensor sizes, apertures, battery capacity, charging, price, and regional availability are absent from the rumor opened, and those omissions are where buying decisions actually live. Compare with the [Galaxy S27 Pro rumor](/articles/galaxy-s27-pro-leak-camera-design) from December 15: a filing outline there, specification claims here, neither confirmed by its maker. That is December phone coverage in one line, and the label matters more than the excitement.
 
+
+![5MP Camera Phones.jpg](/images/articles/huawei-mate-80-pro-max-rumor-specs-inline-1.jpg)
+
+*Photo: 5MP Camera Phones.jpg (CC BY 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3A5MP_Camera_Phones.jpg).*
+
 ## Why does the Mate line still matter globally?
 
 Because Huawei flagships set camera and silicon benchmarks that rivals answer, even where availability is limited. A new Kirin generation signals where Huawei's chip programme stands, and dual-telephoto camera systems push the whole premium segment toward better zoom.
@@ -63,6 +68,11 @@ That is the whole method: date it, label it, wait for the maker, then judge the 
 Anything shorter is guessing dressed as news, and December has enough of that already.
 
 Readers deserve the label, the date, and the update when it lands.
+
+
+![A little nighttime smartphone photography 1 (25394839767).jpg](/images/articles/huawei-mate-80-pro-max-rumor-specs-inline-2.jpg)
+
+*Photo: A little nighttime smartphone photography 1 (25394839767).jpg (CC BY-SA 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AA_little_nighttime_smartphone_photography_1_%2825394839767%29.jpg).*
 
 ## FAQ
 

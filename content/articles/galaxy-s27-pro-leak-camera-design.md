@@ -37,6 +37,11 @@ The strongest piece is the FCC schematic itself. Regulatory filings are real doc
 
 Context matters. Samsung has reportedly been shifting toward a more generic camera plateau design popularised by Apple and Chinese smartphone brands, with the Ultra and Pro headlining the new look. That direction matches the wider industry: large camera plateaus house bigger sensors and periscope telephotos, and they make flagship models recognisable across a room. But an outline cannot tell you materials, colours, camera specifications, or whether the design survives to production unchanged. Rumors at this stage have a mixed record; dimensions and layouts from filings usually hold, while finishes and feature lists change. Other December rumors around the series, including European pricing claims and storage claims, remain separate rumours with separate reliability, and this article does not merge them into fact. Treat the camera island change as likely, the details as provisional, and everything else as open until Samsung speaks. For buyers comparing current phones meanwhile, our [iOS 27.3 update guide](/articles/ios-27-3-update-security-fixes) covers the Apple side this month.
 
+
+![I7500 with screen protector.jpg](/images/articles/galaxy-s27-pro-leak-camera-design-inline-1.jpg)
+
+*Photo: I7500 with screen protector.jpg (CC BY-SA 3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AI7500_with_screen_protector.jpg).*
+
 ## What would the new design mean for buyers?
 
 If the rumor holds, Pro and Ultra buyers get a visibly new flagship look, while standard model buyers keep the familiar design. That split would make the expensive models identifiable at a glance, which is exactly why brands do it, and it would end several generations of similar-looking Galaxy flagships.
@@ -58,6 +63,11 @@ Share the useful part, not just the headline. A rumor or benchmark passed along 
 Check back after the official announcement, whenever it comes, and compare it against what December claimed. That comparison, repeated across launches, is how a reader learns which sources to trust next season. We will update this article at that point rather than leaving the rumor standing as if it were the final word.
 
 Freshness is part of the promise here: this story is dated, sourced, and labelled so you can judge it today and check it against tomorrow. Technology news moves fast in December, and yesterday's certainty is often today's correction. Holding that line is slower than chasing every claim, and it is the only way the section earns repeat readers.
+
+
+![Macro and wide lens für smartphone 4.jpg](/images/articles/galaxy-s27-pro-leak-camera-design-inline-2.jpg)
+
+*Photo: Macro and wide lens für smartphone 4.jpg (CC BY 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AMacro_and_wide_lens_f%C3%BCr_smartphone_4.jpg).*
 
 ## FAQ
 

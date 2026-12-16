@@ -34,6 +34,11 @@ Press the sound-wave button and talk through what you want to build or change. C
 
 The value is not novelty; it is bandwidth at the planning stage. Describing a feature, a bug's history, or a refactoring goal is often faster spoken than typed, especially the context around the request: what you tried, what must not break, which users complain. Voice also suits reviewing work away from the keyboard, walking through a plan before sitting down to approve diffs. The limits are equally clear. Code, file paths, error messages, and precise names still belong in text, where they can be read exactly; a spoken instruction that mangles a function name costs more time than typing it. Treat voice as the briefing layer and text as the precision layer: talk through intent, then confirm the written plan and diffs on screen before anything merges. That division also protects quality, because the review step stays visual and deliberate. Teams adopting AI coding tools should pair this with the data checks in our [AI tools privacy checklist for small teams](/articles/ai-tools-privacy-checklist-small-teams).
 
+
+![Programmer at work (Unsplash).jpg](/images/articles/claude-code-voice-conversations-inline-1.jpg)
+
+*Photo: Programmer at work (Unsplash).jpg (CC0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AProgrammer_at_work_%28Unsplash%29.jpg).*
+
 ## What is the eval builder, and why does it matter more?
 
 The eval builder turns past pull requests into a code-review eval: it runs code review on PRs with known bugs and shows which bugs were caught and which were missed. In plain words, it tests the reviewer before you trust the reviewer.
@@ -55,6 +60,11 @@ Tell the team what you are testing and why, in one short message, before the tri
 Start with one recurring task, such as the weekly bug triage or a routine feature pattern, and use voice only for the briefing while keeping every precise detail in text. A narrow, repeated use shows quickly whether speaking actually saves time in your workflow or merely feels modern. Expand only where the evidence from your own week says it helped, and keep the written review gate exactly where it was.
 
 Review the transcript after your first few voice sessions, not just the code. Misheard names, dropped conditions, and vague verbs hide there, and seeing them once teaches you how to brief clearly the next time. Five minutes of transcript review is the fastest training either of you will get.
+
+
+![Astra Recording Studio LLC.jpg](/images/articles/claude-code-voice-conversations-inline-2.jpg)
+
+*Photo: Astra Recording Studio LLC.jpg (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AAstra_Recording_Studio_LLC.jpg).*
 
 ## FAQ
 
