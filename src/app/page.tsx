@@ -51,8 +51,8 @@ async function getLatestArticles(): Promise<Article[]> {
     .sort((a, b) => String(b.publishedAt).localeCompare(String(a.publishedAt)))
     .slice(0, 6)
     .map((r) => ({
-      id: r.slug, title: r.title, excerpt: r.metaDescription || '',
-      imageUrl: r.heroImage || '', category: r.category || 'Technology',
+      id: r.slug, title: String(r.title || ''), excerpt: String(r.metaDescription || ''),
+      imageUrl: String(r.heroImage || ''), category: String(r.category || 'Technology'),
       date: r.publishedAt || '', readTime: '5 min read', slug: r.slug,
     }));
   if (fallbackRows.length >= 6) return fallbackRows;
