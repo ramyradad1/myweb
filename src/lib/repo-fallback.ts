@@ -40,6 +40,7 @@ export const REPO_FALLBACK_SLUGS = [
   'claude-code-voice-conversations',
   'galaxy-s27-pro-leak-camera-design',
   'gta-6-pc-unofficial-port-rtx-5080',
+  'huawei-mate-80-pro-max-rumor-specs',
 ];
 
 function parseFrontmatter(raw: string) {
