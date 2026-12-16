@@ -9,7 +9,7 @@ tags:
   - leak
   - phone
 hero: /images/articles/galaxy-s27-pro-leak-camera-design-hero.jpg
-heroCredit: "Photo: Gzen92, Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Smartphone_Samsung_Galaxy_J3_2016.jpg). Older Galaxy model shown; the S27 Pro is unannounced and no official photo exists."
+heroCredit: "Photo: SAMSUNG Galaxy Watch, SAMSUNG Galaxy Buds+, SAMSUNG Galaxy S10 5G, SAMSUNG Galaxy S22 Ultra.jpg (CC BY-SA 4.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File%3ASAMSUNG_Galaxy_Watch%2C_SAMSUNG_Galaxy_Buds%2B%2C_SAMSUNG_Galaxy_S10_5G%2C_SAMSUNG_Galaxy_S22_Ultra.jpg"
 heroAlt: "Samsung Galaxy smartphone held in hand outdoors"
 author: Ramy Radad
 date: 2026-12-16
