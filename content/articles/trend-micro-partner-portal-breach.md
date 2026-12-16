@@ -36,6 +36,11 @@ Attackers exploited a critical Microsoft IIS vulnerability that allows unauthent
 
 Trend Micro's partner portal data, including login passwords, was stolen from a resource server in Japan. For partners, the risk is practical and immediate: stolen usernames and passwords get tried against the portal itself, against email, and against every other service where the same password was reused. Partner portals also reveal commercial relationships, company names, and contact details that make convincing phishing possible, the same raw material behind the forged-email campaigns in our [SoftSeal Microsoft 365 report](/articles/softseal-microsoft-365-spoofing). A security vendor being breached through an unpatched server flaw is not irony to enjoy; it is evidence of exploitation speed. When a flaw is weaponised within hours and a self-spreading worm now automates attacks, the gap between patch release and patch installation is the whole ballgame. Huntress reported 1,579 compromised IIS servers across 1,437 organisations as of December 14, while other reports suggest compromised servers may exceed 3,200, and one report counted 96 organisations targeted including 44 US local government bodies, 10 state entities, and 10 federal agencies. CISA mandated federal agencies address the flaw by December 13.
 
+
+![Data security privacy lock password (41237924492).jpg](/images/articles/trend-micro-partner-portal-breach-inline-1.jpg)
+
+*Photo: Data security privacy lock password (41237924492).jpg (CC BY 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AData_security_privacy_lock_password_%2841237924492%29.jpg).*
+
 ## What should partners and IIS owners do today?
 
 Partners: reset portal passwords, enable two-step verification, and change any other account sharing that password, starting with email. IIS owners: confirm the December .NET Framework and Windows updates plus the December 10 IIS out-of-band update are installed and servers restarted, then hunt for web shells and rotate ASP.NET machine keys on servers patched late.
@@ -57,6 +62,11 @@ Schedule a second check one week after the resets: portal sign-in history, phish
 A final word on evidence: keep the screenshots, version screens, log extracts, and reset confirmations from this work in one dated folder, however small your team is. When a customer, insurer, or auditor later asks what you did about a named December flaw, that folder is the answer, and reconstructing it from memory months later never convinces anyone. It also makes the next incident faster, because the new responder inherits facts instead of folklore. Good security work that leaves no record still protects you, but it cannot prove it, and proof is increasingly part of the job for firms of every size. Ten minutes of filing at the end of the incident is the cheapest credibility you will ever buy, and it turns urgent patching from a private scramble into a visible, repeatable habit that leadership can fund with confidence.
 
 Tell the people affected what you did, in plain language and without minimising. Staff and partners who hear clearly what happened, what changed, and what to watch for become part of the defence; people left to rumour fill the gap with worse stories and weaker habits. One honest paragraph, sent once, with a named contact for questions, is enough. It also sets the expectation that the next notice will be equally direct, which is how security communication earns the attention it needs when minutes matter.
+
+
+![31337 h4x0r.jpg](/images/articles/trend-micro-partner-portal-breach-inline-2.jpg)
+
+*Photo: 31337 h4x0r.jpg (CC BY-SA 3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3A31337_h4x0r.jpg).*
 
 ## FAQ
 
