@@ -9,7 +9,7 @@ tags:
   - ai
   - models
 hero: /images/articles/gemini-decision-2-nemotron-decision-hero.jpg
-heroCredit: "Photo: Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Laptop_and_coffee_on_a_desk.jpg)"
+heroCredit: "Photo: Extron DMP 128 - board - Microchip 24LC512-9701.jpg (CC BY-SA 4.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Extron_DMP_128_-_board_-_Microchip_24LC512-9701.jpg"
 heroAlt: "Open laptop beside a coffee cup on a wooden desk"
 author: Ramy Radad
 date: 2026-12-16
