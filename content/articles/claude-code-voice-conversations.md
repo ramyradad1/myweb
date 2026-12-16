@@ -9,7 +9,7 @@ tags:
   - coding
   - voice
 hero: /images/articles/claude-code-voice-conversations-hero.jpg
-heroCredit: "Photo: Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Laptop_and_coffee_on_a_desk.jpg)"
+heroCredit: "Photo: Bardufoss Lufthavn Airport Norway UTSTILLING Avinor teknisk utstyr kommunikasjon NORSK MANUELL TELEFONAPPARAT AUTOMATTELEFON nummerskive Norwegian desk telephones rotary dial 1950s - 2022-05-13 - 2022-05-13 IMG 9538.jpg (CC BY-SA 4.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File%3ABardufoss_Lufthavn_Airport_Norway_UTSTILLING_Avinor_teknisk_utstyr_kommunikasjon_NORSK_MANUELL_TELEFONAPPARAT_AUTOMATTELEFON_nummerskive_Norwegian_desk_telephones_rotary_dial_1950s_-_2022-05-13_-_2022-05-13_IMG_9538.jpg"
 heroAlt: "Open laptop beside a coffee cup on a wooden desk"
 author: Ramy Radad
 date: 2026-12-16
