@@ -1,56 +1,17 @@
 {
- "generated": "2026-12-16T05:54:54.122584+00:00",
- "run": 19,
+ "generated": "2026-12-16T17:07:39.026238+00:00",
+ "run": 20,
  "items": [
   {
    "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "Score Lifetime Fastest VPN Pro Access for 15 Devices for Just $28 With Code GIFT30",
-   "url": "https://www.pcmag.com/deals/score-lifetime-fastest-vpn-pro-access-for-15-devices-for-just-28-with-code",
-   "date": "2026-12-15T20:00:00+00:00",
-   "score": 6,
-   "topics": [
-    "password manager",
-    "vpn"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-   "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-   "date": "2026-12-15T12:28:46+00:00",
-   "score": 5,
-   "topics": [
-    "password manager",
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-   "date": "2026-12-15T16:18:25+00:00",
+   "title": "AI Is Breaking Windows Faster Than Microsoft Can Fix It",
+   "url": "https://www.pcmag.com/news/ai-is-breaking-windows-faster-than-microsoft-can-fix-it",
+   "date": "2026-12-16T15:00:00+00:00",
    "score": 4,
    "topics": [
     "windows",
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "date": "2026-12-15T16:00:30+00:00",
-   "score": 4,
-   "topics": [
-    "scams/phishing",
     "zero-day/patch"
    ]
   },
@@ -58,59 +19,22 @@
    "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "NemesIIS Windows Server Flaw Used to Breach Antivirus Provider Trend Micro",
-   "url": "https://www.pcmag.com/news/nemesiis-windows-server-flaw-used-to-breach-antivirus-provider-trend-micro",
-   "date": "2026-12-15T14:06:34+00:00",
-   "score": 4,
-   "topics": [
-    "antivirus",
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "Malwarebytes Labs",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Out There: See what a scammer can do with your exposed information",
-   "url": "https://www.malwarebytes.com/blog/product/2026/12/out-there-see-what-a-scammer-can-do-with-your-exposed-information",
-   "date": "2026-12-15T13:45:00+00:00",
-   "score": 4,
-   "topics": [
-    "antivirus",
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Expressvpn / Fortify",
-   "url": "https://www.security.org/vpn/expressvpn/fortify/",
-   "date": "2026-12-15T20:38:44+00:00",
+   "title": "A Notorious Worm Is Back, and This Time It's Coming for Your AI Agent",
+   "url": "https://www.pcmag.com/news/a-notorious-worm-is-back-and-this-time-its-coming-for-your-ai-agent",
+   "date": "2026-12-16T15:32:41+00:00",
    "score": 3,
    "topics": [
-    "vpn"
+    "antivirus",
+    "ai tools"
    ]
   },
   {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: new page",
-   "title": "Vpn / Expressvpn / Firestick",
-   "url": "https://www.security.org/vpn/expressvpn/firestick/",
-   "date": "2026-12-15T18:35:24+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "PCMag",
+   "source": "Tom's Guide",
    "kind": "competitor",
    "how": "rss",
-   "title": "Snag 3 Years of Surfshark VPN on Unlimited Devices for Just $59",
-   "url": "https://www.pcmag.com/deals/snag-3-years-of-surfshark-vpn-on-unlimited-devices-for-just-59",
-   "date": "2026-12-15T18:00:00+00:00",
+   "title": "Surfshark goes open source with its post-quantum Dausos VPN protocol",
+   "url": "https://www.tomsguide.com/computing/vpns/surfshark-goes-open-source-with-its-post-quantum-dausos-vpn-protocol",
+   "date": "2026-12-16T12:00:00+00:00",
    "score": 3,
    "topics": [
     "vpn"
@@ -129,84 +53,84 @@
    ]
   },
   {
-   "source": "Krebs on Security",
-   "kind": "trend",
+   "source": "How-To Geek",
+   "kind": "competitor",
    "how": "rss",
-   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "date": "2026-12-16T03:00:29+00:00",
+   "title": "Spotify Wrapped, but for data breaches: See how much you were exposed this year",
+   "url": "https://www.howtogeek.com/spotify-wrapped-but-for-your-data-breaches/",
+   "date": "2026-12-16T16:56:50+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: new page",
-   "title": "Antivirus / Cryptojacking",
-   "url": "https://www.security.org/antivirus/cryptojacking/",
-   "date": "2026-12-15T23:10:52+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: new page",
-   "title": "Antivirus / Rootkit",
-   "url": "https://www.security.org/antivirus/rootkit/",
-   "date": "2026-12-15T22:26:55+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
    ]
   },
   {
    "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "date": "2026-12-15T20:53:52+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Annoyed by Apple's Inaction, Researcher Releases iOS Zero-Day Flaw",
-   "url": "https://www.pcmag.com/news/annoyed-by-apples-inaction-researcher-releases-ios-zero-day-flaw",
-   "date": "2026-12-15T20:51:12+00:00",
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "date": "2026-12-16T15:28:51+00:00",
    "score": 2,
    "topics": [
     "zero-day/patch"
    ]
   },
   {
-   "source": "BleepingComputer",
+   "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "date": "2026-12-15T20:00:03+00:00",
+   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "date": "2026-12-16T15:16:11+00:00",
    "score": 2,
    "topics": [
     "antivirus"
    ]
   },
   {
-   "source": "How-To Geek",
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "The Real Challenge Isn\u2019t the Deadline; It\u2019s Knowing Your Exposure",
+   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+   "date": "2026-12-16T15:00:10+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "Microsoft pulls the plug on Legacy BIOS boot support in future Windows 11 releases",
-   "url": "https://www.howtogeek.com/microsoft-windows-11-future-updates-refuse-to-boot-without-uefi/",
-   "date": "2026-12-15T19:39:15+00:00",
+   "title": "Keyboard Maker Keychron Warns That It Briefly Served Malware to Users",
+   "url": "https://www.pcmag.com/news/keyboard-maker-keychron-warns-that-it-briefly-served-malware-to-users",
+   "date": "2026-12-16T14:30:30+00:00",
+   "score": 2,
+   "topics": [
+    "antivirus"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+   "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+   "date": "2026-12-16T14:22:28+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Nab Windows 11 Pro and a Full Office Suite Without Monthly Fees for $34",
+   "url": "https://www.pcmag.com/deals/nab-windows-11-pro-and-a-full-office-suite-without-monthly-fees-for-34",
+   "date": "2026-12-16T14:00:00+00:00",
    "score": 2,
    "topics": [
     "windows"
@@ -216,21 +140,105 @@
    "source": "SecurityWeek",
    "kind": "trend",
    "how": "rss",
-   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-   "date": "2026-12-15T17:26:33+00:00",
+   "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+   "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+   "date": "2026-12-16T12:30:20+00:00",
    "score": 2,
    "topics": [
-    "scams/phishing"
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "date": "2026-12-16T11:24:34+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
    ]
   },
   {
    "source": "SecurityWeek",
    "kind": "trend",
    "how": "rss",
-   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia\u2019s Woolworths Grocery Stores",
-   "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-   "date": "2026-12-15T13:24:51+00:00",
+   "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+   "date": "2026-12-16T11:18:31+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Microsoft fixes Windows Hello issues caused by December updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+   "date": "2026-12-16T10:54:04+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+   "date": "2026-12-16T10:24:02+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+   "date": "2026-12-16T09:30:43+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "date": "2026-12-16T08:29:14+00:00",
+   "score": 2,
+   "topics": [
+    "antivirus"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+   "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+   "date": "2026-12-16T08:18:44+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "date": "2026-12-16T07:19:18+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
@@ -240,21 +248,21 @@
    "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-   "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-   "date": "2026-12-15T12:40:00+00:00",
+   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+   "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "date": "2026-12-16T06:26:32+00:00",
    "score": 2,
    "topics": [
-    "scams/phishing"
+    "zero-day/patch"
    ]
   },
   {
    "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-   "date": "2026-12-15T12:35:00+00:00",
+   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "date": "2026-12-16T05:46:48+00:00",
    "score": 2,
    "topics": [
     "zero-day/patch"
@@ -264,21 +272,9 @@
    "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "The Best AI Search Engines for 2027",
-   "url": "https://www.pcmag.com/picks/the-best-ai-search-engines",
-   "date": "2026-12-15T18:52:34+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Google's Free Gemini Agent Handles All Your Tasks in One Continuous Chat",
-   "url": "https://www.pcmag.com/news/googles-free-gemini-agent-handles-all-your-tasks-in-one-continuous-chat",
-   "date": "2026-12-15T14:31:26+00:00",
+   "title": "Google Gemini Now Takes Over Repetitive Tasks On Your Mac for Free",
+   "url": "https://www.pcmag.com/news/google-gemini-now-takes-over-repetitive-tasks-on-your-mac-for-free",
+   "date": "2026-12-16T11:08:41+00:00",
    "score": 1,
    "topics": [
     "ai tools"
@@ -288,9 +284,9 @@
    "source": "Tom's Guide",
    "kind": "competitor",
    "how": "rss",
-   "title": "ChatGPT just added a feature nobody asked for \u2014 and I'd turn it off immediately",
-   "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-just-added-a-feature-nobody-asked-for-and-id-turn-it-off-immediately",
-   "date": "2026-12-15T13:07:42+00:00",
+   "title": "I just discovered ChatGPT can make videos again \u2014 and you don\u2019t need Sora",
+   "url": "https://www.tomsguide.com/ai/chatgpt/i-just-discovered-chatgpt-can-make-videos-again-and-you-dont-need-sora",
+   "date": "2026-12-16T05:57:26+00:00",
    "score": 1,
    "topics": [
     "ai tools"

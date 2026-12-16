@@ -1,48 +1,48 @@
 # Technify monitor digest
 
-Run 19 at 2026-12-16 05:54 UTC. 24 matching items.
+Run 20 at 2026-12-16 17:07 UTC. 24 matching items.
 
 ## Trend articles (last 72 hours)
 
-- [Vulnerability Exploited in Chrome Among 347 Fixed by Apple](https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/) | SecurityWeek | 2026-12-15 | password manager, zero-day/patch | score 5 | rss
-- [Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks](https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/) | BleepingComputer | 2026-12-15 | windows, scams/phishing | score 4 | rss
-- [Trend Micro discloses data breach after NemesIIS attacks](https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/) | BleepingComputer | 2026-12-15 | scams/phishing, zero-day/patch | score 4 | rss
-- [Out There: See what a scammer can do with your exposed information](https://www.malwarebytes.com/blog/product/2026/12/out-there-see-what-a-scammer-can-do-with-your-exposed-information) | Malwarebytes Labs | 2026-12-15 | antivirus, scams/phishing | score 4 | rss
-- [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) | Krebs on Security | 2026-12-16 | scams/phishing | score 2 | rss
-- [Hackers breach Redsys payment gateway, 500,000 credit cards exposed](https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/) | BleepingComputer | 2026-12-15 | scams/phishing | score 2 | rss
-- [AI-powered attack hijacked DEUTZ SerDia updates to push infostealer](https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/) | BleepingComputer | 2026-12-15 | antivirus | score 2 | rss
-- [Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round](https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/) | SecurityWeek | 2026-12-15 | scams/phishing | score 2 | rss
-- [Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores](https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/) | SecurityWeek | 2026-12-15 | scams/phishing | score 2 | rss
-- [2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027](https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html) | The Hacker News | 2026-12-15 | scams/phishing | score 2 | rss
-- [Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html) | The Hacker News | 2026-12-15 | zero-day/patch | score 2 | rss
+- [CISA warns of critical VMware vCenter Server flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/) | BleepingComputer | 2026-12-16 | zero-day/patch | score 2 | rss
+- [New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection](https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html) | The Hacker News | 2026-12-16 | antivirus | score 2 | rss
+- [The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure](https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/) | BleepingComputer | 2026-12-16 | zero-day/patch | score 2 | rss
+- [Recently Patched FortiWeb Vulnerability Comes Under Attack](https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/) | SecurityWeek | 2026-12-16 | zero-day/patch | score 2 | rss
+- [Trend Micro Hacked via NemesIIS Vulnerability](https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/) | SecurityWeek | 2026-12-16 | zero-day/patch | score 2 | rss
+- [GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html) | The Hacker News | 2026-12-16 | zero-day/patch | score 2 | rss
+- [Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks](https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/) | SecurityWeek | 2026-12-16 | zero-day/patch | score 2 | rss
+- [Microsoft fixes Windows Hello issues caused by December updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/) | BleepingComputer | 2026-12-16 | zero-day/patch | score 2 | rss
+- [Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html) | The Hacker News | 2026-12-16 | zero-day/patch | score 2 | rss
+- [CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day](https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/) | SecurityWeek | 2026-12-16 | zero-day/patch | score 2 | rss
+- [CISA: Ransomware gangs now exploiting VMware auth bypass flaw](https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/) | BleepingComputer | 2026-12-16 | antivirus | score 2 | rss
+- [Critical VMware vCenter Flaw Exploited in AI-Assisted Attack](https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/) | SecurityWeek | 2026-12-16 | zero-day/patch | score 2 | rss
+- [Insurance giant MetLife discloses breach of groups benefits portals](https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/) | BleepingComputer | 2026-12-16 | scams/phishing | score 2 | rss
+- [24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login](https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html) | The Hacker News | 2026-12-16 | zero-day/patch | score 2 | rss
+- [CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks](https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html) | The Hacker News | 2026-12-16 | zero-day/patch | score 2 | rss
 
 ## Competitor articles and page updates
 
-- [Score Lifetime Fastest VPN Pro Access for 15 Devices for Just $28 With Code GIFT30](https://www.pcmag.com/deals/score-lifetime-fastest-vpn-pro-access-for-15-devices-for-just-28-with-code) | PCMag | 2026-12-15 | password manager, vpn | score 6 | rss
-- [NemesIIS Windows Server Flaw Used to Breach Antivirus Provider Trend Micro](https://www.pcmag.com/news/nemesiis-windows-server-flaw-used-to-breach-antivirus-provider-trend-micro) | PCMag | 2026-12-15 | antivirus, scams/phishing | score 4 | rss
-- [Vpn / Expressvpn / Fortify](https://www.security.org/vpn/expressvpn/fortify/) | security.org pages | 2026-12-15 | vpn | score 3 | sitemap: page updated
-- [Vpn / Expressvpn / Firestick](https://www.security.org/vpn/expressvpn/firestick/) | security.org pages | 2026-12-15 | vpn | score 3 | sitemap: new page
-- [Snag 3 Years of Surfshark VPN on Unlimited Devices for Just $59](https://www.pcmag.com/deals/snag-3-years-of-surfshark-vpn-on-unlimited-devices-for-just-59) | PCMag | 2026-12-15 | vpn | score 3 | rss
+- [AI Is Breaking Windows Faster Than Microsoft Can Fix It](https://www.pcmag.com/news/ai-is-breaking-windows-faster-than-microsoft-can-fix-it) | PCMag | 2026-12-16 | windows, zero-day/patch | score 4 | rss
+- [A Notorious Worm Is Back, and This Time It's Coming for Your AI Agent](https://www.pcmag.com/news/a-notorious-worm-is-back-and-this-time-its-coming-for-your-ai-agent) | PCMag | 2026-12-16 | antivirus, ai tools | score 3 | rss
+- [Surfshark goes open source with its post-quantum Dausos VPN protocol](https://www.tomsguide.com/computing/vpns/surfshark-goes-open-source-with-its-post-quantum-dausos-vpn-protocol) | Tom's Guide | 2026-12-16 | vpn | score 3 | rss
 - [Vpn / Ddos](https://www.security.org/vpn/ddos/) | security.org pages | 2022-04-22 | vpn | score 3 | sitemap: page updated
-- [Antivirus / Cryptojacking](https://www.security.org/antivirus/cryptojacking/) | security.org pages | 2026-12-15 | antivirus | score 2 | sitemap: new page
-- [Antivirus / Rootkit](https://www.security.org/antivirus/rootkit/) | security.org pages | 2026-12-15 | antivirus | score 2 | sitemap: new page
-- [Annoyed by Apple's Inaction, Researcher Releases iOS Zero-Day Flaw](https://www.pcmag.com/news/annoyed-by-apples-inaction-researcher-releases-ios-zero-day-flaw) | PCMag | 2026-12-15 | zero-day/patch | score 2 | rss
-- [Microsoft pulls the plug on Legacy BIOS boot support in future Windows 11 releases](https://www.howtogeek.com/microsoft-windows-11-future-updates-refuse-to-boot-without-uefi/) | How-To Geek | 2026-12-15 | windows | score 2 | rss
-- [The Best AI Search Engines for 2027](https://www.pcmag.com/picks/the-best-ai-search-engines) | PCMag | 2026-12-15 | ai tools | score 1 | rss
-- [Google's Free Gemini Agent Handles All Your Tasks in One Continuous Chat](https://www.pcmag.com/news/googles-free-gemini-agent-handles-all-your-tasks-in-one-continuous-chat) | PCMag | 2026-12-15 | ai tools | score 1 | rss
-- [ChatGPT just added a feature nobody asked for — and I'd turn it off immediately](https://www.tomsguide.com/ai/chatgpt/chatgpt-just-added-a-feature-nobody-asked-for-and-id-turn-it-off-immediately) | Tom's Guide | 2026-12-15 | ai tools | score 1 | rss
+- [Spotify Wrapped, but for data breaches: See how much you were exposed this year](https://www.howtogeek.com/spotify-wrapped-but-for-your-data-breaches/) | How-To Geek | 2026-12-16 | scams/phishing | score 2 | rss
+- [Keyboard Maker Keychron Warns That It Briefly Served Malware to Users](https://www.pcmag.com/news/keyboard-maker-keychron-warns-that-it-briefly-served-malware-to-users) | PCMag | 2026-12-16 | antivirus | score 2 | rss
+- [Nab Windows 11 Pro and a Full Office Suite Without Monthly Fees for $34](https://www.pcmag.com/deals/nab-windows-11-pro-and-a-full-office-suite-without-monthly-fees-for-34) | PCMag | 2026-12-16 | windows | score 2 | rss
+- [Google Gemini Now Takes Over Repetitive Tasks On Your Mac for Free](https://www.pcmag.com/news/google-gemini-now-takes-over-repetitive-tasks-on-your-mac-for-free) | PCMag | 2026-12-16 | ai tools | score 1 | rss
+- [I just discovered ChatGPT can make videos again — and you don’t need Sora](https://www.tomsguide.com/ai/chatgpt/i-just-discovered-chatgpt-can-make-videos-again-and-you-dont-need-sora) | Tom's Guide | 2026-12-16 | ai tools | score 1 | rss
 
 ## Source status
 
-- BleepingComputer: ok, 15 entries read, 4 matched
-- The Hacker News: ok, 50 entries read, 2 matched
-- Krebs on Security: ok, 10 entries read, 1 matched
-- SecurityWeek: ok, 10 entries read, 3 matched
-- Malwarebytes Labs: ok, 20 entries read, 1 matched
+- BleepingComputer: ok, 15 entries read, 5 matched
+- The Hacker News: ok, 50 entries read, 5 matched
+- Krebs on Security: ok, 10 entries read, 0 matched
+- SecurityWeek: ok, 10 entries read, 5 matched
+- Malwarebytes Labs: ok, 20 entries read, 0 matched
 - Wired Security: ok, 20 entries read, 0 matched
 - How-To Geek: ok, 10 entries read, 1 matched
 - Comparitech: ok, 10 entries read, 0 matched
-- PCMag: ok, 100 entries read, 6 matched
-- Tom's Guide: ok, 50 entries read, 1 matched
-- security.org pages: ok, 990 entries read, 5 matched
+- PCMag: ok, 100 entries read, 5 matched
+- Tom's Guide: ok, 50 entries read, 2 matched
+- security.org pages: ok, 990 entries read, 1 matched
 - security.org resources: ok, 59 entries read, 0 matched
