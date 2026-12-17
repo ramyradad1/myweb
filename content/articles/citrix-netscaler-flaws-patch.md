@@ -9,7 +9,7 @@ tags:
   - cve
   - patching
 hero: /images/articles/citrix-netscaler-flaws-patch-hero.jpg
-heroCredit: "Photo: Derrick Coetzee, Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Rear_of_distributed_filesystem_servers_in_rack_at_NERSC.jpg)"
+heroCredit: "Photo: 19-inch rackmount Ethernet switches and patch panels.jpg (CC BY-SA 4.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:19-inch_rackmount_Ethernet_switches_and_patch_panels.jpg"
 heroAlt: "Rear of servers and cables inside a data center rack"
 author: Ramy Radad
 date: 2026-12-16

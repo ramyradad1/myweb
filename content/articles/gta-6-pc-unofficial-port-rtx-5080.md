@@ -9,7 +9,7 @@ tags:
   - gaming
   - nvidia
 hero: /images/articles/gta-6-pc-unofficial-port-rtx-5080-hero.jpg
-heroCredit: "Photo: Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Gigabyte_GeForce_RTX_3090_Eagle_OC_24G,_24576_MiB_GDDR6X_Front_20201114_DSC5880.jpg). RTX graphics card shown; benchmark card was an RTX 5080."
+heroCredit: "Photo: 2023 MSI GeForce RTX 2080 Gaming X Trio (3).jpg (CC BY-SA 4.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_(3).jpg"
 heroAlt: "GeForce RTX graphics card with three cooling fans"
 author: Ramy Radad
 date: 2026-12-16

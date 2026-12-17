@@ -9,7 +9,7 @@ tags:
   - patching
   - documents
 hero: /images/articles/onlyoffice-workspace-flaw-upgrade-hero.jpg
-heroCredit: "Photo: Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:ESnet_Network_equipment_at_NERSC.jpg)"
+heroCredit: "Photo: Montgomery County Sheriff’s Office Swat Team during Operation Triple Beam.jpg (CC BY 2.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File%3AMontgomery_County_Sheriff%E2%80%99s_Office_Swat_Team_during_Operation_Triple_Beam.jpg"
 heroAlt: "Network equipment with cables in a data center rack"
 author: Ramy Radad
 date: 2026-12-16

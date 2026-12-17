@@ -9,7 +9,7 @@ tags:
   - apple
   - security-update
 hero: /images/articles/ios-27-3-update-security-fixes-hero.jpg
-heroCredit: "Photo: Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Laptop_and_coffee_on_a_desk.jpg)"
+heroCredit: "Photo: Apple iPhone 5c (14865204500).jpg (CC BY 2.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File%3AApple_iPhone_5c_%2814865204500%29.jpg"
 heroAlt: "Open laptop beside a coffee cup on a wooden desk"
 author: Ramy Radad
 date: 2026-12-16

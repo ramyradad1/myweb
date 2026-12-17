@@ -9,7 +9,7 @@ tags:
   - portal
   - security
 hero: /images/articles/trend-micro-partner-portal-breach-hero.jpg
-heroCredit: "Photo: Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg)"
+heroCredit: "Photo: Data security privacy lock password (41237924492).jpg (CC BY 2.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Data_security_privacy_lock_password_(41237924492).jpg"
 heroAlt: "Close view of cables at the rear of a server rack"
 author: Ramy Radad
 date: 2026-12-16

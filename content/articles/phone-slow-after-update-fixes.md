@@ -9,7 +9,7 @@ tags:
   - phone
   - performance
 hero: /images/articles/phone-slow-after-update-fixes-hero.jpg
-heroCredit: "Photo: Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Laptop_and_coffee_on_a_desk.jpg)"
+heroCredit: "Photo: Dead battery (Unsplash).jpg (CC0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File%3ADead_battery_%28Unsplash%29.jpg"
 heroAlt: "Open laptop beside a coffee cup on a wooden desk"
 author: Ramy Radad
 date: 2026-12-16
