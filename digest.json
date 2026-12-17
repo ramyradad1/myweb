@@ -1,7 +1,59 @@
 {
- "generated": "2026-12-17T05:45:04.750278+00:00",
- "run": 22,
+ "generated": "2026-12-17T12:55:28.133232+00:00",
+ "run": 23,
  "items": [
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+   "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+   "date": "2026-12-17T12:34:51+00:00",
+   "score": 4,
+   "topics": [
+    "scams/phishing",
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "How-To Geek",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Your Windows 11 apps are dangerously out of date \u2014 this free, open-source app will fix that",
+   "url": "https://www.howtogeek.com/windows-11-apps-are-dangerously-out-of-date-open-source-app-will-fix-that/",
+   "date": "2026-12-17T12:01:15+00:00",
+   "score": 4,
+   "topics": [
+    "windows",
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "date": "2026-12-17T10:00:00+00:00",
+   "score": 4,
+   "topics": [
+    "antivirus",
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "Malwarebytes Labs",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Inside the AI deepfake tool that turns your photos into nudes",
+   "url": "https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes",
+   "date": "2026-12-17T09:25:03+00:00",
+   "score": 3,
+   "topics": [
+    "scams/phishing",
+    "ai tools"
+   ]
+  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -18,21 +70,153 @@
    "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "date": "2026-12-17T01:34:34+00:00",
+   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "date": "2026-12-17T12:21:42+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+   "date": "2026-12-17T11:53:15+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "Malwarebytes Labs",
+   "kind": "trend",
+   "how": "rss",
+   "title": "WhatsApp scammers exploit stolen Hostelworld booking details",
+   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
+   "date": "2026-12-17T11:51:00+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
    ]
   },
   {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "date": "2026-12-17T11:19:46+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+   "date": "2026-12-17T10:54:33+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+   "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+   "date": "2026-12-17T10:37:49+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "date": "2026-12-17T08:36:28+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "date": "2026-12-17T08:30:11+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "date": "2026-12-17T08:01:26+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "date": "2026-12-17T07:14:15+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "How-To Geek",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Windows 11 Home is missing 4 tools that Pro users take for granted",
+   "url": "https://www.howtogeek.com/windows-11-home-is-missing-tools-that-pro-users-take-for-granted/",
+   "date": "2026-12-17T07:00:14+00:00",
+   "score": 2,
+   "topics": [
+    "windows"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "date": "2026-12-17T05:16:22+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
    "source": "Tom's Guide",
    "kind": "competitor",
    "how": "rss",
-   "title": "Claude can now build custom widgets for your iPhone and Android \u2014 I made 4 and already have a favorite",
-   "url": "https://www.tomsguide.com/ai/claude/claude-can-now-build-custom-widgets-for-your-iphone-and-android-i-made-4-and-already-have-a-favorite",
-   "date": "2026-12-17T05:15:00+00:00",
+   "title": "Lost your iPhone on silent? ChatGPT showed me a clever text trick to force it to ring",
+   "url": "https://www.tomsguide.com/ai/lost-your-iphone-on-silent-chatgpt-showed-me-a-clever-text-trick-to-force-it-to-ring",
+   "date": "2026-12-17T06:30:00+00:00",
    "score": 1,
    "topics": [
     "ai tools"
