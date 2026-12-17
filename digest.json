@@ -1,82 +1,7 @@
 {
- "generated": "2026-12-16T23:59:34.686658+00:00",
- "run": 21,
+ "generated": "2026-12-17T05:45:04.750278+00:00",
+ "run": 22,
  "items": [
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "date": "2026-12-16T18:49:03+00:00",
-   "score": 5,
-   "topics": [
-    "vpn",
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "date": "2026-12-16T22:32:21+00:00",
-   "score": 4,
-   "topics": [
-    "scams/phishing",
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "date": "2026-12-16T21:37:40+00:00",
-   "score": 4,
-   "topics": [
-    "scams/phishing",
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: new page",
-   "title": "Vpn / Best / Indonesia",
-   "url": "https://www.security.org/vpn/best/indonesia/",
-   "date": "2026-12-16T21:44:02+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: new page",
-   "title": "Vpn / Fastestvpn Vs Nordvpn",
-   "url": "https://www.security.org/vpn/fastestvpn-vs-nordvpn/",
-   "date": "2026-12-16T19:05:49+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: new page",
-   "title": "Vpn / Strongvpn Vs Nordvpn",
-   "url": "https://www.security.org/vpn/strongvpn-vs-nordvpn/",
-   "date": "2026-12-16T18:42:47+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -90,120 +15,24 @@
    ]
   },
   {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Microsoft extends classic Outlook support to 2035 and backs away from forced upgrades",
-   "url": "https://www.howtogeek.com/microsoft-extends-classic-outlook-support-to-2035/",
-   "date": "2026-12-16T22:16:15+00:00",
-   "score": 2,
-   "topics": [
-    "windows"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Restic is the free, open-source backup tool I trust with every file on my PC",
-   "url": "https://www.howtogeek.com/restic-is-free-open-source-backup-tool-i-trust-with-every-file-on-my-pc/",
-   "date": "2026-12-16T22:00:15+00:00",
-   "score": 2,
-   "topics": [
-    "backup"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Coveron's $2 Million Identity Theft Insurance: What It Actually Pays For, From Lost Wages to Legal Fees",
-   "url": "https://www.pcmag.com/articles/coverons-2-million-identity-theft-insurance-what-it-actually-pays-for-from",
-   "date": "2026-12-16T21:49:34+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "date": "2026-12-16T19:26:51+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "date": "2026-12-16T19:04:36+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: new page",
-   "title": "Antivirus / Norton / Free Trial",
-   "url": "https://www.security.org/antivirus/norton/free-trial/",
-   "date": "2026-12-16T18:13:57+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "IDrive Team Review: Affordable and Secure Cloud Storage",
-   "url": "https://www.pcmag.com/reviews/idrive-small-business",
-   "date": "2026-12-16T18:01:32+00:00",
-   "score": 2,
-   "topics": [
-    "backup"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "date": "2026-12-16T17:00:55+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "date": "2026-12-16T16:56:17+00:00",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "date": "2026-12-17T01:34:34+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
    ]
   },
   {
-   "source": "How-To Geek",
+   "source": "Tom's Guide",
    "kind": "competitor",
    "how": "rss",
-   "title": "Claude handles my ESP32 code now, which leaves me the part of electronics I actually like",
-   "url": "https://www.howtogeek.com/claude-handles-my-esp32-code-now-which-leaves-me-the-part-of-electronics-i-actually-like/",
-   "date": "2026-12-16T20:30:15+00:00",
+   "title": "Claude can now build custom widgets for your iPhone and Android \u2014 I made 4 and already have a favorite",
+   "url": "https://www.tomsguide.com/ai/claude/claude-can-now-build-custom-widgets-for-your-iphone-and-android-i-made-4-and-already-have-a-favorite",
+   "date": "2026-12-17T05:15:00+00:00",
    "score": 1,
    "topics": [
     "ai tools"
