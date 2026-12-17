@@ -1,42 +1,43 @@
 # Technify monitor digest
 
-Run 23 at 2026-12-17 12:55 UTC. 18 matching items.
+Run 24 at 2026-12-17 19:43 UTC. 19 matching items.
 
 ## Trend articles (last 72 hours)
 
-- [US Justice Department Reportedly Hacked via NemesIIS Vulnerability](https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/) | SecurityWeek | 2026-12-17 | scams/phishing, zero-day/patch | score 4 | rss
-- [New GhostBroker Android malware uses 133 exploits to root devices](https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/) | BleepingComputer | 2026-12-17 | antivirus, scams/phishing | score 4 | rss
-- [Inside the AI deepfake tool that turns your photos into nudes](https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes) | Malwarebytes Labs | 2026-12-17 | scams/phishing, ai tools | score 3 | rss
-- [Microsoft: Users may need to reinstall Windows to fix update failures](https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/) | BleepingComputer | 2026-12-17 | zero-day/patch | score 2 | rss
-- [Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability](https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/) | SecurityWeek | 2026-12-17 | zero-day/patch | score 2 | rss
-- [WhatsApp scammers exploit stolen Hostelworld booking details](https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details) | Malwarebytes Labs | 2026-12-17 | scams/phishing | score 2 | rss
-- [Microsoft: Windows IIS2Bleed flaw now exploited in attacks](https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/) | BleepingComputer | 2026-12-17 | zero-day/patch | score 2 | rss
-- [Abbott Data Breach Reportedly Impacts 14.5 Million People](https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/) | SecurityWeek | 2026-12-17 | scams/phishing | score 2 | rss
-- [Code Execution Flaw in Cisco Firewalls Exploited in Attacks](https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/) | SecurityWeek | 2026-12-17 | zero-day/patch | score 2 | rss
-- [Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs](https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html) | The Hacker News | 2026-12-17 | zero-day/patch | score 2 | rss
-- [Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing](https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html) | The Hacker News | 2026-12-17 | scams/phishing | score 2 | rss
-- [Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html) | The Hacker News | 2026-12-17 | scams/phishing | score 2 | rss
-- [Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data](https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html) | The Hacker News | 2026-12-17 | zero-day/patch | score 2 | rss
-- [Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html) | The Hacker News | 2026-12-17 | zero-day/patch | score 2 | rss
+- [Holiday shopping? Don’t let scammers spoil the fun](https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun) | Malwarebytes Labs | 2026-12-17 | antivirus, scams/phishing | score 4 | rss
+- [Redis suffers security breach exposing customer database backups](https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/) | BleepingComputer | 2026-12-17 | scams/phishing | score 2 | rss
+- [PHP Security Updates Resolve Critical Code Execution Vulnerabilities](https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/) | SecurityWeek | 2026-12-17 | zero-day/patch | score 2 | rss
+- [Germany sends Android device alerts to Keenadu malware victims](https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/) | BleepingComputer | 2026-12-17 | antivirus | score 2 | rss
+- [PHP fixes two critical RCE flaws in Apache mod_php](https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/) | BleepingComputer | 2026-12-17 | zero-day/patch | score 2 | rss
+- [NemesIIS exploitation: From reconnaissance to ransomware](https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/) | BleepingComputer | 2026-12-17 | antivirus | score 2 | rss
+- [TikTok fined $2 bilion in Europe over addictive design](https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/) | BleepingComputer | 2026-12-17 | scams/phishing | score 2 | rss
+- [Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html) | The Hacker News | 2026-12-17 | antivirus | score 2 | rss
+- [Warning: Scammers plan a wave of fake bank calls this Christmas](https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas) | Malwarebytes Labs | 2026-12-17 | scams/phishing | score 2 | rss
+- [FTC seeks $1 billion Google settlement over children’s Gemini privacy](https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/) | BleepingComputer | 2026-12-17 | ai tools | score 1 | rss
+- [Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations](https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html) | The Hacker News | 2026-12-17 | ai tools | score 1 | rss
 
 ## Competitor articles and page updates
 
-- [Your Windows 11 apps are dangerously out of date — this free, open-source app will fix that](https://www.howtogeek.com/windows-11-apps-are-dangerously-out-of-date-open-source-app-will-fix-that/) | How-To Geek | 2026-12-17 | windows, zero-day/patch | score 4 | rss
+- [Vpn / Best](https://www.security.org/vpn/best/) | security.org pages | 2026-12-17 | vpn | score 3 | sitemap: page updated
+- [VPN Provider Windscribe to Move HQ Out of Canada Over Surveillance Law](https://www.pcmag.com/news/vpn-provider-windscribe-to-move-hq-out-of-canada-over-surveillance-law) | PCMag | 2026-12-17 | vpn | score 3 | rss
 - [Vpn / Ddos](https://www.security.org/vpn/ddos/) | security.org pages | 2022-04-22 | vpn | score 3 | sitemap: page updated
-- [Windows 11 Home is missing 4 tools that Pro users take for granted](https://www.howtogeek.com/windows-11-home-is-missing-tools-that-pro-users-take-for-granted/) | How-To Geek | 2026-12-17 | windows | score 2 | rss
-- [Lost your iPhone on silent? ChatGPT showed me a clever text trick to force it to ring](https://www.tomsguide.com/ai/lost-your-iphone-on-silent-chatgpt-showed-me-a-clever-text-trick-to-force-it-to-ring) | Tom's Guide | 2026-12-17 | ai tools | score 1 | rss
+- [Identity Theft / Best](https://www.security.org/identity-theft/best/) | security.org pages | 2026-12-17 | scams/phishing | score 2 | sitemap: page updated
+- [Coveron's Plans and Pricing Explained: Comparing Features and Coverage Across All Plans](https://www.pcmag.com/articles/coverons-plans-and-pricing-explained-comparing-features-and-coverage-across) | PCMag | 2026-12-17 | scams/phishing | score 2 | rss
+- [Anker Solix S5000 Review: Whole-Home Backup in a Rolling Box](https://www.pcmag.com/reviews/anker-solix-s5000) | PCMag | 2026-12-17 | backup | score 2 | rss
+- [Enjoy Claude, Gemini, and Grok in a Single Platform for a One-Time $28](https://www.pcmag.com/deals/enjoy-claude-gemini-and-grok-in-a-single-platform-for-a-one-time-28) | PCMag | 2026-12-17 | ai tools | score 1 | rss
+- [Adobe Photoshop, Lightroom Get AI Toggle: Here’s How to Turn AI Off](https://www.pcmag.com/news/adobe-photoshop-lightroom-get-ai-toggle-heres-how-to-turn-ai-off) | PCMag | 2026-12-17 | ai tools | score 1 | rss
 
 ## Source status
 
-- BleepingComputer: ok, 15 entries read, 3 matched
-- The Hacker News: ok, 50 entries read, 5 matched
+- BleepingComputer: ok, 15 entries read, 6 matched
+- The Hacker News: ok, 50 entries read, 2 matched
 - Krebs on Security: ok, 10 entries read, 0 matched
-- SecurityWeek: ok, 10 entries read, 4 matched
+- SecurityWeek: ok, 10 entries read, 1 matched
 - Malwarebytes Labs: ok, 20 entries read, 2 matched
 - Wired Security: ok, 20 entries read, 0 matched
-- How-To Geek: ok, 10 entries read, 2 matched
+- How-To Geek: ok, 10 entries read, 0 matched
 - Comparitech: ok, 10 entries read, 0 matched
-- PCMag: ok, 100 entries read, 0 matched
-- Tom's Guide: ok, 50 entries read, 1 matched
-- security.org pages: ok, 994 entries read, 1 matched
+- PCMag: ok, 100 entries read, 5 matched
+- Tom's Guide: ok, 50 entries read, 0 matched
+- security.org pages: ok, 994 entries read, 3 matched
 - security.org resources: ok, 59 entries read, 0 matched
