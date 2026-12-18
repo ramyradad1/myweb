@@ -1,64 +1,26 @@
 {
- "generated": "2026-12-18T17:41:14.597136+00:00",
- "run": 27,
+ "generated": "2026-12-18T21:54:28.472033+00:00",
+ "run": 28,
  "items": [
   {
-   "source": "SecurityWeek",
+   "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "Fake Job Interview Led to 1Password Data Breach",
-   "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-   "date": "2026-12-18T14:31:09+00:00",
-   "score": 5,
-   "topics": [
-    "password manager",
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "What's Included in Saily Ultra and Why It's Worth It",
-   "url": "https://www.pcmag.com/articles/whats-included-in-saily-ultra-and-why-its-worth-it",
-   "date": "2026-12-18T16:03:31+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "KeePassXC is the free, open-source password manager I use instead of a cloud one",
-   "url": "https://www.howtogeek.com/keepassxc-is-free-open-source-password-manager-use-instead-of-cloud/",
-   "date": "2026-12-18T15:30:15+00:00",
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "date": "2026-12-18T19:54:51+00:00",
    "score": 3,
    "topics": [
     "password manager"
    ]
   },
   {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft",
-   "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-   "date": "2026-12-18T14:36:17+00:00",
-   "score": 3,
-   "topics": [
-    "scams/phishing",
-    "ai tools"
-   ]
-  },
-  {
    "source": "security.org pages",
    "kind": "competitor",
    "how": "sitemap: new page",
-   "title": "Vpn / Best / Colombia",
-   "url": "https://www.security.org/vpn/best/colombia/",
-   "date": "2026-12-17T21:43:51+00:00",
+   "title": "Vpn / Best / Streaming",
+   "url": "https://www.security.org/vpn/best/streaming/",
+   "date": "2026-12-18T13:54:21+00:00",
    "score": 3,
    "topics": [
     "vpn"
@@ -77,135 +39,27 @@
    ]
   },
   {
-   "source": "How-To Geek",
+   "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "Linux Mint is the first Linux distro that makes me want to switch from Windows 11",
-   "url": "https://www.howtogeek.com/linux-mint-first-linux-distro-that-makes-me-want-switch-from-windows-11/",
-   "date": "2026-12-18T17:31:15+00:00",
+   "title": "Fixing This Windows 11 Bug Can Require a Recovery Reinstall, Microsoft Says",
+   "url": "https://www.pcmag.com/news/fixing-this-windows-11-bug-can-require-a-recovery-reinstall-microsoft-says",
+   "date": "2026-12-18T18:50:29+00:00",
    "score": 2,
    "topics": [
     "windows"
    ]
   },
   {
-   "source": "Malwarebytes Labs",
+   "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "Booking.com data breach puts customers\u2019 passports and IDs at risk",
-   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
-   "date": "2026-12-18T15:02:26+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Arqorem? TP-Link's US Business Gets a New Name",
-   "url": "https://www.pcmag.com/news/arqorem-tp-links-us-business-gets-a-new-name",
-   "date": "2026-12-18T14:18:07+00:00",
-   "score": 2,
-   "topics": [
-    "home network"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-   "date": "2026-12-18T11:41:57+00:00",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "date": "2026-12-18T17:44:35+00:00",
    "score": 2,
    "topics": [
     "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "date": "2026-12-18T11:24:48+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-   "date": "2026-12-18T11:04:15+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "Tom's Guide",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "I\u2019m an \u2018Avengers: Doomsday\u2019 defender, and here are 3 reasons I think it deserves better than its 42% Rotten Tomatoes score",
-   "url": "https://www.tomsguide.com/entertainment/movies/im-an-avengers-doomsday-defender-and-here-are-3-reasons-i-think-it-deserves-better-than-its-42-percent-rotten-tomatoes-score",
-   "date": "2026-12-18T10:54:54+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "date": "2026-12-18T10:20:40+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "Tom's Guide",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Anthropic\u2019s Claude can now write your emails and run tasks by voice \u2014 targeting ChatGPT, Gemini and boring busywork",
-   "url": "https://www.tomsguide.com/ai/claude/anthropics-claude-can-now-write-your-emails-and-run-tasks-by-voice-targeting-chatgpt-gemini-and-boring-busywork",
-   "date": "2026-12-18T16:10:54+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
-   ]
-  },
-  {
-   "source": "Tom's Guide",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "ChatGPT wants $100 a month to control your Mac with Skydive \u2014 Google just made a Gemini version for free",
-   "url": "https://www.tomsguide.com/ai/google-gemini/chatgpt-wants-usd100-a-month-to-control-your-mac-with-skydive-google-just-made-it-free",
-   "date": "2026-12-18T12:07:55+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "ChatGPT Comes to Apple Watch, But Only to Talk to Dot AI Agents",
-   "url": "https://www.pcmag.com/news/chatgpt-comes-to-apple-watch-but-only-to-talk-to-dot-ai-agents",
-   "date": "2026-12-18T11:00:33+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
    ]
   }
  ],
