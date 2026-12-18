@@ -1,46 +1,67 @@
 {
- "generated": "2026-12-18T09:29:07.019083+00:00",
- "run": 26,
+ "generated": "2026-12-18T17:41:14.597136+00:00",
+ "run": 27,
  "items": [
   {
-   "source": "Tom's Guide",
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Fake Job Interview Led to 1Password Data Breach",
+   "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+   "date": "2026-12-18T14:31:09+00:00",
+   "score": 5,
+   "topics": [
+    "password manager",
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "I upgraded to a super ultrawide monitor and this free app let me use its massive 49-inch screen to the fullest",
-   "url": "https://www.tomsguide.com/computing/software/i-upgraded-to-a-super-ultrawide-monitor-and-this-free-app-let-me-use-its-massive-49-inch-screen-to-the-fullest",
-   "date": "2026-12-18T07:30:00+00:00",
-   "score": 9,
+   "title": "What's Included in Saily Ultra and Why It's Worth It",
+   "url": "https://www.pcmag.com/articles/whats-included-in-saily-ultra-and-why-its-worth-it",
+   "date": "2026-12-18T16:03:31+00:00",
+   "score": 3,
    "topics": [
-    "password manager",
-    "antivirus",
-    "home network",
-    "scams/phishing"
+    "vpn"
    ]
   },
   {
-   "source": "BleepingComputer",
-   "kind": "trend",
+   "source": "How-To Geek",
+   "kind": "competitor",
    "how": "rss",
-   "title": "1Password links November security breach to fake job interview",
-   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-   "date": "2026-12-18T08:13:51+00:00",
-   "score": 7,
-   "topics": [
-    "password manager",
-    "antivirus",
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-   "date": "2026-12-18T06:04:58+00:00",
+   "title": "KeePassXC is the free, open-source password manager I use instead of a cloud one",
+   "url": "https://www.howtogeek.com/keepassxc-is-free-open-source-password-manager-use-instead-of-cloud/",
+   "date": "2026-12-18T15:30:15+00:00",
    "score": 3,
    "topics": [
     "password manager"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft",
+   "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+   "date": "2026-12-18T14:36:17+00:00",
+   "score": 3,
+   "topics": [
+    "scams/phishing",
+    "ai tools"
+   ]
+  },
+  {
+   "source": "security.org pages",
+   "kind": "competitor",
+   "how": "sitemap: new page",
+   "title": "Vpn / Best / Colombia",
+   "url": "https://www.security.org/vpn/best/colombia/",
+   "date": "2026-12-17T21:43:51+00:00",
+   "score": 3,
+   "topics": [
+    "vpn"
    ]
   },
   {
@@ -56,96 +77,132 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "kind": "trend",
+   "source": "How-To Geek",
+   "kind": "competitor",
    "how": "rss",
-   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-   "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-   "date": "2026-12-18T09:12:30+00:00",
+   "title": "Linux Mint is the first Linux distro that makes me want to switch from Windows 11",
+   "url": "https://www.howtogeek.com/linux-mint-first-linux-distro-that-makes-me-want-switch-from-windows-11/",
+   "date": "2026-12-18T17:31:15+00:00",
    "score": 2,
    "topics": [
-    "zero-day/patch"
+    "windows"
    ]
   },
   {
-   "source": "The Hacker News",
+   "source": "Malwarebytes Labs",
    "kind": "trend",
    "how": "rss",
-   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-   "date": "2026-12-18T08:56:08+00:00",
+   "title": "Booking.com data breach puts customers\u2019 passports and IDs at risk",
+   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
+   "date": "2026-12-18T15:02:26+00:00",
    "score": 2,
    "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "date": "2026-12-18T06:00:54+00:00",
-   "score": 2,
-   "topics": [
-    "backup"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "date": "2026-12-18T05:21:43+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-   "date": "2026-12-18T05:21:26+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "date": "2026-12-18T05:18:19+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
+    "scams/phishing"
    ]
   },
   {
    "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "Hosting for the Holidays? Let Guests Join Your Wi-Fi Network With a Quick Scan",
-   "url": "https://www.pcmag.com/how-to/hosting-for-holidays-let-guests-join-your-wifi-network-with-quick-scan",
-   "date": "2026-12-18T02:11:29+00:00",
+   "title": "Arqorem? TP-Link's US Business Gets a New Name",
+   "url": "https://www.pcmag.com/news/arqorem-tp-links-us-business-gets-a-new-name",
+   "date": "2026-12-18T14:18:07+00:00",
    "score": 2,
    "topics": [
     "home network"
    ]
   },
   {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+   "date": "2026-12-18T11:41:57+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "date": "2026-12-18T11:24:48+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+   "date": "2026-12-18T11:04:15+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
    "source": "Tom's Guide",
    "kind": "competitor",
    "how": "rss",
-   "title": "OpenAI admits new GPT-6.3 Astra \u2018continues more often when it is expected to stop\u2019 \u2014 and ChatGPT can reportedly read shredded documents and guess phone PINs",
-   "url": "https://www.tomsguide.com/ai/chatgpt/openai-admits-new-gpt-6-3-astra-continues-more-often-when-it-is-expected-to-stop-and-chatgpt-can-reportedly-read-shredded-documents-and-guess-phone-pins",
-   "date": "2026-12-18T06:45:00+00:00",
+   "title": "I\u2019m an \u2018Avengers: Doomsday\u2019 defender, and here are 3 reasons I think it deserves better than its 42% Rotten Tomatoes score",
+   "url": "https://www.tomsguide.com/entertainment/movies/im-an-avengers-doomsday-defender-and-here-are-3-reasons-i-think-it-deserves-better-than-its-42-percent-rotten-tomatoes-score",
+   "date": "2026-12-18T10:54:54+00:00",
+   "score": 2,
+   "topics": [
+    "antivirus"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "date": "2026-12-18T10:20:40+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Anthropic\u2019s Claude can now write your emails and run tasks by voice \u2014 targeting ChatGPT, Gemini and boring busywork",
+   "url": "https://www.tomsguide.com/ai/claude/anthropics-claude-can-now-write-your-emails-and-run-tasks-by-voice-targeting-chatgpt-gemini-and-boring-busywork",
+   "date": "2026-12-18T16:10:54+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
+   ]
+  },
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "ChatGPT wants $100 a month to control your Mac with Skydive \u2014 Google just made a Gemini version for free",
+   "url": "https://www.tomsguide.com/ai/google-gemini/chatgpt-wants-usd100-a-month-to-control-your-mac-with-skydive-google-just-made-it-free",
+   "date": "2026-12-18T12:07:55+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "ChatGPT Comes to Apple Watch, But Only to Talk to Dot AI Agents",
+   "url": "https://www.pcmag.com/news/chatgpt-comes-to-apple-watch-but-only-to-talk-to-dot-ai-agents",
+   "date": "2026-12-18T11:00:33+00:00",
    "score": 1,
    "topics": [
     "ai tools"
