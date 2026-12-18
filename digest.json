@@ -1,42 +1,19 @@
 {
- "generated": "2026-12-17T19:43:15.085191+00:00",
- "run": 24,
+ "generated": "2026-12-18T00:30:46.725283+00:00",
+ "run": 25,
  "items": [
-  {
-   "source": "Malwarebytes Labs",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Holiday shopping? Don\u2019t let scammers spoil the fun",
-   "url": "https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun",
-   "date": "2026-12-17T13:45:00+00:00",
-   "score": 4,
-   "topics": [
-    "antivirus",
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best",
-   "url": "https://www.security.org/vpn/best/",
-   "date": "2026-12-17T19:39:26+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
   {
    "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "VPN Provider Windscribe to Move HQ Out of Canada Over Surveillance Law",
-   "url": "https://www.pcmag.com/news/vpn-provider-windscribe-to-move-hq-out-of-canada-over-surveillance-law",
-   "date": "2026-12-17T15:11:44+00:00",
-   "score": 3,
+   "title": "1Password Traces Hack to Developer Scammed by Fake Job Interview",
+   "url": "https://www.pcmag.com/news/1password-traces-hack-to-developer-scammed-by-fake-job-interview",
+   "date": "2026-12-17T22:10:27+00:00",
+   "score": 7,
    "topics": [
-    "vpn"
+    "password manager",
+    "scams/phishing",
+    "zero-day/patch"
    ]
   },
   {
@@ -52,156 +29,36 @@
    ]
   },
   {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Identity Theft / Best",
-   "url": "https://www.security.org/identity-theft/best/",
-   "date": "2026-12-17T19:42:42+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Redis suffers security breach exposing customer database backups",
-   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "date": "2026-12-17T19:24:00+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-   "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-   "date": "2026-12-17T18:35:51+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Germany sends Android device alerts to Keenadu malware victims",
-   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-   "date": "2026-12-17T17:32:37+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "PCMag",
+   "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "Coveron's Plans and Pricing Explained: Comparing Features and Coverage Across All Plans",
-   "url": "https://www.pcmag.com/articles/coverons-plans-and-pricing-explained-comparing-features-and-coverage-across",
-   "date": "2026-12-17T16:59:06+00:00",
+   "title": "Syncthing is the free, open-source app that replaced cloud sync on my PCs",
+   "url": "https://www.howtogeek.com/syncthing-is-free-open-source-app-that-replaced-cloud-sync-on-my-pcs/",
+   "date": "2026-12-17T22:00:15+00:00",
    "score": 2,
    "topics": [
-    "scams/phishing"
+    "windows"
    ]
   },
   {
    "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "date": "2026-12-17T16:38:25+00:00",
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "date": "2026-12-17T20:19:23+00:00",
    "score": 2,
    "topics": [
-    "zero-day/patch"
+    "scams/phishing"
    ]
   },
   {
-   "source": "PCMag",
+   "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "Anker Solix S5000 Review: Whole-Home Backup in a Rolling Box",
-   "url": "https://www.pcmag.com/reviews/anker-solix-s5000",
-   "date": "2026-12-17T15:44:17+00:00",
-   "score": 2,
-   "topics": [
-    "backup"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "date": "2026-12-17T15:01:11+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "TikTok fined $2 bilion in Europe over addictive design",
-   "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-   "date": "2026-12-17T13:24:48+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "date": "2026-12-17T12:57:41+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "Malwarebytes Labs",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Warning: Scammers plan a wave of fake bank calls this Christmas",
-   "url": "https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas",
-   "date": "2026-12-17T12:40:14+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Enjoy Claude, Gemini, and Grok in a Single Platform for a One-Time $28",
-   "url": "https://www.pcmag.com/deals/enjoy-claude-gemini-and-grok-in-a-single-platform-for-a-one-time-28",
-   "date": "2026-12-17T18:00:00+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy",
-   "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "date": "2026-12-17T15:29:51+00:00",
+   "title": "I let Claude audit my smart home security, and it found that one stolen laptop could unlock my entire house",
+   "url": "https://www.howtogeek.com/i-let-claude-audit-my-smart-home-security/",
+   "date": "2026-12-17T23:30:15+00:00",
    "score": 1,
    "topics": [
     "ai tools"
@@ -211,21 +68,9 @@
    "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "Adobe Photoshop, Lightroom Get AI Toggle: Here\u2019s How to Turn AI Off",
-   "url": "https://www.pcmag.com/news/adobe-photoshop-lightroom-get-ai-toggle-heres-how-to-turn-ai-off",
-   "date": "2026-12-17T12:58:06+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-   "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-   "date": "2026-12-17T11:30:39+00:00",
+   "title": "Lifetime Access to This Prompt Builder for ChatGPT, Claude, and More Is $199",
+   "url": "https://www.pcmag.com/deals/lifetime-access-to-this-prompt-builder-for-chatgpt-claude-and-more-is-199",
+   "date": "2026-12-17T20:00:00+00:00",
    "score": 1,
    "topics": [
     "ai tools"
