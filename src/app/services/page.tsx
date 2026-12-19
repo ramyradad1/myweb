@@ -6,13 +6,13 @@ import LeadForm from './LeadForm';
 export const metadata: Metadata = {
   title: 'IT Services for Small Businesses',
   description:
-    'Hands-on IT help from Ramy Radad, IT System Specialist: Microsoft 365 and Entra administration, email authentication, security checkups, Windows support and backup setup for small businesses in Saudi Arabia and the Gulf.',
+    'Hands-on IT help from the Technify Team: Microsoft 365 and Entra administration, email authentication, security checkups, Windows support and backup setup for small businesses in Saudi Arabia and the Gulf.',
   alternates: { canonical: 'https://technify.blog/services' },
 };
 
 const WHATSAPP =
   'https://wa.me/201030769960?text=' +
-  encodeURIComponent('Hi Ramy, I found the Technify services page. I need help with: ');
+  encodeURIComponent('Hi Technify, I found the Technify services page. I need help with: ');
 
 export default function ServicesPage() {
   return (
@@ -20,7 +20,7 @@ export default function ServicesPage() {
       <section className={styles.pageHeader}>
         <h1 className={styles.title}>IT services for small businesses</h1>
         <p className={styles.subtitle}>
-          Technify is run by Ramy Radad, an IT system specialist. The same hands-on work behind the guides on this site is
+          Technify is run by the Technify Team. The same hands-on work behind the guides on this site is
           available as a service for small businesses and home offices.
         </p>
         <a className={styles.cta} href={WHATSAPP} target="_blank" rel="noopener noreferrer">
@@ -88,7 +88,7 @@ export default function ServicesPage() {
           <div className={styles.contentBlock}>
             <h2 className={styles.sectionTitle}>Request a quote</h2>
             <p>
-              Fill in the form and Ramy replies with what it takes, how long, and a quote before any work
+              Fill in the form and we reply with what it takes, how long, and a quote before any work
               starts. No surprise charges. Prefer to talk first? The WhatsApp button above still works.
             </p>
             <LeadForm />
