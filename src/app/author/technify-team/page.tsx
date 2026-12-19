@@ -1,14 +1,40 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import styles from '../../legal.module.css';
+import { supabase } from '@/lib/supabase';
+
+export const revalidate = 60;
 
 export const metadata: Metadata = {
   title: 'Technify Team',
-  description: 'How the guides on Technify are made, and how to report a mistake.',
+  description: 'Guides by the Technify Team, how they are made, and how to report a mistake.',
   alternates: { canonical: 'https://technify.blog/author/technify-team' },
 };
 
-export default function AuthorPage() {
+interface TeamArticle {
+  slug: string;
+  title: string;
+  publishedAt: string | null;
+}
+
+async function getTeamArticles(): Promise<TeamArticle[]> {
+  try {
+    const { data, error } = await supabase
+      .from('articles')
+      .select('slug, title, publishedAt')
+      .eq('status', 'published')
+      .eq('author', 'Technify Team')
+      .order('publishedAt', { ascending: false });
+    if (error) throw error;
+    return (data ?? []).filter((a) => a.slug && a.title);
+  } catch (err) {
+    console.error('Failed to fetch Technify Team articles:', err);
+    return [];
+  }
+}
+
+export default async function AuthorPage() {
+  const articles = await getTeamArticles();
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ProfilePage',
@@ -35,8 +61,26 @@ export default function AuthorPage() {
           </p>
         </section>
         <section className={styles.section}>
-          <h2>Guides</h2>
-          <p><Link href="/articles">Browse all guides</Link></p>
+          <h2>Guides by the Technify Team</h2>
+          {articles.length > 0 ? (
+            <ul>
+              {articles.map((article) => (
+                <li key={article.slug}>
+                  <Link href={`/articles/${article.slug}`}>{article.title}</Link>
+                  {article.publishedAt && (
+                    <>
+                      {' '}
+                      <time dateTime={article.publishedAt}>
+                        {new Date(article.publishedAt).toISOString().slice(0, 10)}
+                      </time>
+                    </>
+                  )}
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p><Link href="/articles">Browse all guides</Link></p>
+          )}
         </section>
       </div>
     </div>
