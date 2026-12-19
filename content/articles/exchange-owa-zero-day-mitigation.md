@@ -12,14 +12,14 @@ tags:
 hero: /images/articles/exchange-owa-zero-day-mitigation-hero.jpg
 heroCredit: "Photo: Derrick Coetzee, Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg)"
 heroAlt: "Rows of black server racks in a data center aisle"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-14
 lastUpdated: 2026-12-14
 ---
 
 <!-- Alternate title: CVE-2026-145693: Exchange Mitigation Guide -->
 
-If your business runs its own Exchange servers, make sure mitigation M2 is applied on every Exchange Server SE machine today, then verify it instead of assuming. This is the short answer from Technify, by Ramy Radad, based on sources opened December 14, 2026, after Microsoft disclosed the flaw on December 6, 2026.
+If your business runs its own Exchange servers, make sure mitigation M2 is applied on every Exchange Server SE machine today, then verify it instead of assuming. This is the short answer from Technify, based on sources opened December 14, 2026, after Microsoft disclosed the flaw on December 6, 2026.
 
 Microsoft disclosed CVE-2026-145693, a flaw in Outlook on the web on on-premises Exchange Server, and said exploitation has been detected. There is a mitigation but no permanent fix, and the December 2026 Exchange security updates released on December 8 do not include one. Exchange Online is not affected. The table below sums up who is at risk.
 

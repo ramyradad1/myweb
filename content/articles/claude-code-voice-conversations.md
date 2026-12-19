@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/claude-code-voice-conversations-hero.jpg
 heroCredit: "Photo: Bardufoss Lufthavn Airport Norway UTSTILLING Avinor teknisk utstyr kommunikasjon NORSK MANUELL TELEFONAPPARAT AUTOMATTELEFON nummerskive Norwegian desk telephones rotary dial 1950s - 2022-05-13 - 2022-05-13 IMG 9538.jpg (CC BY-SA 4.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File%3ABardufoss_Lufthavn_Airport_Norway_UTSTILLING_Avinor_teknisk_utstyr_kommunikasjon_NORSK_MANUELL_TELEFONAPPARAT_AUTOMATTELEFON_nummerskive_Norwegian_desk_telephones_rotary_dial_1950s_-_2022-05-13_-_2022-05-13_IMG_9538.jpg"
 heroAlt: "Open laptop beside a coffee cup on a wooden desk"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-16
 lastUpdated: 2026-12-16
 ---
 
 <!-- Alternate title: Talk to Claude Code: Voice Mode Guide -->
 
-Anthropic added voice conversations to Claude Code, so you can press a button, talk through what to build or change, and hear the answer read back. This is the short answer from Technify, by Ramy Radad, based on sources opened December 16, 2026, covering who gets it and how to use it well.
+Anthropic added voice conversations to Claude Code, so you can press a button, talk through what to build or change, and hear the answer read back. This is the short answer from Technify, based on sources opened December 16, 2026, covering who gets it and how to use it well.
 
 Voice conversations are in beta for Pro, Max, Ultra and Team plans on desktop and web. The same December release wave added an eval builder that turns past pull requests into code-review tests, and a Broadcast mode that hides on-screen emails, IPs, billing and API keys. The table below sums up the changes.
 

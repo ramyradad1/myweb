@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/trend-micro-partner-portal-breach-hero.jpg
 heroCredit: "Photo: Data security privacy lock password (41237924492).jpg (CC BY 2.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Data_security_privacy_lock_password_(41237924492).jpg"
 heroAlt: "Close view of cables at the rear of a server rack"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-16
 lastUpdated: 2026-12-16
 ---
 
 <!-- Alternate title: NemesIIS Hits Trend Micro Partner Portal -->
 
-If you use Trend Micro's partner portal, reset your password today and enable two-step verification, because attackers stole partner names, emails, usernames and login passwords through the NemesIIS flaw. This is the short answer from Technify, by Ramy Radad, based on sources opened December 16, 2026.
+If you use Trend Micro's partner portal, reset your password today and enable two-step verification, because attackers stole partner names, emails, usernames and login passwords through the NemesIIS flaw. This is the short answer from Technify, based on sources opened December 16, 2026.
 
 Trend Micro confirmed a data breach after threat actors exploited CVE-2026-142748, the ASP.NET Framework flaw known as NemesIIS, to access a resource server located in Japan. Dozens of US government entities were also hit through the same flaw. The table below sums up the incident.
 

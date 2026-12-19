@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/akira-ransomware-disrupted-hero.jpg
 heroCredit: "Photo: Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Laptop_and_coffee_on_a_desk.jpg)"
 heroAlt: "Open laptop beside a coffee cup on a wooden desk"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-15
 lastUpdated: 2026-12-15
 ---
 
 <!-- Alternate title: Operation Dystopia Hits Akira Ransomware -->
 
-Treat the Akira disruption as breathing room, not safety: test your backups, patch internet-facing systems, and confirm multi-factor authentication on remote access this week. This is the short answer from Technify, by Ramy Radad, based on sources opened December 15, 2026, after the operation was announced on December 14, 2026.
+Treat the Akira disruption as breathing room, not safety: test your backups, patch internet-facing systems, and confirm multi-factor authentication on remote access this week. This is the short answer from Technify, based on sources opened December 15, 2026, after the operation was announced on December 14, 2026.
 
 On December 9, 2026, authorities from 12 countries seized or disrupted more than 300 servers and domains used by the Akira ransomware group, imaged over 750 more, arrested a suspected bulletproof hosting provider in Romania, and seized over $3 million in cryptocurrency. Europol, Eurojust and the US Justice Department announced the results on December 14. The table below sums up the operation.
 

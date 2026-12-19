@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/citrix-netscaler-flaws-patch-hero.jpg
 heroCredit: "Photo: 19-inch rackmount Ethernet switches and patch panels.jpg (CC BY-SA 4.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:19-inch_rackmount_Ethernet_switches_and_patch_panels.jpg"
 heroAlt: "Rear of servers and cables inside a data center rack"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-16
 lastUpdated: 2026-12-16
 ---
 
 <!-- Alternate title: NetScaler CVE-2026-141110: What to Do -->
 
-Update NetScaler ADC, Gateway and SVM to 14.1-73.64 or 13.1-64.43 this week, because Citrix patched 12 flaws led by an unauthenticated authentication bypass scored 9.4. This is the short answer from Technify, by Ramy Radad, based on sources opened December 16, 2026.
+Update NetScaler ADC, Gateway and SVM to 14.1-73.64 or 13.1-64.43 this week, because Citrix patched 12 flaws led by an unauthenticated authentication bypass scored 9.4. This is the short answer from Technify, based on sources opened December 16, 2026.
 
 The list includes CVE-2026-141110 at CVSS 9.4, three flaws at 9.3, and one at 8.8, across NetScaler versions 13.1 and 14.1. A suspected AI-agent attack exploiting a critical NetScaler flaw has been reported but is not yet confirmed. The table below sums up the action.
 

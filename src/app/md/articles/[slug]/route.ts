@@ -50,7 +50,7 @@ export async function GET(
     '',
     `# ${data.title}`,
     '',
-    `Published: ${dateStr || 'recently'} - Author: ${data.author || 'Ramy Radad, IT System Specialist'} - Category: ${data.category || 'Guides'}`,
+    `Published: ${dateStr || 'recently'} - Author: ${data.author || 'Technify Team'} - Category: ${data.category || 'Guides'}`,
     `Canonical URL: ${canonical}`,
     '',
   ].join('\n');

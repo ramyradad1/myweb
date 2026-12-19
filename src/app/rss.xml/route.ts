@@ -60,7 +60,7 @@ export async function GET() {
     '  <channel>',
     '    <title>Technify — Practical Software, IT Support &amp; Security Guides</title>',
     `    <link>${SITE_URL}</link>`,
-    '    <description>Plain-language guides on Windows, software, IT support, and online security by Ramy Radad.</description>',
+    '    <description>Plain-language guides on Windows, software, IT support, and online security by Technify Team.</description>',
     '    <language>en-us</language>',
     `    <lastBuildDate>${lastBuildDate}</lastBuildDate>`,
     `    <atom:link href="${SITE_URL}/rss.xml" rel="self" type="application/rss+xml" />`,

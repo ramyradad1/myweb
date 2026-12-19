@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/free-vpn-safety-checklist-hero.jpg
 heroCredit: "Photo: Raysonho @ Open Grid Scheduler / Grid Engine, Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:EthernetSwitch2.jpg)"
 heroAlt: "Blue, green and grey ethernet cables plugged into a network switch with status lights"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-12
 lastUpdated: 2026-12-12
 ---
 
 <!-- Alternate title: Free VPN Safety Checklist: What to Verify First -->
 
-Some free VPNs are safe, and some sell your data or rent out your connection to strangers. This is the short answer from Technify, by Ramy Radad, based on sources opened December 12, 2026: run the seven checks below before you install any free VPN.
+Some free VPNs are safe, and some sell your data or rent out your connection to strangers. This is the short answer from Technify, based on sources opened December 12, 2026: run the seven checks below before you install any free VPN.
 
 A VPN routes your traffic through the provider's servers. That hides your activity from your internet provider and the local Wi-Fi network, but the VPN company can see it instead, as the Electronic Frontier Foundation (EFF) explains. Free does not remove that trust. It only changes who pays for the servers.
 

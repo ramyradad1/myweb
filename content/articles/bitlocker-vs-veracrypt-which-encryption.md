@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/bitlocker-vs-veracrypt-which-encryption-hero.jpg
 heroCredit: "Photo: Derrick Coetzee, Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg)"
 heroAlt: "Rows of black server racks in a data center aisle"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-15
 lastUpdated: 2026-12-15
 ---
 
 <!-- Alternate title: VeraCrypt or BitLocker for Your Drive? -->
 
-On Windows, BitLocker is the easier default for most people: it is built in, tied to your TPM chip, and backs up its recovery key to your Microsoft account. Choose VeraCrypt instead for cross-platform drives, encrypted containers, hidden volumes, or full control of recovery. This is the short answer from Technify, by Ramy Radad, based on sources opened December 15, 2026.
+On Windows, BitLocker is the easier default for most people: it is built in, tied to your TPM chip, and backs up its recovery key to your Microsoft account. Choose VeraCrypt instead for cross-platform drives, encrypted containers, hidden volumes, or full control of recovery. This is the short answer from Technify, based on sources opened December 15, 2026.
 
 Both tools encrypt the drive Windows boots from and external drives, and both default to AES in XTS mode. The useful comparison is how each unlocks at boot, where its recovery key lives, and which platforms it covers. The table below sums up the differences that decide most choices.
 

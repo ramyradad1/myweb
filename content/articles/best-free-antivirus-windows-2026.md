@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/best-free-antivirus-windows-2026-hero.jpg
 heroCredit: "Photo: Ryan Riggins, Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Laptop_and_a_mug_(Unsplash).jpg)"
 heroAlt: "Silver laptop corner and a ceramic mug on a wooden desk"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-12
 lastUpdated: 2026-12-12
 ---
 
 <!-- Alternate title: Best Free Antivirus 2026: What the Lab Tests Say -->
 
-For the strongest free protection on Windows, install Avast Free or AVG Free, which blocked all 400 attacks in the latest independent lab test. This is the short answer from Technify, by Ramy Radad, based on sources opened December 12, 2026, with Bitdefender Free and Microsoft Defender as the quieter options.
+For the strongest free protection on Windows, install Avast Free or AVG Free, which blocked all 400 attacks in the latest independent lab test. This is the short answer from Technify, based on sources opened December 12, 2026, with Bitdefender Free and Microsoft Defender as the quieter options.
 
 The picks below come from AV-Comparatives, an Austrian test lab, and from each vendor's own free-product page. One warning first: two of these four scores belong to the free products themselves, one belongs to a paid suite, and the difference matters. The table marks which is which.
 

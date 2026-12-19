@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/nordvpn-vs-expressvpn-2026-hero.jpg
 heroCredit: "Photo: Derrick Coetzee, Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg)"
 heroAlt: "Server rack rear with white ethernet cables and blue status displays"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-13
 lastUpdated: 2026-12-13
 ---
 
 <!-- Alternate title: NordVPN or ExpressVPN in 2026: Prices Compared -->
 
-NordVPN is the better pick for most people in 2026, because its mid plan bundles more tools and its no-logs claim has the most recent independent check. This is the short answer from Technify, by Ramy Radad, based on sources opened December 12, 2026, and ExpressVPN wins on renewal price and device count.
+NordVPN is the better pick for most people in 2026, because its mid plan bundles more tools and its no-logs claim has the most recent independent check. This is the short answer from Technify, based on sources opened December 12, 2026, and ExpressVPN wins on renewal price and device count.
 
 Both services start at the same headline price, $2.99 a month on the longest plan, and both cover 10 devices at that level. The differences show up later: what the plan renews at, how many devices the higher tiers allow, and how fresh the privacy evidence is. The table below sums up the facts from each company's own pages, checked on December 12, 2026.
 

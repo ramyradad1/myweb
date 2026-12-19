@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/onlyoffice-workspace-flaw-upgrade-hero.jpg
 heroCredit: "Photo: Montgomery County Sheriff’s Office Swat Team during Operation Triple Beam.jpg (CC BY 2.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File%3AMontgomery_County_Sheriff%E2%80%99s_Office_Swat_Team_during_Operation_Triple_Beam.jpg"
 heroAlt: "Network equipment with cables in a data center rack"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-16
 lastUpdated: 2026-12-16
 ---
 
 <!-- Alternate title: CVE-2026-142119 ONLYOFFICE: What to Do -->
 
-Upgrade ONLYOFFICE Workspace to 12.9.0 this week and warn users they will sign in again, because CISA listed CVE-2026-142119 as exploited on December 15, 2026. This is the short answer from Technify, by Ramy Radad, based on sources opened December 16, 2026.
+Upgrade ONLYOFFICE Workspace to 12.9.0 this week and warn users they will sign in again, because CISA listed CVE-2026-142119 as exploited on December 15, 2026. This is the short answer from Technify, based on sources opened December 16, 2026.
 
 The flaw affects ONLYOFFICE Workspace 12.8 and earlier running on Mono. It carries a CVSS score of 9.8, CISA set a federal remediation date of December 18, 2026, and one exploitation report is confirmed. The table below sums up the position.
 

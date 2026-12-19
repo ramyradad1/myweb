@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/softseal-microsoft-365-spoofing-hero.jpg
 heroCredit: "Photo: Derrick Coetzee, Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:ESnet_Network_equipment_at_NERSC.jpg)"
 heroAlt: "Network equipment rack with bundled turquoise cables"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-15
 lastUpdated: 2026-12-15
 ---
 
 <!-- Alternate title: Microsoft 365 SoftSeal Flaw Explained -->
 
-Check your inbox history for brand emails from October to early December 2026 that asked you to sign in, pay, or verify, because a Microsoft 365 flaw let forgeries pass every authentication check. This is the short answer from Technify, by Ramy Radad, based on sources opened December 15, 2026, after Guardio published its research on December 14, 2026.
+Check your inbox history for brand emails from October to early December 2026 that asked you to sign in, pay, or verify, because a Microsoft 365 flaw let forgeries pass every authentication check. This is the short answer from Technify, based on sources opened December 15, 2026, after Guardio published its research on December 14, 2026.
 
 Attackers abused a Microsoft 365 flaw dubbed SoftSeal to send phishing email impersonating 101 well-known brands, including GitHub, Cisco, Accenture, Hilton, American Airlines and UBS, and the messages passed SPF, DMARC and ARC checks, landing in inboxes with no warning. Microsoft deployed an out-of-band fix on December 6, 2026. The table below sums up the campaign.
 

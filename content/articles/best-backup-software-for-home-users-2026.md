@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/best-backup-software-for-home-users-2026-hero.jpg
 heroCredit: "Photo: Derrick Coetzee, Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:UPS_Power_Management_Module,_racks_with_network_cabling_in_NERSC_data_center.jpg)"
 heroAlt: "Server racks with network cabling in a data center"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-15
 lastUpdated: 2026-12-15
 ---
 
 <!-- Alternate title: Home Backup Software: Backblaze vs IDrive -->
 
-For one computer, Backblaze at $99 a year with unlimited storage is the simplest good answer; for a household of devices, IDrive's shared storage wins; for disk imaging plus security, Acronis. This is the short answer from Technify, by Ramy Radad, based on sources opened December 15, 2026, with prices checked in December 2026.
+For one computer, Backblaze at $99 a year with unlimited storage is the simplest good answer; for a household of devices, IDrive's shared storage wins; for disk imaging plus security, Acronis. This is the short answer from Technify, based on sources opened December 15, 2026, with prices checked in December 2026.
 
 Backup software splits into two shapes: unlimited storage per computer, or a fixed pool shared across devices. Backblaze and Carbonite sell the first shape; IDrive sells the second; Acronis doubles as a security suite with imaging. The table below lines up the four on the specs that decide most purchases.
 

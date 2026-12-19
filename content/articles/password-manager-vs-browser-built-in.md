@@ -12,14 +12,14 @@ tags:
 hero: /images/articles/password-manager-vs-browser-built-in-hero.jpg
 heroCredit: "Photo: Alejandro Navarro Lopez, Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Llaves_casa.jpg)"
 heroAlt: "Two house keys on a metal ring with a round medallion"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-12
 lastUpdated: 2026-12-12
 ---
 
 <!-- Alternate title: Browser Passwords vs a Password Manager in 2026 -->
 
-A browser built-in password manager is enough if you live inside one ecosystem, such as Chrome with Android or Safari with iPhone. This is the short answer from Technify, by Ramy Radad, based on sources opened December 12, 2026, and a dedicated manager wins when you mix platforms or share logins.
+A browser built-in password manager is enough if you live inside one ecosystem, such as Chrome with Android or Safari with iPhone. This is the short answer from Technify, based on sources opened December 12, 2026, and a dedicated manager wins when you mix platforms or share logins.
 
 This is not a fringe opinion. CISA, the US cybersecurity agency, tells the public to use a password manager and names the built-in managers in web browsers as a free option. The real question is not whether built-ins are safe enough. It is whether their limits will annoy you within a year, because the day you buy a phone from the other company or need to share the family streaming login, the trade-off stops being theoretical. The table sums up the trade-off.
 

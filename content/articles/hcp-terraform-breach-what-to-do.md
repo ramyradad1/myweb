@@ -12,14 +12,14 @@ tags:
 hero: /images/articles/hcp-terraform-breach-what-to-do-hero.jpg
 heroCredit: "Photo: Derrick Coetzee, Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:ESnet_Network_equipment_at_NERSC.jpg)"
 heroAlt: "Network equipment rack with bundled turquoise cables"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-14
 lastUpdated: 2026-12-14
 ---
 
 <!-- Alternate title: HCSEC-2026-64: Terraform Teams, Start Here -->
 
-If your team uses HCP Terraform, inventory what it holds for you now, from your own code and backups, and review activity logs for HashiCorp's indicators. This is the short answer from Technify, by Ramy Radad, based on sources opened December 14, 2026, after HashiCorp confirmed customer impact on December 11, 2026.
+If your team uses HCP Terraform, inventory what it holds for you now, from your own code and backups, and review activity logs for HashiCorp's indicators. This is the short answer from Technify, based on sources opened December 14, 2026, after HashiCorp confirmed customer impact on December 11, 2026.
 
 HashiCorp suspended HCP Terraform, the hosted service formerly called Terraform Cloud, on December 9, 2026 after detecting unauthorized access inside it. On December 11 it said a small subset of customers were impacted and had been notified directly, and the service remained offline with no restoration date as of December 12. Self-managed products are not affected. The table below sums up who is affected.
 

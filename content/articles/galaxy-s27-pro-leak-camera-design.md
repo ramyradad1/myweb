@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/galaxy-s27-pro-leak-camera-design-hero.jpg
 heroCredit: "Photo: SAMSUNG Galaxy Watch, SAMSUNG Galaxy Buds+, SAMSUNG Galaxy S10 5G, SAMSUNG Galaxy S22 Ultra.jpg (CC BY-SA 4.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File%3ASAMSUNG_Galaxy_Watch%2C_SAMSUNG_Galaxy_Buds%2B%2C_SAMSUNG_Galaxy_S10_5G%2C_SAMSUNG_Galaxy_S22_Ultra.jpg"
 heroAlt: "Samsung Galaxy smartphone held in hand outdoors"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-16
 lastUpdated: 2026-12-16
 ---
 
 <!-- Alternate title: Rumor: Galaxy S27 Ultra New Camera Island -->
 
-Rumor: a Samsung FCC filing outline published December 15, 2026 suggests the Galaxy S27 Pro and Ultra switch to a new camera island design, and Samsung has confirmed none of it. This is the short answer from Technify, by Ramy Radad, based on sources opened December 16, 2026, separating rumor from confirmed fact throughout.
+Rumor: a Samsung FCC filing outline published December 15, 2026 suggests the Galaxy S27 Pro and Ultra switch to a new camera island design, and Samsung has confirmed none of it. This is the short answer from Technify, based on sources opened December 16, 2026, separating rumor from confirmed fact throughout.
 
 The filing, spotted via SammyGuru, shows an outline of the alleged Galaxy S27 Pro, internal model SM-S957U, in an RF exposure test. Rumored renders and measurements point to a full-width camera housing on the S27 Pro and S27 Ultra only, with three rear cameras each, while the standard S27 and S27 Plus reportedly keep the previous look. The table below separates status clearly.
 

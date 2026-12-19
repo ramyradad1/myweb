@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/how-to-secure-your-google-account-2026-hero.jpg
 heroCredit: "Photo: Derrick Coetzee, Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg)"
 heroAlt: "Server rack rear with white ethernet cables and blue displays"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-15
 lastUpdated: 2026-12-15
 ---
 
 <!-- Alternate title: Google Account Security: Passkeys First -->
 
-Turn on 2-Step Verification, add a passkey, save backup codes, and clean up devices and third-party access; that sequence secures most Google accounts in under an hour. This is the short answer from Technify, by Ramy Radad, based on sources opened December 15, 2026, following Google's own help pages.
+Turn on 2-Step Verification, add a passkey, save backup codes, and clean up devices and third-party access; that sequence secures most Google accounts in under an hour. This is the short answer from Technify, based on sources opened December 15, 2026, following Google's own help pages.
 
 Your Google account is the key to Gmail, Drive, Photos, YouTube and every service where you chose Sign in with Google, which makes it the single most valuable account most people own. The table below sums up the steps in the order that matters.
 

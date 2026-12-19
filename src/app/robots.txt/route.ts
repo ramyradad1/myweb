@@ -3,7 +3,7 @@ import { NextResponse } from 'next/server';
 export const dynamic = 'force-static';
 
 // robots.txt with Content Signals (contentsignals.org):
-// search=yes, ai-input=yes (AI answers may cite/link), ai-train=no - Ramy's decision, Dec 1 2026.
+// search=yes, ai-input=yes (AI answers may cite/link), ai-train=no - the site owner's decision, Dec 1 2026.
 export function GET() {
   const body = [
     'User-Agent: *',
