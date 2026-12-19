@@ -1,20 +1,7 @@
 {
- "generated": "2026-12-19T21:12:49.208232+00:00",
- "run": 32,
+ "generated": "2026-12-19T23:51:26.611330+00:00",
+ "run": 33,
  "items": [
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "I stopped using Claude on Windows 11 after trying this AI-first Linux distro",
-   "url": "https://www.howtogeek.com/i-stopped-using-claude-on-windows-11-after-trying-this-ai-first-linux-distro/",
-   "date": "2026-12-19T21:00:14+00:00",
-   "score": 3,
-   "topics": [
-    "windows",
-    "ai tools"
-   ]
-  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -28,12 +15,12 @@
    ]
   },
   {
-   "source": "PCMag",
+   "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "The Best Cheap Wi-Fi Routers for 2027",
-   "url": "https://www.pcmag.com/picks/the-best-budget-routers",
-   "date": "2026-12-19T19:00:00+00:00",
+   "title": "Can't put your ISP's router in bridge mode? This setting is the next best thing",
+   "url": "https://www.howtogeek.com/cant-put-your-isps-router-in-bridge-mode-this-setting-is-the-next-best-thing/",
+   "date": "2026-12-19T22:30:14+00:00",
    "score": 2,
    "topics": [
     "home network"
@@ -43,21 +30,9 @@
    "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "4 Linux file managers that are better than Windows 11's File Explorer",
-   "url": "https://www.howtogeek.com/linux-file-managers-that-are-better-than-windows-11s-file-explorer/",
-   "date": "2026-12-19T17:30:14+00:00",
-   "score": 2,
-   "topics": [
-    "windows"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "I fired myself as my YouTube channel's editor, and Claude got the job",
-   "url": "https://www.howtogeek.com/i-fired-myself-as-my-youtube-channels-editor-and-claude-got-the-job/",
-   "date": "2026-12-19T18:30:14+00:00",
+   "title": "Gemini 4 Neon comes free with my Google storage, but I still choose Claude to run my homelab",
+   "url": "https://www.howtogeek.com/gemini-4-neon-comes-free-with-my-google-storage-but-i-still-choose-claude-to-run-my-homelab/",
+   "date": "2026-12-19T22:00:14+00:00",
    "score": 1,
    "topics": [
     "ai tools"
