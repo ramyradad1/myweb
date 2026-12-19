@@ -79,7 +79,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.5,
     },
     {
-      url: `${baseUrl}/author/ramy-radad`,
+      url: `${baseUrl}/author/technify-team`,
       lastModified: staticLastModified,
       changeFrequency: 'monthly',
       priority: 0.5,

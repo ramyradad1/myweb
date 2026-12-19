@@ -51,6 +51,11 @@ const nextConfig: NextConfig = {
         destination: 'https://technify.blog/:path*',
         statusCode: 301,
       },
+      {
+        source: '/author/ramy-radad',
+        destination: '/author/technify-team',
+        statusCode: 301,
+      },
       // Old category URLs used the display name, including spaces and "&".
       ...legacyCategoryRedirects(),
     ];

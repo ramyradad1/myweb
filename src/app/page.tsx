@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title: 'Technify | Practical Software, IT Support and Security Guides',
   alternates: { canonical: 'https://technify.blog' },
   description:
-    'Technify is an independent tech blog with original guides on Windows, software, IT support and online security, by Ramy Radad, IT System Specialist.',
+    'Technify is an independent tech blog with original guides on Windows, software, IT support and online security, by the Technify Team.',
   openGraph: {
     title: 'Technify | Practical Tech Guides',
     description: 'Original guides on software, IT support and security.',
@@ -171,7 +171,7 @@ export default async function Home() {
           Fix it right, with <span className={styles.titleHighlight}>Technify</span>
         </h1>
         <p className={styles.mastheadSub}>
-          Plain-language guides on Windows, IT troubleshooting, cybersecurity, and practical software — tested and maintained by Ramy Radad.
+          Plain-language guides on Windows, IT troubleshooting, cybersecurity, and practical software — tested and maintained by the Technify Team.
         </p>
         <div className={styles.mastheadActions}>
           <Link href="/articles" className={styles.primaryCta}>

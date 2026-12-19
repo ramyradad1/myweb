@@ -7,7 +7,7 @@ const SMB_CTAS: Record<string, { service: string; title: string; body: string }>
   'spf-dkim-dmarc-explained-small-business-email': {
     service: 'email-auth',
     title: 'Need SPF, DKIM and DMARC set up for your business?',
-    body: 'Ramy sets up email authentication for small businesses in Saudi Arabia and the Gulf - usually remotely, with a quote before any work starts.',
+    body: 'Technify sets up email authentication for small businesses in Saudi Arabia and the Gulf - usually remotely, with a quote before any work starts.',
   },
   'small-business-cybersecurity-checklist': {
     service: 'security-checkup',
@@ -22,7 +22,7 @@ const SMB_CTAS: Record<string, { service: string; title: string; body: string }>
   'backup-3-2-1-rule-cloud-backup-guide': {
     service: 'backup',
     title: 'Want a 3-2-1 backup plan that is actually tested?',
-    body: 'Ramy sets up tested backups for small businesses, so a failed drive or ransomware does not become a lost business.',
+    body: 'Technify sets up tested backups for small businesses, so a failed drive or ransomware does not become a lost business.',
   },
   'how-to-secure-home-travel-router': {
     service: 'security-checkup',

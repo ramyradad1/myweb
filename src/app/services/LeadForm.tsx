@@ -43,7 +43,7 @@ export default function LeadForm() {
     setBusy(true);
     const res = await submitLead({ name, email, phone, service, message });
     if (res.ok) {
-      setMsg('Thanks - your request was sent. Ramy replies with what it takes, how long, and a quote before any work starts.');
+      setMsg('Thanks - your request was sent. We reply with what it takes, how long, and a quote before any work starts.');
       setName(''); setEmail(''); setPhone(''); setMessage('');
     } else if (res.status === 'rate_limited') {
       setMsg('Too many requests from your connection. Please try again later.');

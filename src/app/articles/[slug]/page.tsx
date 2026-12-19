@@ -430,9 +430,11 @@ export default async function ArticlePage({ params }: Props) {
 
               <div className={styles.metaInfo}>
                 <div className={styles.authorInfo}>
-                  <span className={styles.authorAvatar} aria-hidden="true">
-                    {getInitials(article.author)}
-                  </span>
+                  {article.author !== 'Technify Team' && (
+                    <span className={styles.authorAvatar} aria-hidden="true">
+                      {getInitials(article.author)}
+                    </span>
+                  )}
                   {isRamyRadad(article.author) ? (
                     <Link href="/author/ramy-radad" className={styles.authorLink}>
                       Ramy Radad
