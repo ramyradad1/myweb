@@ -1,6 +1,6 @@
 # Technify
 
-> Technify (https://technify.blog) is a practical technology how-to site for small teams, IT admins and home users. It publishes original, sourced guides on cybersecurity, Windows 11, cloud computing and costs, email authentication, and safe use of AI tools. The site is run by Ramy Radad, an IT system specialist. Guides are prepared with the help of AI writing tools, then checked against vendor documentation and public standards, and each guide lists its sources.
+> Technify (https://technify.blog) is a practical technology how-to site for small teams, IT admins and home users. It publishes original, sourced guides on cybersecurity, Windows 11, cloud computing and costs, email authentication, and safe use of AI tools. The site is run by the Technify Team. Guides are prepared with the help of AI writing tools, then checked against vendor documentation and public standards, and each guide lists its sources.
 
 ## Sections
 
@@ -9,7 +9,7 @@
 - Markdown for Agents: any guide URL also answers Accept: text/markdown requests with a Markdown version
 
 - [Articles index](https://technify.blog/articles): every published guide
-- [About the author](https://technify.blog/author/ramy-radad): who writes Technify
+- [About Technify](https://technify.blog/about): who writes Technify
 - [Sitemap](https://technify.blog/sitemap.xml): all public URLs
 
 ## Articles

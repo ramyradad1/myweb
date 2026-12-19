@@ -12,14 +12,14 @@ tags:
 hero: /images/articles/eve-online-data-breach-what-to-do-hero.jpg
 heroCredit: "Photo: Derrick Coetzee, Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:UPS_Power_Management_Module,_racks_with_network_cabling_in_NERSC_data_center.jpg)"
 heroAlt: "Server racks with network cabling in a data center"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-14
 lastUpdated: 2026-12-14
 ---
 
 <!-- Alternate title: EVE Online Hack: Emails and Names Exposed -->
 
-Turn on two-factor authentication for your EVE Online account and your email today, and change any password you reused elsewhere. This is the short answer from Technify, by Ramy Radad, based on sources opened December 14, 2026, after developer Fenris Creations confirmed the breach on December 11, 2026.
+Turn on two-factor authentication for your EVE Online account and your email today, and change any password you reused elsewhere. This is the short answer from Technify, based on sources opened December 14, 2026, after developer Fenris Creations confirmed the breach on December 11, 2026.
 
 Fenris Creations confirmed that a third party harvested player account information at scale, including email addresses, usernames, character names and, for some long-standing accounts, real names and dates of birth. Passwords and payment information were not affected, and the studio says it has found no evidence of account takeovers. The table below sums up what was taken.
 

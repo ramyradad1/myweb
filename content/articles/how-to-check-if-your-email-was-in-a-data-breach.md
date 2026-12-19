@@ -12,14 +12,14 @@ tags:
 hero: /images/articles/how-to-check-if-your-email-was-in-a-data-breach-hero.jpg
 heroCredit: "Photo: Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Laptop_and_coffee_on_a_desk.jpg)"
 heroAlt: "Open laptop beside a coffee cup on a wooden desk"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-14
 lastUpdated: 2026-12-14
 ---
 
 <!-- Alternate title: Was Your Email Breached? Two-Minute Check -->
 
-Type haveibeenpwned.com into your browser yourself, enter your email address, and read which breaches included it and what data each one exposed. This is the short answer from Technify, by Ramy Radad, based on sources opened December 14, 2026, using the free service run by security researcher Troy Hunt since 2013.
+Type haveibeenpwned.com into your browser yourself, enter your email address, and read which breaches included it and what data each one exposed. This is the short answer from Technify, based on sources opened December 14, 2026, using the free service run by security researcher Troy Hunt since 2013.
 
 Have I Been Pwned collects data from known breaches, loads the exposed email addresses into a searchable index, and lets anyone ask one question for free: has this address been seen in a breach? It covers more than a thousand breached websites and billions of breached accounts. The table below sums up the check and what each result means.
 

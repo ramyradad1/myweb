@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/huawei-mate-80-pro-max-rumor-specs-hero.jpg
 heroCredit: "Photo: Huawei Finger print unit A.jpg (CC0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File%3AHuawei_Finger_print_unit_A.jpg"
 heroAlt: "Smartphone held in hand outdoors in daylight"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-16
 lastUpdated: 2026-12-16
 ---
 
 <!-- Alternate title: Huawei Mate 80 RS Master Edition Rumor -->
 
-Rumor: key specifications of the Huawei Mate 80 Pro Max and Mate 80 RS Master Edition surfaced December 16, 2026 ahead of launch, tipping a Kirin 9030 chipset. This is the short answer from Technify, by Ramy Radad, based on sources opened December 16, 2026, separating rumor from confirmed fact throughout.
+Rumor: key specifications of the Huawei Mate 80 Pro Max and Mate 80 RS Master Edition surfaced December 16, 2026 ahead of launch, tipping a Kirin 9030 chipset. This is the short answer from Technify, based on sources opened December 16, 2026, separating rumor from confirmed fact throughout.
 
 Both models are tipped to come with a 6.9-inch display at 1.5K resolution, and the rear camera setup may include a 50-megapixel primary sensor and dual telephoto shooters. The Mate 80 Pro Max is expected to use a Kirin 9030 series chipset. The table below separates status clearly.
 

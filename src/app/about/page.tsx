@@ -37,8 +37,7 @@ export default function AboutPage() {
             <h2 className={styles.sectionTitle}>About the author</h2>
             <p>
               <strong>Technify Team.</strong> Technify is written and run by the Technify Team, who work in IT systems
-              and write these guides on software, IT support and security. You can reach us at{' '}
-              <a href="mailto:ramyradad10@gmail.com">ramyradad10@gmail.com</a> or through the <Link href="/contact">contact page</Link>.
+              and write these guides on software, IT support and security. You can reach us through the <Link href="/contact">contact page</Link>.
             </p>
           </div>
         </section>

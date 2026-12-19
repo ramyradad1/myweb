@@ -51,7 +51,7 @@ export default function Image() {
           Practical guides for software, IT support and security
         </div>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-          <div style={{ display: 'flex', fontSize: 28, color: '#6b645a' }}>Ramy Radad, IT System Specialist</div>
+          <div style={{ display: 'flex', fontSize: 28, color: '#6b645a' }}>Technify Team</div>
           <div style={{ display: 'flex', fontSize: 28, color: '#6b645a' }}>technify.blog</div>
         </div>
       </div>

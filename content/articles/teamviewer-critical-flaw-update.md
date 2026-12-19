@@ -12,14 +12,14 @@ tags:
 hero: /images/articles/teamviewer-critical-flaw-update-hero.jpg
 heroCredit: "Photo: Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Laptop_and_coffee_on_a_desk.jpg)"
 heroAlt: "Open laptop beside a coffee cup and notebook on a wooden desk"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-13
 lastUpdated: 2026-12-13
 ---
 
 <!-- Alternate title: CVE-2026-125690: TeamViewer Versions to Install -->
 
-Update every TeamViewer install to version 15.84.7 or the fixed build for its line, and stop the service on any device you cannot update today. This is the short answer from Technify, by Ramy Radad, based on sources opened December 13, 2026, following TeamViewer's bulletin of December 7, 2026.
+Update every TeamViewer install to version 15.84.7 or the fixed build for its line, and stop the service on any device you cannot update today. This is the short answer from Technify, based on sources opened December 13, 2026, following TeamViewer's bulletin of December 7, 2026.
 
 TeamViewer fixed a critical chain of vulnerabilities in its remote access clients that could let an attacker run code on an affected computer over the network, with no username, no password, and nobody clicking anything. The chain is tracked as CVE-2026-125690 and scored 10.0 out of 10, the highest possible severity score. TeamViewer says there is no indication it has been exploited. The table below sums up the fixed versions.
 

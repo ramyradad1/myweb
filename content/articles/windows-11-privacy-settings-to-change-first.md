@@ -12,14 +12,14 @@ tags:
 hero: /images/articles/windows-11-privacy-settings-to-change-first-hero.jpg
 heroCredit: "Photo: Derrick Coetzee, Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg)"
 heroAlt: "Server rack rear with white ethernet cables and blue displays"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-14
 lastUpdated: 2026-12-14
 ---
 
 <!-- Alternate title: Windows 11 Privacy: Five Switches to Turn Off -->
 
-Turn off optional diagnostic data, the advertising ID, and personalized offers first, then limit location, online speech recognition, and camera and microphone access. This is the short answer from Technify, by Ramy Radad, based on sources opened December 14, 2026, checked against Microsoft's own support pages.
+Turn off optional diagnostic data, the advertising ID, and personalized offers first, then limit location, online speech recognition, and camera and microphone access. This is the short answer from Technify, based on sources opened December 14, 2026, checked against Microsoft's own support pages.
 
 Your Windows 11 privacy settings decide how much information your PC sends out while you simply use it, and several of the most important switches are buried a few menus deep. Five of them are worth checking today, and nearly all sit under Settings, Privacy and security. The table below sums up each setting, what it shares, and where to switch it off.
 

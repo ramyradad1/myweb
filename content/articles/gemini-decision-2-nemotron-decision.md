@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/gemini-decision-2-nemotron-decision-hero.jpg
 heroCredit: "Photo: Extron DMP 128 - board - Microchip 24LC512-9701.jpg (CC BY-SA 4.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Extron_DMP_128_-_board_-_Microchip_24LC512-9701.jpg"
 heroAlt: "Open laptop beside a coffee cup on a wooden desk"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-16
 lastUpdated: 2026-12-16
 ---
 
 <!-- Alternate title: Decision Models Explained: Gemini and NVIDIA -->
 
-Google and NVIDIA both released decision models on December 15, 2026 that return probabilities over your options in a single pass, instead of generating text. This is the short answer from Technify, by Ramy Radad, based on sources opened December 16, 2026, covering what that means for AI agents.
+Google and NVIDIA both released decision models on December 15, 2026 that return probabilities over your options in a single pass, instead of generating text. This is the short answer from Technify, based on sources opened December 16, 2026, covering what that means for AI agents.
 
 Google introduced Gemini Decision 2 through the Decisions API in AI Studio, citing 120 to 170 millisecond latency, a 13-point gain over Decision 1 on the Artificial Analysis Decision Index, stronger 256K context and multimodal judgment, and unchanged pricing of 0.10 dollars per million input tokens with free output. NVIDIA open-sourced the 8B Nemotron 3.5 Decision the same day. The table below compares them as reported.
 

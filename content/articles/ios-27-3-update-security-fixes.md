@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/ios-27-3-update-security-fixes-hero.jpg
 heroCredit: "Photo: Apple iPhone 5c (14865204500).jpg (CC BY 2.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File%3AApple_iPhone_5c_%2814865204500%29.jpg"
 heroAlt: "Open laptop beside a coffee cup on a wooden desk"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-16
 lastUpdated: 2026-12-16
 ---
 
 <!-- Alternate title: iPhone Update December 2026: iOS 27.3 -->
 
-Install iOS 27.3 this week if your iPhone offers it, because it fixes more than 125 security flaws, including keystroke logging and root access bugs. This is the short answer from Technify, by Ramy Radad, based on sources opened December 16, 2026, after Apple released the update on December 14, 2026.
+Install iOS 27.3 this week if your iPhone offers it, because it fixes more than 125 security flaws, including keystroke logging and root access bugs. This is the short answer from Technify, based on sources opened December 16, 2026, after Apple released the update on December 14, 2026.
 
 Apple released iOS 27.3 and iPadOS 27.3 on December 14, 2026, one of its largest security updates in recent memory, with security notes dated the same day. The fixes span the kernel, FaceTime, Messages, Contacts, iCloud, Siri and WebKit. The table below sums up who gets what.
 

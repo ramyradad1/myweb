@@ -12,14 +12,14 @@ tags:
 hero: /images/articles/ledger-taproot-flaw-move-funds-hero.jpg
 heroCredit: "Photo: Derrick Coetzee, Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:ESnet_Network_equipment_at_NERSC.jpg)"
 heroAlt: "Network equipment rack with bundled turquoise cables and status lights"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-13
 lastUpdated: 2026-12-13
 ---
 
 <!-- Alternate title: Ledger Bitcoin App Flaw: Who Must Move Funds -->
 
-If you sent bitcoin from a Ledger Taproot account with a Bitcoin app older than version 2.6.0, update the app first, then move the funds today. This is the short answer from Technify, by Ramy Radad, based on sources opened December 13, 2026, following Ledger's confirmation on December 11, 2026.
+If you sent bitcoin from a Ledger Taproot account with a Bitcoin app older than version 2.6.0, update the app first, then move the funds today. This is the short answer from Technify, based on sources opened December 13, 2026, following Ledger's confirmation on December 11, 2026.
 
 Ledger says a flaw in its devices can allow an attacker to derive a private key once that key has signed enough transactions. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than 2.6.0, plus seven other device apps. Recovery phrases are not affected. The table below sums up who is at risk.
 

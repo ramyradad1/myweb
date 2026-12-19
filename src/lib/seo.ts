@@ -24,26 +24,21 @@ export function absoluteUrl(value: string | null | undefined, fallbackPath = '/o
   return `${SITE_URL}${raw.startsWith('/') ? raw : `/${raw}`}`;
 }
 
-export function isRamyRadad(author: string | null | undefined): boolean {
-  return /^ramy radad\b/i.test((author || '').trim());
-}
-
-export function personAuthor(author: string | null | undefined) {
-  const name = (author || '').trim() || 'Technify Editorial';
-  if (isRamyRadad(name)) {
+export function articleAuthor(author: string | null | undefined) {
+  const name = (author || '').trim() || 'Technify Team';
+  if (name === 'Technify Team') {
     return {
-      '@type': 'Person' as const,
-      name: 'Ramy Radad',
-      jobTitle: 'IT System Specialist',
-      url: `${SITE_URL}/author/ramy-radad`,
+      '@type': 'Organization' as const,
+      name,
+      url: `${SITE_URL}/author/technify-team`,
     };
   }
   return { '@type': 'Person' as const, name };
 }
 
 export function metadataAuthors(author: string | null | undefined): { name: string; url?: string }[] {
-  const person = personAuthor(author);
-  return [{ name: person.name, ...('url' in person && person.url ? { url: person.url } : {}) }];
+  const authorEntity = articleAuthor(author);
+  return [{ name: authorEntity.name, ...('url' in authorEntity && authorEntity.url ? { url: authorEntity.url } : {}) }];
 }
 
 function parseTimestamp(value: unknown): Date | null {

@@ -11,9 +11,8 @@ import {
   articleOgImage,
   articleTimestamps,
   isPublicArticleStatus,
-  isRamyRadad,
   metadataAuthors,
-  personAuthor,
+  articleAuthor,
   PUBLISHER_LOGO,
   SITE_URL,
 } from '@/lib/seo';
@@ -281,7 +280,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: 'article',
       publishedTime: article.isoDate,
       modifiedTime: article.modifiedIso,
-      authors: [personAuthor(article.author).name],
+      authors: [articleAuthor(article.author).name],
       tags: article.tags,
       images: [ogImage],
     },
@@ -358,7 +357,7 @@ export default async function ArticlePage({ params }: Props) {
     image: schemaImages,
     datePublished: article.isoDate,
     dateModified: article.modifiedIso,
-    author: personAuthor(article.author),
+    author: articleAuthor(article.author),
     publisher: {
       '@type': 'Organization',
       name: 'Technify',
@@ -435,13 +434,7 @@ export default async function ArticlePage({ params }: Props) {
                       {getInitials(article.author)}
                     </span>
                   )}
-                  {isRamyRadad(article.author) ? (
-                    <Link href="/author/ramy-radad" className={styles.authorLink}>
-                      Ramy Radad
-                    </Link>
-                  ) : (
-                    <span>{article.author}</span>
-                  )}
+                  <span>{article.author}</span>
                 </div>
                 <span>
                   Published <RelativeTime iso={article.isoDate} initialNow={renderNow} />

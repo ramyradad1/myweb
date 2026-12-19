@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/gta-6-pc-unofficial-port-rtx-5080-hero.jpg
 heroCredit: "Photo: 2023 MSI GeForce RTX 2080 Gaming X Trio (3).jpg (CC BY-SA 4.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_(3).jpg"
 heroAlt: "GeForce RTX graphics card with three cooling fans"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-16
 lastUpdated: 2026-12-16
 ---
 
 <!-- Alternate title: GTA VI Unofficial PC Build Beats Console 30 FPS -->
 
-An unofficial GTA 6 PC port reportedly exceeds 40 frames per second with ray tracing on an RTX 5080, above the console 30 FPS target, in benchmarks published December 15, 2026. This is the short answer from Technify, by Ramy Radad, based on sources opened December 16, 2026. Rockstar has announced no official PC edition.
+An unofficial GTA 6 PC port reportedly exceeds 40 frames per second with ray tracing on an RTX 5080, above the console 30 FPS target, in benchmarks published December 15, 2026. This is the short answer from Technify, based on sources opened December 16, 2026. Rockstar has announced no official PC edition.
 
 The build, called VODKA, was compared with another unofficial port, LarpCity, by a benchmark channel using an RTX 5080 with an Intel Core i7-14700F and 32GB of DDR4 memory. VODKA v0.7.0 reportedly delivered up to 20 percent higher frame rates than LarpCity v1.3.1. The table below sums up the reported results.
 

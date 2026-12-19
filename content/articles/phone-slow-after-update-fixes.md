@@ -11,14 +11,14 @@ tags:
 hero: /images/articles/phone-slow-after-update-fixes-hero.jpg
 heroCredit: "Photo: Dead battery (Unsplash).jpg (CC0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File%3ADead_battery_%28Unsplash%29.jpg"
 heroAlt: "Open laptop beside a coffee cup on a wooden desk"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-16
 lastUpdated: 2026-12-16
 ---
 
 <!-- Alternate title: iPhone or Android Slow After Updating? -->
 
-If your phone feels slow, warm, or drains faster right after an update, wait two days plugged in on Wi-Fi overnight before changing anything, because background indexing is usually the cause. This is the short answer from Technify, by Ramy Radad, based on sources opened December 16, 2026.
+If your phone feels slow, warm, or drains faster right after an update, wait two days plugged in on Wi-Fi overnight before changing anything, because background indexing is usually the cause. This is the short answer from Technify, based on sources opened December 16, 2026.
 
 Almost every major update brings the same complaint: apps open slower, scrolling stutters, the phone runs warm, and the battery drains faster. The pattern of the symptom points to the cause, and the table below maps it.
 

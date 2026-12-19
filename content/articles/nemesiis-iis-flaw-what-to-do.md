@@ -12,14 +12,14 @@ tags:
 hero: /images/articles/nemesiis-iis-flaw-what-to-do-hero.jpg
 heroCredit: "Photo: Derrick Coetzee, Wikimedia Commons, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg)"
 heroAlt: "Rows of black server racks in a bright data center aisle"
-author: Ramy Radad
+author: Technify Team
 date: 2026-12-13
 lastUpdated: 2026-12-13
 ---
 
 <!-- Alternate title: CVE-2026-142748: What Server Owners Must Do -->
 
-If your business runs a Windows web server, install Microsoft's December 8, 2026 .NET Framework update and the December 10 IIS update, then reboot the server today. This is the short answer from Technify, by Ramy Radad, based on sources opened December 13, 2026, because attackers are exploiting this flaw right now.
+If your business runs a Windows web server, install Microsoft's December 8, 2026 .NET Framework update and the December 10 IIS update, then reboot the server today. This is the short answer from Technify, based on sources opened December 13, 2026, because attackers are exploiting this flaw right now.
 
 The flaw is called NemesIIS and tracked as CVE-2026-142748. Microsoft released fixes on December 8, 2026, and exploitation was observed the next day. By December 12, the security firm Huntress had seen 3,247 impacted servers in about 2,945 organizations by December 10, and ransomware had been deployed in a limited number of incidents. The table below sums up what matters.
 
