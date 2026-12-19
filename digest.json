@@ -1,31 +1,7 @@
 {
- "generated": "2026-12-18T21:54:28.472033+00:00",
- "run": 28,
+ "generated": "2026-12-19T05:02:33.121032+00:00",
+ "run": 29,
  "items": [
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "date": "2026-12-18T19:54:51+00:00",
-   "score": 3,
-   "topics": [
-    "password manager"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: new page",
-   "title": "Vpn / Best / Streaming",
-   "url": "https://www.security.org/vpn/best/streaming/",
-   "date": "2026-12-18T13:54:21+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -42,24 +18,48 @@
    "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "Fixing This Windows 11 Bug Can Require a Recovery Reinstall, Microsoft Says",
-   "url": "https://www.pcmag.com/news/fixing-this-windows-11-bug-can-require-a-recovery-reinstall-microsoft-says",
-   "date": "2026-12-18T18:50:29+00:00",
+   "title": "AST SpaceMobile Tips Next-Gen Satellites To Connect Over Wi-Fi",
+   "url": "https://www.pcmag.com/news/ast-spacemobile-tips-next-gen-satellites-to-connect-over-wi-fi",
+   "date": "2026-12-18T22:44:23+00:00",
+   "score": 2,
+   "topics": [
+    "home network"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "date": "2026-12-18T22:41:27+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "How-To Geek",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Windows 11's December update keeps failing at 99%, and Microsoft's fix is surprisingly drastic",
+   "url": "https://www.howtogeek.com/microsoft-fix-for-windows-11-broken-december-security-updates/",
+   "date": "2026-12-18T22:09:15+00:00",
    "score": 2,
    "topics": [
     "windows"
    ]
   },
   {
-   "source": "The Hacker News",
-   "kind": "trend",
+   "source": "How-To Geek",
+   "kind": "competitor",
    "how": "rss",
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "date": "2026-12-18T17:44:35+00:00",
+   "title": "Microsoft has given classic Outlook another 6 years, and it should spend them fixing the new one",
+   "url": "https://www.howtogeek.com/microsoft-classic-outlook-6-years-spend-them-fixing-new-one/",
+   "date": "2026-12-18T22:00:15+00:00",
    "score": 2,
    "topics": [
-    "zero-day/patch"
+    "windows"
    ]
   }
  ],
