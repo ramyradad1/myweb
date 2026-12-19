@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import { isRamyRadad } from '@/lib/seo';
 
 export default function AuthorBox({ authorName }: { authorName: string }) {
   return (
@@ -14,11 +13,7 @@ export default function AuthorBox({ authorName }: { authorName: string }) {
       }}
     >
       <strong>
-        {isRamyRadad(authorName) ? (
-          <>By <Link href="/author/ramy-radad">Ramy Radad</Link>, IT System Specialist.</>
-        ) : (
-          <>By {authorName}.</>
-        )}
+        <>By {authorName}.</>
       </strong>{' '}
       Technify guides are based on vendor documentation and hands-on IT work, with sources linked at the end.
       If you spot a mistake, tell us on the <Link href="/contact">contact page</Link>. Read{' '}
