@@ -1,40 +1,14 @@
 {
- "generated": "2026-12-19T16:58:26.914295+00:00",
- "run": 31,
+ "generated": "2026-12-19T21:12:49.208232+00:00",
+ "run": 32,
  "items": [
   {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-   "date": "2026-12-19T12:58:06+00:00",
-   "score": 4,
-   "topics": [
-    "backup",
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "date": "2026-12-19T15:26:32+00:00",
-   "score": 3,
-   "topics": [
-    "antivirus",
-    "ai tools"
-   ]
-  },
-  {
-   "source": "PCMag",
+   "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "Snag MS Office and Windows 11 Pro for Life for Just $44 Through Tomorrow",
-   "url": "https://www.pcmag.com/deals/snag-ms-office-and-windows-11-pro-for-life-for-just-44-through-tomorrow",
-   "date": "2026-12-19T12:00:00+00:00",
+   "title": "I stopped using Claude on Windows 11 after trying this AI-first Linux distro",
+   "url": "https://www.howtogeek.com/i-stopped-using-claude-on-windows-11-after-trying-this-ai-first-linux-distro/",
+   "date": "2026-12-19T21:00:14+00:00",
    "score": 3,
    "topics": [
     "windows",
@@ -54,24 +28,36 @@
    ]
   },
   {
-   "source": "BleepingComputer",
-   "kind": "trend",
+   "source": "PCMag",
+   "kind": "competitor",
    "how": "rss",
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "date": "2026-12-19T15:17:34+00:00",
+   "title": "The Best Cheap Wi-Fi Routers for 2027",
+   "url": "https://www.pcmag.com/picks/the-best-budget-routers",
+   "date": "2026-12-19T19:00:00+00:00",
    "score": 2,
    "topics": [
-    "scams/phishing"
+    "home network"
    ]
   },
   {
    "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "Claude can now build custom widgets on Android and iPhone, and I didn\u2019t expect them to be this good",
-   "url": "https://www.howtogeek.com/claude-can-now-build-custom-widgets-on-android-and-iphone-and-i-didnt-expect-them-to-be-this-good/",
-   "date": "2026-12-19T14:00:14+00:00",
+   "title": "4 Linux file managers that are better than Windows 11's File Explorer",
+   "url": "https://www.howtogeek.com/linux-file-managers-that-are-better-than-windows-11s-file-explorer/",
+   "date": "2026-12-19T17:30:14+00:00",
+   "score": 2,
+   "topics": [
+    "windows"
+   ]
+  },
+  {
+   "source": "How-To Geek",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "I fired myself as my YouTube channel's editor, and Claude got the job",
+   "url": "https://www.howtogeek.com/i-fired-myself-as-my-youtube-channels-editor-and-claude-got-the-job/",
+   "date": "2026-12-19T18:30:14+00:00",
    "score": 1,
    "topics": [
     "ai tools"
