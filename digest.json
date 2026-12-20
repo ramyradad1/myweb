@@ -1,7 +1,20 @@
 {
- "generated": "2026-12-20T17:16:47.651068+00:00",
- "run": 36,
+ "generated": "2026-12-20T21:30:55.583235+00:00",
+ "run": 37,
  "items": [
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Norton Antivirus Plus review",
+   "url": "https://www.tomsguide.com/computing/antivirus/norton-antivirus-plus-review",
+   "date": "2026-12-20T19:13:41+00:00",
+   "score": 5,
+   "topics": [
+    "vpn",
+    "antivirus"
+   ]
+  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -18,48 +31,12 @@
    "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "I moved my router out of a cabinet, and it boosted my bedroom Wi-Fi by 93%",
-   "url": "https://www.howtogeek.com/i-moved-my-router-out-of-a-cabinet-and-it-was-the-best-free-wi-fi-upgrade-ive-made/",
-   "date": "2026-12-20T16:30:14+00:00",
-   "score": 2,
-   "topics": [
-    "home network"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "date": "2026-12-20T15:26:44+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "MS Office Professional Plus 2019 Is Only $17 for Your Windows PC Right Now",
-   "url": "https://www.pcmag.com/deals/ms-office-professional-plus-2019-is-only-17-for-your-windows-pc-right-now",
-   "date": "2026-12-20T15:00:00+00:00",
+   "title": "Open-Shell brings back the Windows 7 Start menu on Windows 11, and it's better than Microsoft's",
+   "url": "https://www.howtogeek.com/open-shell-brings-back-the-windows-7-start-menu-on-windows-11-and-its-better-than-microsofts/",
+   "date": "2026-12-20T21:00:14+00:00",
    "score": 2,
    "topics": [
     "windows"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "I\u2019ve tried ChatGPT Dots, Claude Duet, and Grok Bot, but Hermes, a free open-source agent, is what I actually use daily",
-   "url": "https://www.howtogeek.com/ive-tried-chatgpt-dots-claude-duet-and-grok-bot-but-hermes-a-free-open-source-agent-is-what-i-actually-use-daily/",
-   "date": "2026-12-20T15:30:14+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
    ]
   }
  ],
