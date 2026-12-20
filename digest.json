@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T23:51:26.611330+00:00",
- "run": 33,
+ "generated": "2026-12-20T04:53:02.568982+00:00",
+ "run": 34,
  "items": [
   {
    "source": "security.org pages",
@@ -12,30 +12,6 @@
    "score": 3,
    "topics": [
     "vpn"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Can't put your ISP's router in bridge mode? This setting is the next best thing",
-   "url": "https://www.howtogeek.com/cant-put-your-isps-router-in-bridge-mode-this-setting-is-the-next-best-thing/",
-   "date": "2026-12-19T22:30:14+00:00",
-   "score": 2,
-   "topics": [
-    "home network"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Gemini 4 Neon comes free with my Google storage, but I still choose Claude to run my homelab",
-   "url": "https://www.howtogeek.com/gemini-4-neon-comes-free-with-my-google-storage-but-i-still-choose-claude-to-run-my-homelab/",
-   "date": "2026-12-19T22:00:14+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
    ]
   }
  ],
