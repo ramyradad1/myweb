@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T12:04:40.804778+00:00",
- "run": 35,
+ "generated": "2026-12-20T17:16:47.651068+00:00",
+ "run": 36,
  "items": [
   {
    "source": "security.org pages",
@@ -15,24 +15,48 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "kind": "trend",
+   "source": "How-To Geek",
+   "kind": "competitor",
    "how": "rss",
-   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-   "date": "2026-12-20T11:00:00+00:00",
+   "title": "I moved my router out of a cabinet, and it boosted my bedroom Wi-Fi by 93%",
+   "url": "https://www.howtogeek.com/i-moved-my-router-out-of-a-cabinet-and-it-was-the-best-free-wi-fi-upgrade-ive-made/",
+   "date": "2026-12-20T16:30:14+00:00",
    "score": 2,
    "topics": [
-    "zero-day/patch"
+    "home network"
    ]
   },
   {
-   "source": "Tom's Guide",
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "date": "2026-12-20T15:26:44+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "ChatGPT is quietly tagging the links you share \u2014 here's how to stop it",
-   "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-is-quietly-tagging-the-links-you-share-heres-how-to-stop-it",
-   "date": "2026-12-20T05:30:00+00:00",
+   "title": "MS Office Professional Plus 2019 Is Only $17 for Your Windows PC Right Now",
+   "url": "https://www.pcmag.com/deals/ms-office-professional-plus-2019-is-only-17-for-your-windows-pc-right-now",
+   "date": "2026-12-20T15:00:00+00:00",
+   "score": 2,
+   "topics": [
+    "windows"
+   ]
+  },
+  {
+   "source": "How-To Geek",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "I\u2019ve tried ChatGPT Dots, Claude Duet, and Grok Bot, but Hermes, a free open-source agent, is what I actually use daily",
+   "url": "https://www.howtogeek.com/ive-tried-chatgpt-dots-claude-duet-and-grok-bot-but-hermes-a-free-open-source-agent-is-what-i-actually-use-daily/",
+   "date": "2026-12-20T15:30:14+00:00",
    "score": 1,
    "topics": [
     "ai tools"
