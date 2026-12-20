@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T04:53:02.568982+00:00",
- "run": 34,
+ "generated": "2026-12-20T12:04:40.804778+00:00",
+ "run": 35,
  "items": [
   {
    "source": "security.org pages",
@@ -12,6 +12,30 @@
    "score": 3,
    "topics": [
     "vpn"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "date": "2026-12-20T11:00:00+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "ChatGPT is quietly tagging the links you share \u2014 here's how to stop it",
+   "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-is-quietly-tagging-the-links-you-share-heres-how-to-stop-it",
+   "date": "2026-12-20T05:30:00+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
    ]
   }
  ],
