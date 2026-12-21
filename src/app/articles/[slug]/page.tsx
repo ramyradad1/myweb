@@ -155,7 +155,12 @@ async function getArticle(slug: string) {
             if (q && a && q.endsWith('?')) faq.push({ q, a });
           }
           if (faq.length === 0) {
-            const isQuestionLine = (s: string) => /^[^#\n]+\?\s*$/.test(s);
+            // A question in the body can arrive as "question?", "**question?**",
+            // "- question?" or "1. question?". Strip that wrapper before deciding
+            // whether the line is a question, so the bold-style FAQ blocks parse too.
+            const unwrapQuestion = (s: string) =>
+              s.replace(/^\s*(?:[-*+]|\d+[.)])\s+/, '').replace(/[*_`]/g, '').trim();
+            const isQuestionLine = (s: string) => /^[^#\n]+\?\s*$/.test(unwrapQuestion(s));
             const cleanQuestion = (s: string) =>
               s.replace(/^###\s+/, '').replace(/[*_`#]/g, '').replace(/\s+/g, ' ').trim();
             const parseLines = (lines: string[]) => {
