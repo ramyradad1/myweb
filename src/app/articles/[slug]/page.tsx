@@ -138,7 +138,7 @@ async function getArticle(slug: string) {
       }
 
       if (faq.length === 0 && typeof data.content === 'string') {
-        const m = data.content.match(/##\s+(?:FAQ|Frequently asked questions)[^\n]*\n([\s\S]*?)(?=\n##\s[^#]|$)/i);
+        const m = data.content.match(/##\s+(?:FAQ|Frequently asked questions|Common questions|Questions and answers|Q&A)[^\n]*\n([\s\S]*?)(?=\n##\s[^#]|$)/i);
         if (m) {
           const cleanAnswer = (s: string) =>
             s.replace(/[*_`#]/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\s+/g, ' ').trim();
@@ -385,10 +385,13 @@ export default async function ArticlePage({ params }: Props) {
     ],
   };
 
-  const faqJsonLd =
+  // The FAQ entity joins the page graph only when the article really has a FAQ
+  // section, and its text is the text that renders on the page - questions from
+  // the body, answers stripped of markup. Nothing is invented: with no FAQ in
+  // the body there is no FAQPage at all.
+  const faqEntity =
     article.faq.length > 0
       ? {
-          '@context': 'https://schema.org',
           '@type': 'FAQPage',
           mainEntity: article.faq.map((f: { q: string; a: string }) => ({
             '@type': 'Question',
@@ -398,6 +401,11 @@ export default async function ArticlePage({ params }: Props) {
         }
       : null;
 
+  const graphJsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [jsonLd, breadcrumbsJsonLd, ...(faqEntity ? [faqEntity] : [])],
+  };
+
   const renderNow = Date.now();
   const canOptimizeHero = isOptimizableImage(article.imageUrl);
 
@@ -405,11 +413,7 @@ export default async function ArticlePage({ params }: Props) {
     <>
       <ReadingProgress />
       <article className={styles.pageWrap}>
-        {faqJsonLd && (
-          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-        )}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsJsonLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graphJsonLd) }} />
 
         <div className={styles.layoutGrid}>
           <div className={styles.mainColumn}>
