@@ -138,7 +138,11 @@ async function getArticle(slug: string) {
       }
 
       if (faq.length === 0 && typeof data.content === 'string') {
-        const m = data.content.match(/##\s+(?:FAQ|Frequently asked questions|Common questions|Questions and answers|Q&A)[^\n]*\n([\s\S]*?)(?=\n##\s[^#]|$)/i);
+        // Any heading that names itself an FAQ section: "FAQ", "Q&A", "Common
+        // questions", "Questions people ask", "Frequently asked questions". The
+        // heading only opens the door; an entry still has to parse as a real
+        // question with a real answer, or nothing is emitted.
+        const m = data.content.match(/##\s+[^\n]*(?:FAQ|Q&A|questions?)[^\n]*\n([\s\S]*?)(?=\n##\s[^#]|$)/i);
         if (m) {
           const cleanAnswer = (s: string) =>
             s.replace(/[*_`#]/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\s+/g, ' ').trim();
@@ -148,7 +152,7 @@ async function getArticle(slug: string) {
             const lines = part.replace(/^###\s+/, '').split('\n');
             const q = stripQuestion(lines[0]);
             const a = cleanAnswer(lines.slice(1).join(' '));
-            if (q && a) faq.push({ q, a });
+            if (q && a && q.endsWith('?')) faq.push({ q, a });
           }
           if (faq.length === 0) {
             const isQuestionLine = (s: string) => /^[^#\n]+\?\s*$/.test(s);
