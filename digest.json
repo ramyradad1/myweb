@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-20T21:30:55.583235+00:00",
- "run": 37,
+ "generated": "2026-12-21T05:28:33.629439+00:00",
+ "run": 38,
  "items": [
   {
-   "source": "Tom's Guide",
-   "kind": "competitor",
+   "source": "BleepingComputer",
+   "kind": "trend",
    "how": "rss",
-   "title": "Norton Antivirus Plus review",
-   "url": "https://www.tomsguide.com/computing/antivirus/norton-antivirus-plus-review",
-   "date": "2026-12-20T19:13:41+00:00",
-   "score": 5,
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "date": "2026-12-21T03:53:54+00:00",
+   "score": 4,
    "topics": [
-    "vpn",
-    "antivirus"
+    "2fa/authenticator",
+    "zero-day/patch"
    ]
   },
   {
@@ -31,12 +31,12 @@
    "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "Open-Shell brings back the Windows 7 Start menu on Windows 11, and it's better than Microsoft's",
-   "url": "https://www.howtogeek.com/open-shell-brings-back-the-windows-7-start-menu-on-windows-11-and-its-better-than-microsofts/",
-   "date": "2026-12-20T21:00:14+00:00",
+   "title": "Why a $30 managed switch beats a new router for a homelab",
+   "url": "https://www.howtogeek.com/why-a-30-managed-switch-beats-a-new-router-for-a-homelab/",
+   "date": "2026-12-20T22:30:14+00:00",
    "score": 2,
    "topics": [
-    "windows"
+    "home network"
    ]
   }
  ],
