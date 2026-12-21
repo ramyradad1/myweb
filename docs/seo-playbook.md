@@ -24,6 +24,7 @@ Rule zero: Google-policy-clean growth only. No spam, bought links, link schemes,
 - Home, /articles and newest article return 200; latest deploy is Ready.
 - Sitemap lists every published URL; IndexNow key file is live.
 - Schema present: Organization + WebSite (home), Article + FAQPage + BreadcrumbList (articles).
+- FAQPage is valid markup but earns no Google rich result: Google deprecated the FAQ rich result on May 8, 2026 and it stopped appearing in Search on May 7, 2026 (Search Central changelog). Keep it, do not count it as a win, and do not spend time chasing it.
 - Cloudflare agent readiness check: run once, fix failed items (to do).
 - Microsoft Clarity (free) for behaviour data (to do, needs a sign-in).
 
