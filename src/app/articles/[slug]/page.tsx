@@ -175,6 +175,14 @@ async function getArticle(slug: string) {
               for (const raw of lines) {
                 const line = raw.trim();
                 if (!line) continue;
+                // Some FAQ blocks put the question and the answer on one line:
+                // "**Is my data used to train AI models?** That depends on ...".
+                const inline = line.match(/^\*\*([^*]+?\?)\*\*\s*(.+)$/);
+                if (inline) {
+                  flush();
+                  current = { q: inline[1], a: [inline[2]] };
+                  continue;
+                }
                 if (isQuestionLine(line)) {
                   flush();
                   current = { q: line, a: [] };
