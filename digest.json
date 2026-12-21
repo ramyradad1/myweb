@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-21T05:28:33.629439+00:00",
- "run": 38,
+ "generated": "2026-12-21T15:01:55.532294+00:00",
+ "run": 39,
  "items": [
   {
-   "source": "BleepingComputer",
+   "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-   "date": "2026-12-21T03:53:54+00:00",
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "date": "2026-12-21T11:30:25+00:00",
    "score": 4,
    "topics": [
-    "2fa/authenticator",
-    "zero-day/patch"
+    "antivirus",
+    "scams/phishing"
    ]
   },
   {
@@ -28,15 +28,195 @@
    ]
   },
   {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Backblaze Business Backup Review: Simple, Effective Solo and Team Backups",
+   "url": "https://www.pcmag.com/reviews/backblaze-business-backup",
+   "date": "2026-12-21T14:52:45+00:00",
+   "score": 2,
+   "topics": [
+    "backup"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+   "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+   "date": "2026-12-21T13:45:35+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Nestl\u00e9 data breach exposed information of 1 million accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "date": "2026-12-21T12:56:24+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
    "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "Why a $30 managed switch beats a new router for a homelab",
-   "url": "https://www.howtogeek.com/why-a-30-managed-switch-beats-a-new-router-for-a-homelab/",
-   "date": "2026-12-20T22:30:14+00:00",
+   "title": "Your ISP might be sharing your IP address with strangers, and that's why you can't host anything",
+   "url": "https://www.howtogeek.com/your-isp-might-be-sharing-your-ip-address-with-strangers-and-thats-why-you-cant-host-anything-at-home/",
+   "date": "2026-12-21T12:30:15+00:00",
    "score": 2,
    "topics": [
     "home network"
+   ]
+  },
+  {
+   "source": "Malwarebytes Labs",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Quest Diagnostics reveals scale of breach as 2.45 million patients are notified",
+   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
+   "date": "2026-12-21T11:59:00+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "European railway operator Eurostar discloses data breach",
+   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "date": "2026-12-21T11:38:02+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+   "date": "2026-12-21T10:40:10+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "date": "2026-12-21T09:50:31+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Konami Data Breach May Affect 2.2 Million Records",
+   "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+   "date": "2026-12-21T08:26:35+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "Malwarebytes Labs",
+   "kind": "trend",
+   "how": "rss",
+   "title": "A week in security (December 14 \u2013 December 20)",
+   "url": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2",
+   "date": "2026-12-21T08:01:00+00:00",
+   "score": 2,
+   "topics": [
+    "antivirus"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "This $60 Payment Covers More Than 320 AI Models, From ChatGPT to Gemini",
+   "url": "https://www.pcmag.com/deals/this-60-payment-covers-more-than-320-ai-models-from-chatgpt-to-gemini",
+   "date": "2026-12-21T14:00:00+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "date": "2026-12-21T12:21:36+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
+   ]
+  },
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "\u2018Bad guys are bypassing your safeguards easily\u2019: Anthropic makes controversial decision to block Claude from being used to pretrain new AI models",
+   "url": "https://www.tomsguide.com/ai/bad-guys-are-bypassing-your-safeguards-easily-anthropic-makes-controversial-decision-to-block-claude-from-being-used-to-pretrain-new-ai-models",
+   "date": "2026-12-21T12:14:02+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+   "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+   "date": "2026-12-21T11:17:50+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
+   ]
+  },
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Claude may have just solved a long-standing mystery about sharks \u2014 and it did so by accident",
+   "url": "https://www.tomsguide.com/ai/claude/claude-may-have-just-solved-a-long-standing-mystery-about-sharks-and-it-did-so-by-accident",
+   "date": "2026-12-21T10:00:00+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
+   ]
+  },
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "I asked Gemini to help me find a unique gift for my friend in her 40s who loves the outdoors \u2014 and it understood the assignment",
+   "url": "https://www.tomsguide.com/ai/google-gemini/i-asked-gemini-to-help-me-find-a-unique-gift-for-my-friend-in-her-40s-who-loves-the-outdoors-and-it-understood-the-assignment",
+   "date": "2026-12-21T07:15:00+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
    ]
   }
  ],
