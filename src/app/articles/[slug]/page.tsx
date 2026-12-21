@@ -142,9 +142,11 @@ async function getArticle(slug: string) {
         if (m) {
           const cleanAnswer = (s: string) =>
             s.replace(/[*_`#]/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\s+/g, ' ').trim();
+          const stripQuestion = (s: string) =>
+            s.replace(/^###\s+/, '').replace(/[*_`#]/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\s+/g, ' ').trim();
           for (const part of m[1].split(/\n###\s+/).slice(m[1].trim().startsWith('###') ? 0 : 1)) {
             const lines = part.replace(/^###\s+/, '').split('\n');
-            const q = lines[0].trim();
+            const q = stripQuestion(lines[0]);
             const a = cleanAnswer(lines.slice(1).join(' '));
             if (q && a) faq.push({ q, a });
           }
