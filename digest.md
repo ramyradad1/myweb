@@ -1,43 +1,54 @@
 # Technify monitor digest
 
-Run 42 at 2026-12-22 16:42 UTC. 19 matching items.
+Run 43 at 2026-12-22 23:00 UTC. 31 matching items.
 
 ## Trend articles (last 72 hours)
 
-- [1 Million Email Addresses Exposed in Nestle Data Breach](https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/) | SecurityWeek | 2026-12-22 | windows, scams/phishing | score 4 | rss
-- [Hackers Accessed Data of 26.5 Million Yazio Users](https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/) | SecurityWeek | 2026-12-22 | scams/phishing | score 2 | rss
-- [Vercel removes 9,100 malicious AI skills stealing Windows credentials](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/) | BleepingComputer | 2026-12-22 | antivirus | score 2 | rss
-- [Coinbase customers’ stolen ID details could fuel identity fraud](https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud) | Malwarebytes Labs | 2026-12-22 | scams/phishing | score 2 | rss
-- [Yazio breach exposes deeply personal data of millions of users](https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users) | Malwarebytes Labs | 2026-12-22 | scams/phishing | score 2 | rss
-- [US Charges Two Suspected ShinyHunters Hackers Held in France](https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/) | SecurityWeek | 2026-12-22 | scams/phishing | score 2 | rss
-- [Apple patches MobileBackup zero-day flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/) | BleepingComputer | 2026-12-22 | zero-day/patch | score 2 | rss
-- [US charges ShinyHunters members with operating BreachForums hacker forum](https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/) | BleepingComputer | 2026-12-22 | scams/phishing | score 2 | rss
-- [OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html) | The Hacker News | 2026-12-22 | home network | score 2 | rss
-- [Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/) | SecurityWeek | 2026-12-22 | zero-day/patch | score 2 | rss
-- [Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities](https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html) | The Hacker News | 2026-12-22 | ai tools | score 1 | rss
+- [New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html) | The Hacker News | 2026-12-22 | windows, 2fa/authenticator, scams/phishing | score 6 | rss
+- [There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report](https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/) | Wired Security | 2026-12-22 | antivirus, ai tools | score 3 | rss
+- [Insurance giant Sompo warns of breach exposing 27.6 million records](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/) | BleepingComputer | 2026-12-22 | scams/phishing | score 2 | rss
+- [Hackers breach Microsoft Cloud Partner environments at Dicker Data](https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/) | BleepingComputer | 2026-12-22 | scams/phishing | score 2 | rss
+- [Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html) | The Hacker News | 2026-12-22 | scams/phishing | score 2 | rss
 
 ## Competitor articles and page updates
 
-- [Score 3 Years of Surfshark VPN for Unlimited Devices for Just $67](https://www.pcmag.com/deals/score-3-years-of-surfshark-vpn-for-unlimited-devices-for-just-67) | PCMag | 2026-12-22 | vpn | score 3 | rss
+- [Vpn / Bitdefender Vpn Vs Nordvpn](https://www.security.org/vpn/bitdefender-vpn-vs-nordvpn/) | security.org pages | 2026-12-21 | vpn, antivirus | score 5 | sitemap: new page
+- [What is a VPN, and why would I need one?](https://www.howtogeek.com/133680/htg-explains-what-is-a-vpn/) | How-To Geek | 2026-12-22 | vpn | score 3 | rss
+- [Vpn / Anonymity](https://www.security.org/vpn/anonymity/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / Compare](https://www.security.org/vpn/compare/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / Encryption](https://www.security.org/vpn/encryption/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / App](https://www.security.org/vpn/app/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / Kill Switch](https://www.security.org/vpn/kill-switch/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / Change Mac Location](https://www.security.org/vpn/change-mac-location/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / Change Youtube Tv Location](https://www.security.org/vpn/change-youtube-tv-location/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / Tunnelbear Vs Nordvpn](https://www.security.org/vpn/tunnelbear-vs-nordvpn/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / Protonvpn Vs Nordvpn](https://www.security.org/vpn/protonvpn-vs-nordvpn/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / Find Computer Ip Address](https://www.security.org/vpn/find-computer-ip-address/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / Find Printer Ip Address](https://www.security.org/vpn/find-printer-ip-address/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / Webrtc Leak](https://www.security.org/vpn/webrtc-leak/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / Surfshark Vs Ivacy](https://www.security.org/vpn/surfshark-vs-ivacy/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / Nordvpn Vs Norton Vpn](https://www.security.org/vpn/nordvpn-vs-norton-vpn/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / Private Internet Access Vs Surfshark](https://www.security.org/vpn/private-internet-access-vs-surfshark/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / Vpn Vs Incognito](https://www.security.org/vpn/vpn-vs-incognito/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / Vpnsecure / Review](https://www.security.org/vpn/vpnsecure/review/) | security.org pages | 2026-12-22 | vpn | score 3 | sitemap: page updated
+- [Vpn / Torguard](https://www.security.org/vpn/torguard/) | security.org pages | 2026-12-21 | vpn | score 3 | sitemap: new page
+- [Vpn / Purevpn Vs Nordvpn](https://www.security.org/vpn/purevpn-vs-nordvpn/) | security.org pages | 2026-12-21 | vpn | score 3 | sitemap: new page
+- [Vpn / Vyprvpn Vs Nordvpn](https://www.security.org/vpn/vyprvpn-vs-nordvpn/) | security.org pages | 2026-12-21 | vpn | score 3 | sitemap: new page
 - [Vpn / Ddos](https://www.security.org/vpn/ddos/) | security.org pages | 2022-04-22 | vpn | score 3 | sitemap: page updated
-- [Microsoft Fixed Everything I've Complained About for Years: My 10 Favorite Windows 11 Changes](https://www.pcmag.com/opinions/microsoft-fixed-everything-ive-complained-about-for-years-my-10-favorite) | PCMag | 2026-12-22 | windows | score 2 | rss
-- [The Best Cloud Backup Services for Business in 2027](https://www.pcmag.com/picks/the-best-cloud-backup-services-for-business) | PCMag | 2026-12-22 | backup | score 2 | rss
-- [The Best Business Cloud Storage and File-Sharing Providers for 2027](https://www.pcmag.com/picks/the-best-business-cloud-storage-and-file-sharing-providers) | PCMag | 2026-12-22 | backup | score 2 | rss
-- [Update Your iPhone Now: iOS 27.3.1 Patches 3 Big Flaws](https://www.pcmag.com/news/update-your-iphone-now-ios-2731-patches-3-big-flaws) | PCMag | 2026-12-22 | zero-day/patch | score 2 | rss
-- [Coinbase Customer Data Exposed in Breach at ID Verification Provider](https://www.pcmag.com/news/coinbase-customer-data-exposed-in-breach-at-id-verification-provider) | PCMag | 2026-12-22 | scams/phishing | score 2 | rss
-- [I gave Claude years of my Todoist history, and it showed me which tasks I never actually do](https://www.howtogeek.com/i-gave-claude-years-of-my-todoist-history-and-it-showed-me-which-tasks-i-never-actually-do/) | How-To Geek | 2026-12-22 | ai tools | score 1 | rss
+- [5 Wi-Fi mistakes to avoid when setting up a new smart TV](https://www.howtogeek.com/wi-fi-mistakes-to-avoid-when-setting-up-a-new-smart-tv/) | How-To Geek | 2026-12-22 | home network | score 2 | rss
+- [Onyx Boox Palma 3 Review: A Pocketable Ereader With Android Smarts](https://www.pcmag.com/reviews/onyx-boox-palma-3) | PCMag | 2026-12-22 | home network | score 2 | rss
 
 ## Source status
 
-- BleepingComputer: ok, 15 entries read, 3 matched
+- BleepingComputer: ok, 15 entries read, 2 matched
 - The Hacker News: ok, 50 entries read, 2 matched
 - Krebs on Security: ok, 10 entries read, 0 matched
-- SecurityWeek: ok, 10 entries read, 4 matched
-- Malwarebytes Labs: ok, 20 entries read, 2 matched
-- Wired Security: ok, 20 entries read, 0 matched
-- How-To Geek: ok, 10 entries read, 1 matched
+- SecurityWeek: ok, 10 entries read, 0 matched
+- Malwarebytes Labs: ok, 20 entries read, 0 matched
+- Wired Security: ok, 20 entries read, 1 matched
+- How-To Geek: ok, 10 entries read, 3 matched
 - Comparitech: ok, 10 entries read, 0 matched
-- PCMag: ok, 100 entries read, 6 matched
+- PCMag: ok, 100 entries read, 1 matched
 - Tom's Guide: ok, 50 entries read, 0 matched
-- security.org pages: ok, 994 entries read, 1 matched
+- security.org pages: ok, 994 entries read, 22 matched
 - security.org resources: ok, 59 entries read, 0 matched
