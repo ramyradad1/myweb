@@ -1,63 +1,27 @@
 {
- "generated": "2026-12-22T06:39:02.263043+00:00",
- "run": 41,
+ "generated": "2026-12-22T16:42:09.878205+00:00",
+ "run": 42,
  "items": [
   {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: new page",
-   "title": "Vpn / Bitdefender / Review",
-   "url": "https://www.security.org/vpn/bitdefender/review/",
-   "date": "2026-12-21T22:29:42+00:00",
-   "score": 5,
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+   "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+   "date": "2026-12-22T12:26:58+00:00",
+   "score": 4,
    "topics": [
-    "vpn",
-    "antivirus"
+    "windows",
+    "scams/phishing"
    ]
   },
   {
-   "source": "security.org pages",
+   "source": "PCMag",
    "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Cyberghost Vs Nordvpn",
-   "url": "https://www.security.org/vpn/cyberghost-vs-nordvpn/",
-   "date": "2026-12-21T22:35:56+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: new page",
-   "title": "Vpn / Static Ip Address",
-   "url": "https://www.security.org/vpn/static-ip-address/",
-   "date": "2026-12-21T22:32:59+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: new page",
-   "title": "Vpn / Surfshark Vs Protonvpn",
-   "url": "https://www.security.org/vpn/surfshark-vs-protonvpn/",
-   "date": "2026-12-21T22:30:24+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: new page",
-   "title": "Vpn / Tunnelbear Vs Expressvpn",
-   "url": "https://www.security.org/vpn/tunnelbear-vs-expressvpn/",
-   "date": "2026-12-21T22:29:07+00:00",
+   "how": "rss",
+   "title": "Score 3 Years of Surfshark VPN for Unlimited Devices for Just $67",
+   "url": "https://www.pcmag.com/deals/score-3-years-of-surfshark-vpn-for-unlimited-devices-for-just-67",
+   "date": "2026-12-22T14:00:00+00:00",
    "score": 3,
    "topics": [
     "vpn"
@@ -76,60 +40,192 @@
    ]
   },
   {
-   "source": "The Hacker News",
+   "source": "SecurityWeek",
    "kind": "trend",
    "how": "rss",
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "date": "2026-12-22T02:39:40+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "date": "2026-12-22T02:28:11+00:00",
-   "score": 2,
-   "topics": [
-    "windows"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Windows 11 rebuilt Search without the web, and it's faster and lighter",
-   "url": "https://www.howtogeek.com/windows-11-rebuilt-search-without-the-web-and-its-faster-and-lighter/",
-   "date": "2026-12-22T00:00:15+00:00",
-   "score": 2,
-   "topics": [
-    "windows"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "date": "2026-12-21T23:00:16+00:00",
+   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+   "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+   "date": "2026-12-22T16:33:51+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
    ]
   },
   {
-   "source": "Tom's Guide",
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "date": "2026-12-22T16:32:08+00:00",
+   "score": 2,
+   "topics": [
+    "antivirus"
+   ]
+  },
+  {
+   "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "OpenAI's Skydive lets ChatGPT control your Windows PC \u2014 here's why I'm not ready to trust it",
-   "url": "https://www.tomsguide.com/ai/chatgpt/openais-skydive-lets-chatgpt-control-your-windows-pc-heres-why-im-not-ready-to-trust-it",
-   "date": "2026-12-22T06:15:00+00:00",
+   "title": "Microsoft Fixed Everything I've Complained About for Years: My 10 Favorite Windows 11 Changes",
+   "url": "https://www.pcmag.com/opinions/microsoft-fixed-everything-ive-complained-about-for-years-my-10-favorite",
+   "date": "2026-12-22T15:00:00+00:00",
+   "score": 2,
+   "topics": [
+    "windows"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "The Best Cloud Backup Services for Business in 2027",
+   "url": "https://www.pcmag.com/picks/the-best-cloud-backup-services-for-business",
+   "date": "2026-12-22T14:36:36+00:00",
+   "score": 2,
+   "topics": [
+    "backup"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "The Best Business Cloud Storage and File-Sharing Providers for 2027",
+   "url": "https://www.pcmag.com/picks/the-best-business-cloud-storage-and-file-sharing-providers",
+   "date": "2026-12-22T14:20:42+00:00",
+   "score": 2,
+   "topics": [
+    "backup"
+   ]
+  },
+  {
+   "source": "Malwarebytes Labs",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Coinbase customers\u2019 stolen ID details could fuel identity fraud",
+   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
+   "date": "2026-12-22T13:57:23+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "Malwarebytes Labs",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Yazio breach exposes deeply personal data of millions of users",
+   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
+   "date": "2026-12-22T13:24:18+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+   "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+   "date": "2026-12-22T11:52:33+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Update Your iPhone Now: iOS 27.3.1 Patches 3 Big Flaws",
+   "url": "https://www.pcmag.com/news/update-your-iphone-now-ios-2731-patches-3-big-flaws",
+   "date": "2026-12-22T11:03:47+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "date": "2026-12-22T10:05:05+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Coinbase Customer Data Exposed in Breach at ID Verification Provider",
+   "url": "https://www.pcmag.com/news/coinbase-customer-data-exposed-in-breach-at-id-verification-provider",
+   "date": "2026-12-22T09:27:39+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "date": "2026-12-22T09:01:11+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "date": "2026-12-22T08:51:20+00:00",
+   "score": 2,
+   "topics": [
+    "home network"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "date": "2026-12-22T07:06:58+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "How-To Geek",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "I gave Claude years of my Todoist history, and it showed me which tasks I never actually do",
+   "url": "https://www.howtogeek.com/i-gave-claude-years-of-my-todoist-history-and-it-showed-me-which-tasks-i-never-actually-do/",
+   "date": "2026-12-22T15:30:16+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "date": "2026-12-22T12:01:04+00:00",
    "score": 1,
    "topics": [
     "ai tools"
