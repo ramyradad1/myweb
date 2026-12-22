@@ -1,41 +1,14 @@
 {
- "generated": "2026-12-21T22:35:33.597214+00:00",
- "run": 40,
+ "generated": "2026-12-22T06:39:02.263043+00:00",
+ "run": 41,
  "items": [
   {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "LastPass warns of new phishing attacks targeting master passwords",
-   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-   "date": "2026-12-21T16:01:21+00:00",
-   "score": 7,
-   "topics": [
-    "password manager",
-    "2fa/authenticator",
-    "scams/phishing"
-   ]
-  },
-  {
    "source": "security.org pages",
    "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Password Manager / Expressvpn Keys",
-   "url": "https://www.security.org/password-manager/expressvpn-keys/",
-   "date": "2026-12-21T18:54:41+00:00",
-   "score": 6,
-   "topics": [
-    "password manager",
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Malwarebytes / Review",
-   "url": "https://www.security.org/vpn/malwarebytes/review/",
-   "date": "2026-12-21T22:25:31+00:00",
+   "how": "sitemap: new page",
+   "title": "Vpn / Bitdefender / Review",
+   "url": "https://www.security.org/vpn/bitdefender/review/",
+   "date": "2026-12-21T22:29:42+00:00",
    "score": 5,
    "topics": [
     "vpn",
@@ -46,889 +19,9 @@
    "source": "security.org pages",
    "kind": "competitor",
    "how": "sitemap: page updated",
-   "title": "Vpn / Bitdefender",
-   "url": "https://www.security.org/vpn/bitdefender/",
-   "date": "2026-12-21T18:41:10+00:00",
-   "score": 5,
-   "topics": [
-    "vpn",
-    "antivirus"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "date": "2026-12-21T15:10:41+00:00",
-   "score": 4,
-   "topics": [
-    "windows",
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "A Bitdefender Exec's 6 Tips for a Safer Home Setup",
-   "url": "https://www.pcmag.com/articles/a-bitdefender-execs-6-tips-for-a-safer-home-setup",
-   "date": "2026-12-21T15:02:13+00:00",
-   "score": 4,
-   "topics": [
-    "antivirus",
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Bitdefender: What Most People Get Wrong About AI Voice Scams",
-   "url": "https://www.pcmag.com/articles/bitdefender-what-most-people-get-wrong-about-ai-voice-scams",
-   "date": "2026-12-21T15:01:50+00:00",
-   "score": 4,
-   "topics": [
-    "antivirus",
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Kaspersky / Review",
-   "url": "https://www.security.org/vpn/kaspersky/review/",
-   "date": "2026-12-21T22:28:29+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Kodi",
-   "url": "https://www.security.org/vpn/kodi/",
-   "date": "2026-12-21T22:27:29+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / How To Unblock Websites",
-   "url": "https://www.security.org/vpn/how-to-unblock-websites/",
-   "date": "2026-12-21T22:26:12+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Split Tunneling",
-   "url": "https://www.security.org/vpn/split-tunneling/",
-   "date": "2026-12-21T22:24:56+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Setup",
-   "url": "https://www.security.org/vpn/setup/",
-   "date": "2026-12-21T22:24:30+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Netflix",
-   "url": "https://www.security.org/vpn/netflix/",
-   "date": "2026-12-21T22:24:03+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Torrenting",
-   "url": "https://www.security.org/vpn/torrenting/",
-   "date": "2026-12-21T22:23:26+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Ivacy / Review",
-   "url": "https://www.security.org/vpn/ivacy/review/",
-   "date": "2026-12-21T22:22:24+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Mcafee / Review",
-   "url": "https://www.security.org/vpn/mcafee/review/",
-   "date": "2026-12-21T22:21:47+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Hidester",
-   "url": "https://www.security.org/vpn/hidester/",
-   "date": "2026-12-21T22:21:13+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Ufo",
-   "url": "https://www.security.org/vpn/ufo/",
-   "date": "2026-12-21T22:20:28+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Get Uk Ip Address",
-   "url": "https://www.security.org/vpn/get-uk-ip-address/",
-   "date": "2026-12-21T22:19:46+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Internet Censorship",
-   "url": "https://www.security.org/vpn/internet-censorship/",
-   "date": "2026-12-21T22:17:50+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Change Facebook Marketplace Location",
-   "url": "https://www.security.org/vpn/change-facebook-marketplace-location/",
-   "date": "2026-12-21T22:16:54+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Change Snapchat Location",
-   "url": "https://www.security.org/vpn/change-snapchat-location/",
-   "date": "2026-12-21T22:16:08+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Fastvpn",
-   "url": "https://www.security.org/vpn/fastvpn/",
-   "date": "2026-12-21T22:15:21+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Get Us Ip Address",
-   "url": "https://www.security.org/vpn/get-us-ip-address/",
-   "date": "2026-12-21T22:14:39+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Avg Vs Surfshark",
-   "url": "https://www.security.org/vpn/avg-vs-surfshark/",
-   "date": "2026-12-21T22:14:00+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Vpn Unlimited",
-   "url": "https://www.security.org/vpn/vpn-unlimited/",
-   "date": "2026-12-21T22:12:52+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Surfshark Vs Mozilla",
-   "url": "https://www.security.org/vpn/surfshark-vs-mozilla/",
-   "date": "2026-12-21T22:12:03+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Fix Common Issues",
-   "url": "https://www.security.org/vpn/fix-common-issues/",
-   "date": "2026-12-21T22:11:24+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Secureline / Review",
-   "url": "https://www.security.org/vpn/secureline/review/",
-   "date": "2026-12-21T19:12:21+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Avg / Review",
-   "url": "https://www.security.org/vpn/avg/review/",
-   "date": "2026-12-21T19:11:26+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Protocols",
-   "url": "https://www.security.org/vpn/protocols/",
-   "date": "2026-12-21T19:10:52+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Ddos",
-   "url": "https://www.security.org/vpn/ddos/",
-   "date": "2026-12-21T19:10:12+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Cancel Subscription",
-   "url": "https://www.security.org/vpn/cancel-subscription/",
-   "date": "2026-12-21T19:09:27+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Change Hinge Location",
-   "url": "https://www.security.org/vpn/change-hinge-location/",
-   "date": "2026-12-21T19:08:35+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Tuxlervpn",
-   "url": "https://www.security.org/vpn/tuxlervpn/",
-   "date": "2026-12-21T19:07:49+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Change Crunchyroll Location",
-   "url": "https://www.security.org/vpn/change-crunchyroll-location/",
-   "date": "2026-12-21T19:07:04+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Change Facebook Dating Location",
-   "url": "https://www.security.org/vpn/change-facebook-dating-location/",
-   "date": "2026-12-21T19:06:19+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Windscribe Vs Surfshark",
-   "url": "https://www.security.org/vpn/windscribe-vs-surfshark/",
-   "date": "2026-12-21T19:05:03+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Change Pokemon Go Location",
-   "url": "https://www.security.org/vpn/change-pokemon-go-location/",
-   "date": "2026-12-21T19:04:17+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Cyberghost Vs Expressvpn",
-   "url": "https://www.security.org/vpn/cyberghost-vs-expressvpn/",
-   "date": "2026-12-21T19:03:44+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Privado",
-   "url": "https://www.security.org/vpn/privado/",
-   "date": "2026-12-21T19:03:06+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Ultravpn",
-   "url": "https://www.security.org/vpn/ultravpn/",
-   "date": "2026-12-21T19:02:11+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Expressvpn Vs Protonvpn",
-   "url": "https://www.security.org/vpn/expressvpn-vs-protonvpn/",
-   "date": "2026-12-21T19:01:24+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Hotspot Shield / Review",
-   "url": "https://www.security.org/vpn/hotspot-shield/review/",
-   "date": "2026-12-21T18:57:49+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Expressvpn",
-   "url": "https://www.security.org/vpn/expressvpn/",
-   "date": "2026-12-21T18:56:57+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Avira Phantom",
-   "url": "https://www.security.org/vpn/avira-phantom/",
-   "date": "2026-12-21T18:55:12+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Ipvanish / Alternatives",
-   "url": "https://www.security.org/vpn/ipvanish/alternatives/",
-   "date": "2026-12-21T18:53:59+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Surfshark / Alternatives",
-   "url": "https://www.security.org/vpn/surfshark/alternatives/",
-   "date": "2026-12-21T18:53:31+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Expressvpn / Alternatives",
-   "url": "https://www.security.org/vpn/expressvpn/alternatives/",
-   "date": "2026-12-21T18:52:55+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Test / Dns Leak",
-   "url": "https://www.security.org/vpn/test/dns-leak/",
-   "date": "2026-12-21T18:52:14+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Cyberghost",
-   "url": "https://www.security.org/vpn/cyberghost/",
-   "date": "2026-12-21T18:51:37+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Speedify Vpn",
-   "url": "https://www.security.org/vpn/speedify-vpn/",
-   "date": "2026-12-21T18:50:37+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Itop Vpn",
-   "url": "https://www.security.org/vpn/itop-vpn/",
-   "date": "2026-12-21T18:49:55+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Install Roku",
-   "url": "https://www.security.org/vpn/install-roku/",
-   "date": "2026-12-21T18:48:17+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Playstation",
-   "url": "https://www.security.org/vpn/playstation/",
-   "date": "2026-12-21T18:47:23+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Vpn Gate",
-   "url": "https://www.security.org/vpn/vpn-gate/",
-   "date": "2026-12-21T18:45:46+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Radminvpn",
-   "url": "https://www.security.org/vpn/radminvpn/",
-   "date": "2026-12-21T18:45:09+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Trust Zone",
-   "url": "https://www.security.org/vpn/trust-zone/",
-   "date": "2026-12-21T18:44:38+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Tunnelbear / Review",
-   "url": "https://www.security.org/vpn/tunnelbear/review/",
-   "date": "2026-12-21T18:44:10+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Static Vs Dynamic Ip Address",
-   "url": "https://www.security.org/vpn/static-vs-dynamic-ip-address/",
-   "date": "2026-12-21T18:43:11+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Private Browsers",
-   "url": "https://www.security.org/vpn/private-browsers/",
-   "date": "2026-12-21T18:42:41+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Surfshark Vs Nordvpn",
-   "url": "https://www.security.org/vpn/surfshark-vs-nordvpn/",
-   "date": "2026-12-21T18:42:06+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Cost",
-   "url": "https://www.security.org/vpn/cost/",
-   "date": "2026-12-21T18:40:06+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Nordlayer",
-   "url": "https://www.security.org/vpn/nordlayer/",
-   "date": "2026-12-21T18:39:24+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Proxy Vs Vpn",
-   "url": "https://www.security.org/vpn/proxy-vs-vpn/",
-   "date": "2026-12-21T18:38:38+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Surfshark Vs Hotspot Shield",
-   "url": "https://www.security.org/vpn/surfshark-vs-hotspot-shield/",
-   "date": "2026-12-21T18:37:43+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Best / Windows / Free",
-   "url": "https://www.security.org/vpn/best/windows/free/",
-   "date": "2026-12-21T18:36:58+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Chromebook",
-   "url": "https://www.security.org/vpn/best/chromebook/",
-   "date": "2026-12-21T18:35:56+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Hulu",
-   "url": "https://www.security.org/vpn/best/hulu/",
-   "date": "2026-12-21T18:34:58+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Firefox",
-   "url": "https://www.security.org/vpn/best/firefox/",
-   "date": "2026-12-21T18:33:55+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Brave",
-   "url": "https://www.security.org/vpn/best/brave/",
-   "date": "2026-12-21T18:27:50+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Safari",
-   "url": "https://www.security.org/vpn/best/safari/",
-   "date": "2026-12-21T18:26:08+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Desktop",
-   "url": "https://www.security.org/vpn/best/desktop/",
-   "date": "2026-12-21T18:25:01+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Best / Iphone / Free",
-   "url": "https://www.security.org/vpn/best/iphone/free/",
-   "date": "2026-12-21T18:23:35+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Ubuntu",
-   "url": "https://www.security.org/vpn/best/ubuntu/",
-   "date": "2026-12-21T18:22:41+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Mac",
-   "url": "https://www.security.org/vpn/best/mac/",
-   "date": "2026-12-21T18:20:10+00:00",
-   "score": 3,
-   "topics": [
-    "vpn"
-   ]
-  },
-  {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: page updated",
-   "title": "Vpn / Best / Proxy",
-   "url": "https://www.security.org/vpn/best/proxy/",
-   "date": "2026-12-21T18:18:47+00:00",
+   "title": "Vpn / Cyberghost Vs Nordvpn",
+   "url": "https://www.security.org/vpn/cyberghost-vs-nordvpn/",
+   "date": "2026-12-21T22:35:56+00:00",
    "score": 3,
    "topics": [
     "vpn"
@@ -938,9 +31,9 @@
    "source": "security.org pages",
    "kind": "competitor",
    "how": "sitemap: new page",
-   "title": "Vpn / Kaspersky Vs Nordvpn",
-   "url": "https://www.security.org/vpn/kaspersky-vs-nordvpn/",
-   "date": "2026-12-18T19:34:21+00:00",
+   "title": "Vpn / Static Ip Address",
+   "url": "https://www.security.org/vpn/static-ip-address/",
+   "date": "2026-12-21T22:32:59+00:00",
    "score": 3,
    "topics": [
     "vpn"
@@ -950,9 +43,21 @@
    "source": "security.org pages",
    "kind": "competitor",
    "how": "sitemap: new page",
-   "title": "Vpn / Best / Ireland",
-   "url": "https://www.security.org/vpn/best/ireland/",
-   "date": "2026-12-18T18:59:42+00:00",
+   "title": "Vpn / Surfshark Vs Protonvpn",
+   "url": "https://www.security.org/vpn/surfshark-vs-protonvpn/",
+   "date": "2026-12-21T22:30:24+00:00",
+   "score": 3,
+   "topics": [
+    "vpn"
+   ]
+  },
+  {
+   "source": "security.org pages",
+   "kind": "competitor",
+   "how": "sitemap: new page",
+   "title": "Vpn / Tunnelbear Vs Expressvpn",
+   "url": "https://www.security.org/vpn/tunnelbear-vs-expressvpn/",
+   "date": "2026-12-21T22:29:07+00:00",
    "score": 3,
    "topics": [
     "vpn"
@@ -974,69 +79,57 @@
    "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "date": "2026-12-21T18:53:31+00:00",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "date": "2026-12-22T02:39:40+00:00",
    "score": 2,
    "topics": [
-    "windows"
+    "zero-day/patch"
    ]
   },
   {
    "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-   "date": "2026-12-21T17:56:57+00:00",
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "date": "2026-12-22T02:28:11+00:00",
    "score": 2,
    "topics": [
-    "scams/phishing"
+    "windows"
    ]
   },
   {
-   "source": "Malwarebytes Labs",
-   "kind": "trend",
+   "source": "How-To Geek",
+   "kind": "competitor",
    "how": "rss",
-   "title": "Fake Muse apps stole Facebook accounts, even with 2FA switched on",
-   "url": "https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on",
-   "date": "2026-12-21T16:14:28+00:00",
+   "title": "Windows 11 rebuilt Search without the web, and it's faster and lighter",
+   "url": "https://www.howtogeek.com/windows-11-rebuilt-search-without-the-web-and-its-faster-and-lighter/",
+   "date": "2026-12-22T00:00:15+00:00",
    "score": 2,
    "topics": [
-    "2fa/authenticator"
+    "windows"
    ]
   },
   {
    "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-   "date": "2026-12-21T15:26:55+00:00",
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "date": "2026-12-21T23:00:16+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
    ]
   },
   {
-   "source": "security.org pages",
-   "kind": "competitor",
-   "how": "sitemap: new page",
-   "title": "Antivirus / Avg Vs Norton",
-   "url": "https://www.security.org/antivirus/avg-vs-norton/",
-   "date": "2026-12-18T20:02:18+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
    "source": "Tom's Guide",
    "kind": "competitor",
    "how": "rss",
-   "title": "Anthropic facing 'deClaude' boycott over Claude Opus 5.6 limits and secret downgrades to older AI models",
-   "url": "https://www.tomsguide.com/ai/claude/anthropic-facing-declaude-boycott-over-claude-opus-5-6-limits-and-secret-downgrades-to-older-ai-models",
-   "date": "2026-12-21T22:15:16+00:00",
+   "title": "OpenAI's Skydive lets ChatGPT control your Windows PC \u2014 here's why I'm not ready to trust it",
+   "url": "https://www.tomsguide.com/ai/chatgpt/openais-skydive-lets-chatgpt-control-your-windows-pc-heres-why-im-not-ready-to-trust-it",
+   "date": "2026-12-22T06:15:00+00:00",
    "score": 1,
    "topics": [
     "ai tools"
