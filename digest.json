@@ -1,20 +1,7 @@
 {
- "generated": "2026-12-23T13:39:24.397395+00:00",
- "run": 45,
+ "generated": "2026-12-23T20:38:41.427448+00:00",
+ "run": 46,
  "items": [
-  {
-   "source": "Tom's Guide",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Holiday gift for a spouse? I asked ChatGPT Dot to watch for the lowest prices",
-   "url": "https://www.tomsguide.com/ai/chatgpt/holiday-gift-for-a-spouse-i-asked-chatgpt-dot-to-watch-for-the-lowest-prices",
-   "date": "2026-12-23T09:30:00+00:00",
-   "score": 3,
-   "topics": [
-    "home network",
-    "ai tools"
-   ]
-  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -31,93 +18,21 @@
    "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "The Best Cybersecurity Advice Experts Gave Me in 2026: Tips to Protect Your Money, Privacy, and Sanity",
-   "url": "https://www.pcmag.com/explainers/the-best-cybersecurity-advice-experts-gave-me-in-2026-tips-to-protect-your",
-   "date": "2026-12-23T13:00:00+00:00",
+   "title": "The Best Cloud Storage and File-Sharing Services for 2027",
+   "url": "https://www.pcmag.com/picks/the-best-cloud-storage-and-file-sharing-services",
+   "date": "2026-12-23T19:56:41+00:00",
    "score": 2,
    "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-   "date": "2026-12-23T12:09:21+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "Malwarebytes Labs",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Apple fixes exploited iPhone flaw in latest security update",
-   "url": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update",
-   "date": "2026-12-23T12:05:48+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
+    "backup"
    ]
   },
   {
    "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "TP-Link BE10000 Tri-Band Wi-Fi 7 Range Extender (RE653BE) Review: The New Speed King",
-   "url": "https://www.pcmag.com/reviews/tp-link-be10000-tri-band-wi-fi-7-range-extender-re653be",
-   "date": "2026-12-23T12:02:00+00:00",
-   "score": 2,
-   "topics": [
-    "home network"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Netgear Nighthawk WiFi 7 Dual-Band Extender (EXS27) Review: Easy Setup, Underwhelming Reach",
-   "url": "https://www.pcmag.com/reviews/netgear-nighthawk-wifi-7-dual-band-extender-exs27",
-   "date": "2026-12-23T12:01:00+00:00",
-   "score": 2,
-   "topics": [
-    "home network"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "TP-Link BE3200 Dual-Band Wi-Fi 7 Range Extender (RE223BE) Review: Solid Reach Without the Tri-Band Price",
-   "url": "https://www.pcmag.com/reviews/tp-link-be3200-dual-band-wi-fi-7-range-extender-re223be",
-   "date": "2026-12-23T12:00:00+00:00",
-   "score": 2,
-   "topics": [
-    "home network"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-   "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-   "date": "2026-12-23T11:49:58+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "Tom's Guide",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "This hidden iOS 27 feature will let you share holiday photos without using iCloud storage \u2014 here\u2019s how",
-   "url": "https://www.tomsguide.com/phones/iphones/this-hidden-ios-27-feature-will-let-you-share-holiday-photos-without-using-icloud-storage-heres-how",
-   "date": "2026-12-23T11:49:47+00:00",
+   "title": "The Best Backup Software and Services for 2027",
+   "url": "https://www.pcmag.com/picks/best-backup-services",
+   "date": "2026-12-23T18:48:52+00:00",
    "score": 2,
    "topics": [
     "backup"
@@ -127,93 +42,105 @@
    "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "Financial services giant Voya discloses data breach affecting advisors",
-   "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-   "date": "2026-12-23T10:40:05+00:00",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "date": "2026-12-23T18:33:14+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
    ]
   },
   {
-   "source": "BleepingComputer",
-   "kind": "trend",
+   "source": "PCMag",
+   "kind": "competitor",
    "how": "rss",
-   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-   "date": "2026-12-23T09:34:17+00:00",
+   "title": "1TB of Lifetime Cloud Storage and File Sharing Is Down to $85",
+   "url": "https://www.pcmag.com/deals/1tb-of-lifetime-cloud-storage-and-file-sharing-is-down-to-85",
+   "date": "2026-12-23T18:00:00+00:00",
    "score": 2,
    "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-   "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-   "date": "2026-12-23T09:22:29+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-   "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-   "date": "2026-12-23T09:15:10+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-   "date": "2026-12-23T08:30:49+00:00",
-   "score": 2,
-   "topics": [
-    "windows"
+    "backup"
    ]
   },
   {
    "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-   "date": "2026-12-23T08:06:55+00:00",
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "date": "2026-12-23T16:50:51+00:00",
    "score": 2,
    "topics": [
-    "scams/phishing"
+    "antivirus"
    ]
   },
   {
-   "source": "SecurityWeek",
+   "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-   "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-   "date": "2026-12-23T06:47:22+00:00",
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "date": "2026-12-23T16:09:00+00:00",
    "score": 2,
    "topics": [
     "zero-day/patch"
    ]
   },
   {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "date": "2026-12-23T15:29:06+00:00",
+   "score": 2,
+   "topics": [
+    "antivirus"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "date": "2026-12-23T15:00:10+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "date": "2026-12-23T13:54:39+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
    "source": "Tom's Guide",
    "kind": "competitor",
    "how": "rss",
-   "title": "ChatGPT vs. a personal trainer: I asked OpenAI's chatbot to rebuild my holiday workout with just dumbbells and a resistance band \u2014 here\u2019s what it got right and wrong",
-   "url": "https://www.tomsguide.com/wellness/workouts/i-asked-chatgpt-how-to-tailor-my-workout-program-over-the-holidays-and-this-is-what-i-like-and-dislike-as-a-personal-trainer",
-   "date": "2026-12-23T07:00:00+00:00",
+   "title": "5 unexpected ways to use Gemini to host the perfect holiday party",
+   "url": "https://www.tomsguide.com/ai/google-gemini/5-unexpected-ways-to-use-gemini-to-host-the-perfect-holiday-party",
+   "date": "2026-12-23T19:00:00+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
+   ]
+  },
+  {
+   "source": "How-To Geek",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "I had Claude audit my homelab's logs, and it found my Telegram bot token printed over 200,000 times",
+   "url": "https://www.howtogeek.com/i-had-claude-audit-my-homelabs-logs-and-it-found-my-telegram-bot-token-printed-over-200000-times/",
+   "date": "2026-12-23T18:30:15+00:00",
    "score": 1,
    "topics": [
     "ai tools"
@@ -223,9 +150,9 @@
    "source": "Tom's Guide",
    "kind": "competitor",
    "how": "rss",
-   "title": "19 AI models were given $5,550 to run a business \u2014 OpenAI\u2019s GPT 6.3 Astra turned it into $73K, beating Claude by 467%",
-   "url": "https://www.tomsguide.com/ai/19-ai-models-were-given-usd5-550-to-run-a-business-openais-gpt-6-3-astra-turned-it-into-usd73k-beating-claude-by-467-percent",
-   "date": "2026-12-23T06:30:00+00:00",
+   "title": "5 ways to use Gemini to plan your holiday travel and avoid delays",
+   "url": "https://www.tomsguide.com/ai/google-gemini/5-ways-to-use-gemini-to-plan-your-holiday-travel-and-avoid-delays",
+   "date": "2026-12-23T17:00:00+00:00",
    "score": 1,
    "topics": [
     "ai tools"
