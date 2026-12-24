@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T20:38:41.427448+00:00",
- "run": 46,
+ "generated": "2026-12-24T01:24:40.140886+00:00",
+ "run": 47,
  "items": [
   {
    "source": "security.org pages",
@@ -15,108 +15,12 @@
    ]
   },
   {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "The Best Cloud Storage and File-Sharing Services for 2027",
-   "url": "https://www.pcmag.com/picks/the-best-cloud-storage-and-file-sharing-services",
-   "date": "2026-12-23T19:56:41+00:00",
-   "score": 2,
-   "topics": [
-    "backup"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "The Best Backup Software and Services for 2027",
-   "url": "https://www.pcmag.com/picks/best-backup-services",
-   "date": "2026-12-23T18:48:52+00:00",
-   "score": 2,
-   "topics": [
-    "backup"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "W3C resets all account passwords after hackers breach its systems",
-   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "date": "2026-12-23T18:33:14+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "1TB of Lifetime Cloud Storage and File Sharing Is Down to $85",
-   "url": "https://www.pcmag.com/deals/1tb-of-lifetime-cloud-storage-and-file-sharing-is-down-to-85",
-   "date": "2026-12-23T18:00:00+00:00",
-   "score": 2,
-   "topics": [
-    "backup"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-   "date": "2026-12-23T16:50:51+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-   "date": "2026-12-23T16:09:00+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-   "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-   "date": "2026-12-23T15:29:06+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-   "date": "2026-12-23T15:00:10+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Game marketplace itch.io discloses data breach affecting early users",
-   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "date": "2026-12-23T13:54:39+00:00",
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "date": "2026-12-23T20:56:29+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
@@ -126,33 +30,9 @@
    "source": "Tom's Guide",
    "kind": "competitor",
    "how": "rss",
-   "title": "5 unexpected ways to use Gemini to host the perfect holiday party",
-   "url": "https://www.tomsguide.com/ai/google-gemini/5-unexpected-ways-to-use-gemini-to-host-the-perfect-holiday-party",
-   "date": "2026-12-23T19:00:00+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "I had Claude audit my homelab's logs, and it found my Telegram bot token printed over 200,000 times",
-   "url": "https://www.howtogeek.com/i-had-claude-audit-my-homelabs-logs-and-it-found-my-telegram-bot-token-printed-over-200000-times/",
-   "date": "2026-12-23T18:30:15+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
-   ]
-  },
-  {
-   "source": "Tom's Guide",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "5 ways to use Gemini to plan your holiday travel and avoid delays",
-   "url": "https://www.tomsguide.com/ai/google-gemini/5-ways-to-use-gemini-to-plan-your-holiday-travel-and-avoid-delays",
-   "date": "2026-12-23T17:00:00+00:00",
+   "title": "5 ways to use Gemini on your phone to take the perfect holiday photo",
+   "url": "https://www.tomsguide.com/ai/google-gemini/5-ways-to-use-gemini-on-your-phone-to-take-the-perfect-holiday-photo",
+   "date": "2026-12-23T21:00:00+00:00",
    "score": 1,
    "topics": [
     "ai tools"
