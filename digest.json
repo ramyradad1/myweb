@@ -1,7 +1,33 @@
 {
- "generated": "2026-12-24T10:13:35.654999+00:00",
- "run": 48,
+ "generated": "2026-12-24T18:42:04.486443+00:00",
+ "run": 49,
  "items": [
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "date": "2026-12-24T12:19:04+00:00",
+   "score": 4,
+   "topics": [
+    "scams/phishing",
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "date": "2026-12-24T13:02:50+00:00",
+   "score": 3,
+   "topics": [
+    "ai tools",
+    "zero-day/patch"
+   ]
+  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -15,72 +41,72 @@
    ]
   },
   {
-   "source": "The Hacker News",
-   "kind": "trend",
+   "source": "How-To Geek",
+   "kind": "competitor",
    "how": "rss",
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "date": "2026-12-24T09:24:16+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "Malwarebytes Labs",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026",
-   "url": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026",
-   "date": "2026-12-24T09:06:11+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "date": "2026-12-24T06:32:03+00:00",
+   "title": "6 free apps that beat Windows 11's Microsoft Store defaults, tested one by one",
+   "url": "https://www.howtogeek.com/6-free-apps-beat-windows-11s-microsoft-store-defaults-tested-one-by-one/",
+   "date": "2026-12-24T17:30:15+00:00",
    "score": 2,
    "topics": [
     "windows"
    ]
   },
   {
-   "source": "The Hacker News",
+   "source": "How-To Geek",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Your ISP can still get into your router, even after you change the admin password",
+   "url": "https://www.howtogeek.com/your-isp-can-still-get-into-your-router-even-after-you-change-the-admin-password/",
+   "date": "2026-12-24T16:30:16+00:00",
+   "score": 2,
+   "topics": [
+    "home network"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "date": "2026-12-24T05:48:28+00:00",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "date": "2026-12-24T14:00:43+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "date": "2026-12-24T12:34:14+00:00",
    "score": 2,
    "topics": [
     "zero-day/patch"
    ]
   },
   {
-   "source": "Tom's Guide",
-   "kind": "competitor",
+   "source": "SecurityWeek",
+   "kind": "trend",
    "how": "rss",
-   "title": "ChatGPT and NORAD just made Christmas Eve more magical for kids \u2014 3 new things to try before Santa arrives",
-   "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-and-norad-just-made-christmas-eve-more-magical-for-kids-3-new-things-to-try-before-santa-arrives",
-   "date": "2026-12-24T07:30:00+00:00",
-   "score": 1,
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "date": "2026-12-24T12:25:47+00:00",
+   "score": 2,
    "topics": [
-    "ai tools"
+    "zero-day/patch"
    ]
   },
   {
-   "source": "Tom's Guide",
+   "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "I asked ChatGPT, Gemini and Claude for last-minute Christmas stocking stuffers \u2014 here's the clear winner",
-   "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-gemini-and-claude-for-last-minute-christmas-stocking-stuffers-heres-the-clear-winner",
-   "date": "2026-12-24T06:00:00+00:00",
+   "title": "256GB of storage for $279.99: Samsung's Galaxy Tab A11+ is 26% off",
+   "url": "https://www.howtogeek.com/256gb-of-storage-for-27999-samsungs-galaxy-tab-a11-is-26-off/",
+   "date": "2026-12-24T16:33:16+00:00",
    "score": 1,
    "topics": [
     "ai tools"
