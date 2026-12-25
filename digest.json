@@ -1,46 +1,7 @@
 {
- "generated": "2026-12-25T01:16:46.624393+00:00",
- "run": 50,
+ "generated": "2026-12-25T10:22:45.004867+00:00",
+ "run": 51,
  "items": [
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Windows 10's free updates now run to 2027, and I'd still put Linux Mint on an old PC instead",
-   "url": "https://www.howtogeek.com/windows-10s-free-updates-run-to-2027-still-put-linux-mint-on-an-old-pc/",
-   "date": "2026-12-25T00:00:15+00:00",
-   "score": 4,
-   "topics": [
-    "windows",
-    "home network"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "I tested Linux Mint's built-in backup tool against Timeshift on my daily PC, and one is clearly better",
-   "url": "https://www.howtogeek.com/tested-linux-mints-built-in-backup-tool-against-timeshift-one-better/",
-   "date": "2026-12-24T21:00:15+00:00",
-   "score": 4,
-   "topics": [
-    "backup",
-    "home network"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Singapore healthcare data breach impacts 1.1 million people",
-   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-   "date": "2026-12-24T20:35:45+00:00",
-   "score": 3,
-   "topics": [
-    "scams/phishing",
-    "ai tools"
-   ]
-  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -54,36 +15,24 @@
    ]
   },
   {
-   "source": "How-To Geek",
-   "kind": "competitor",
+   "source": "The Hacker News",
+   "kind": "trend",
    "how": "rss",
-   "title": "I tested 3 free terminal apps on Windows 11, and one clear winner replaced Windows Terminal",
-   "url": "https://www.howtogeek.com/tested-free-terminal-apps-windows-11-one-winner-replaced-windows-terminal/",
-   "date": "2026-12-24T22:00:14+00:00",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "date": "2026-12-25T06:53:34+00:00",
    "score": 2,
    "topics": [
-    "windows"
+    "zero-day/patch"
    ]
   },
   {
-   "source": "How-To Geek",
+   "source": "Tom's Guide",
    "kind": "competitor",
    "how": "rss",
-   "title": "How to disable background apps in Windows 11",
-   "url": "https://www.howtogeek.com/disable-background-apps-in-windows-11/",
-   "date": "2026-12-24T20:16:15+00:00",
-   "score": 2,
-   "topics": [
-    "windows"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Land 5 Lifetime AI Tools for $50: Voice Cloning, Dictation, and More",
-   "url": "https://www.pcmag.com/deals/land-5-lifetime-ai-tools-for-50-voice-cloning-dictation-and-more",
-   "date": "2026-12-24T21:00:00+00:00",
+   "title": "Sam Altman says \u2018Artificial\u2019 gets his story wrong \u2014 here\u2019s the wild true story behind ChatGPT",
+   "url": "https://www.tomsguide.com/ai/chatgpt/sam-altman-says-artificial-gets-his-story-wrong-heres-the-wild-true-story-behind-chatgpt",
+   "date": "2026-12-25T05:30:00+00:00",
    "score": 1,
    "topics": [
     "ai tools"
