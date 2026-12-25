@@ -1,7 +1,20 @@
 {
- "generated": "2026-12-25T10:22:45.004867+00:00",
- "run": 51,
+ "generated": "2026-12-25T18:41:26.798254+00:00",
+ "run": 52,
  "items": [
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "I scanned handwritten holiday recipes into ChatGPT Dots \u2014 now I have a lush recipe book",
+   "url": "https://www.tomsguide.com/ai/chatgpt/i-scanned-handwritten-holiday-recipes-into-chatgpt-dots-now-i-have-a-lush-recipe-book",
+   "date": "2026-12-25T11:30:00+00:00",
+   "score": 3,
+   "topics": [
+    "home network",
+    "ai tools"
+   ]
+  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -15,27 +28,39 @@
    ]
   },
   {
+   "source": "How-To Geek",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Windows 11's Xbox mode wants to bring SteamOS magic to our desktop PCs, but it's not enough",
+   "url": "https://www.howtogeek.com/windows-11s-xbox-mode-is-the-closest-thing-to-steamos-on-a-desktop-pc/",
+   "date": "2026-12-25T17:30:15+00:00",
+   "score": 2,
+   "topics": [
+    "windows"
+   ]
+  },
+  {
    "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "date": "2026-12-25T06:53:34+00:00",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "date": "2026-12-25T17:19:21+00:00",
    "score": 2,
    "topics": [
     "zero-day/patch"
    ]
   },
   {
-   "source": "Tom's Guide",
+   "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "Sam Altman says \u2018Artificial\u2019 gets his story wrong \u2014 here\u2019s the wild true story behind ChatGPT",
-   "url": "https://www.tomsguide.com/ai/chatgpt/sam-altman-says-artificial-gets-his-story-wrong-heres-the-wild-true-story-behind-chatgpt",
-   "date": "2026-12-25T05:30:00+00:00",
-   "score": 1,
+   "title": "4 things your router can do for free that you're probably paying for",
+   "url": "https://www.howtogeek.com/your-router-already-does-things-you-might-be-paying-other-companies-for/",
+   "date": "2026-12-25T16:30:15+00:00",
+   "score": 2,
    "topics": [
-    "ai tools"
+    "home network"
    ]
   }
  ],
