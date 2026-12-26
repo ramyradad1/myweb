@@ -1,18 +1,16 @@
 {
- "generated": "2026-12-26T09:50:09.644199+00:00",
- "run": 54,
+ "generated": "2026-12-26T17:38:41.540620+00:00",
+ "run": 55,
  "items": [
   {
-   "source": "Tom's Guide",
+   "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "I wore an Android tablet around my neck for 4 months \u2014 the setup only clicked when I added a keyboard with a trackpad built right into the keys",
-   "url": "https://www.tomsguide.com/computing/augmented-reality/i-wore-an-android-tablet-around-my-neck-for-4-months-the-setup-only-clicked-when-i-added-a-keyboard-with-a-trackpad-built-right-into-the-keys",
-   "date": "2026-12-26T07:30:00+00:00",
-   "score": 9,
+   "title": "Your old router could be secretly renting out your internet to strangers",
+   "url": "https://www.howtogeek.com/your-old-router-could-be-working-for-a-botnet-right-now-and-your-wi-fi-would-feel-completely-normal/",
+   "date": "2026-12-26T16:30:15+00:00",
+   "score": 4,
    "topics": [
-    "password manager",
-    "antivirus",
     "home network",
     "scams/phishing"
    ]
@@ -30,15 +28,63 @@
    ]
   },
   {
-   "source": "The Hacker News",
+   "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-   "date": "2026-12-26T08:47:44+00:00",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "date": "2026-12-26T15:32:34+00:00",
    "score": 2,
    "topics": [
-    "scams/phishing"
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "date": "2026-12-26T14:31:40+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Pay $350 Just Once for 20TB of Encrypted Cloud Storage",
+   "url": "https://www.pcmag.com/deals/pay-350-just-once-for-20tb-of-encrypted-cloud-storage",
+   "date": "2026-12-26T12:00:00+00:00",
+   "score": 2,
+   "topics": [
+    "backup"
+   ]
+  },
+  {
+   "source": "How-To Geek",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "I asked Opus 5.6, GPT-6.3 Astra, and Gemini Neon to design a replacement part from one photo, and only one of them fit",
+   "url": "https://www.howtogeek.com/i-asked-opus-56-gpt-63-astra-and-gemini-neon-to-design-a-replacement-part-from-one-photo-and-only-one-of-them-fit/",
+   "date": "2026-12-26T15:30:15+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
+   ]
+  },
+  {
+   "source": "Wired Security",
+   "kind": "trend",
+   "how": "rss",
+   "title": "You\u2019ll Need to Update Your Phone More Often Now",
+   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "date": "2026-12-26T10:00:00+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
    ]
   }
  ],
