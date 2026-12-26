@@ -1,20 +1,7 @@
 {
- "generated": "2026-12-25T18:41:26.798254+00:00",
- "run": 52,
+ "generated": "2026-12-26T01:07:26.387061+00:00",
+ "run": 53,
  "items": [
-  {
-   "source": "Tom's Guide",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "I scanned handwritten holiday recipes into ChatGPT Dots \u2014 now I have a lush recipe book",
-   "url": "https://www.tomsguide.com/ai/chatgpt/i-scanned-handwritten-holiday-recipes-into-chatgpt-dots-now-i-have-a-lush-recipe-book",
-   "date": "2026-12-25T11:30:00+00:00",
-   "score": 3,
-   "topics": [
-    "home network",
-    "ai tools"
-   ]
-  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -31,36 +18,36 @@
    "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "Windows 11's Xbox mode wants to bring SteamOS magic to our desktop PCs, but it's not enough",
-   "url": "https://www.howtogeek.com/windows-11s-xbox-mode-is-the-closest-thing-to-steamos-on-a-desktop-pc/",
-   "date": "2026-12-25T17:30:15+00:00",
+   "title": "Why a 2.5GbE switch is a better upgrade than a Wi-Fi 7 router",
+   "url": "https://www.howtogeek.com/why-a-25gbe-switch-is-a-better-upgrade-than-a-wi-fi-7-router/",
+   "date": "2026-12-25T22:30:15+00:00",
    "score": 2,
    "topics": [
-    "windows"
+    "home network"
    ]
   },
   {
    "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-   "date": "2026-12-25T17:19:21+00:00",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "date": "2026-12-25T22:10:54+00:00",
    "score": 2,
    "topics": [
-    "zero-day/patch"
+    "scams/phishing"
    ]
   },
   {
    "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "4 things your router can do for free that you're probably paying for",
-   "url": "https://www.howtogeek.com/your-router-already-does-things-you-might-be-paying-other-companies-for/",
-   "date": "2026-12-25T16:30:15+00:00",
+   "title": "These 5 simple PowerShell commands revealed things I didn't know about my Windows 11 PC",
+   "url": "https://www.howtogeek.com/powershell-commands-revealed-things-didnt-know-windows-11/",
+   "date": "2026-12-25T21:00:15+00:00",
    "score": 2,
    "topics": [
-    "home network"
+    "windows"
    ]
   }
  ],
