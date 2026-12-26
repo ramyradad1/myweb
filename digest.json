@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-26T17:38:41.540620+00:00",
- "run": 55,
+ "generated": "2026-12-26T21:44:25.515954+00:00",
+ "run": 56,
  "items": [
   {
-   "source": "How-To Geek",
+   "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "Your old router could be secretly renting out your internet to strangers",
-   "url": "https://www.howtogeek.com/your-old-router-could-be-working-for-a-botnet-right-now-and-your-wi-fi-would-feel-completely-normal/",
-   "date": "2026-12-26T16:30:15+00:00",
-   "score": 4,
+   "title": "This $199 Windows 11 Pro License Is Under $10",
+   "url": "https://www.pcmag.com/deals/this-199-windows-11-pro-license-is-under-10",
+   "date": "2026-12-26T18:00:00+00:00",
+   "score": 3,
    "topics": [
-    "home network",
-    "scams/phishing"
+    "windows",
+    "ai tools"
    ]
   },
   {
@@ -28,63 +28,15 @@
    ]
   },
   {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-   "date": "2026-12-26T15:32:34+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-   "date": "2026-12-26T14:31:40+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Pay $350 Just Once for 20TB of Encrypted Cloud Storage",
-   "url": "https://www.pcmag.com/deals/pay-350-just-once-for-20tb-of-encrypted-cloud-storage",
-   "date": "2026-12-26T12:00:00+00:00",
-   "score": 2,
-   "topics": [
-    "backup"
-   ]
-  },
-  {
    "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "I asked Opus 5.6, GPT-6.3 Astra, and Gemini Neon to design a replacement part from one photo, and only one of them fit",
-   "url": "https://www.howtogeek.com/i-asked-opus-56-gpt-63-astra-and-gemini-neon-to-design-a-replacement-part-from-one-photo-and-only-one-of-them-fit/",
-   "date": "2026-12-26T15:30:15+00:00",
-   "score": 1,
+   "title": "7 Windows 11 tools, from DISM to CompactOS, that free storage",
+   "url": "https://www.howtogeek.com/windows-11-tools-from-dism-to-compactos-that-free-storage/",
+   "date": "2026-12-26T21:00:14+00:00",
+   "score": 2,
    "topics": [
-    "ai tools"
-   ]
-  },
-  {
-   "source": "Wired Security",
-   "kind": "trend",
-   "how": "rss",
-   "title": "You\u2019ll Need to Update Your Phone More Often Now",
-   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-   "date": "2026-12-26T10:00:00+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
+    "windows"
    ]
   }
  ],
