@@ -1,7 +1,22 @@
 {
- "generated": "2026-12-26T01:07:26.387061+00:00",
- "run": 53,
+ "generated": "2026-12-26T09:50:09.644199+00:00",
+ "run": 54,
  "items": [
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "I wore an Android tablet around my neck for 4 months \u2014 the setup only clicked when I added a keyboard with a trackpad built right into the keys",
+   "url": "https://www.tomsguide.com/computing/augmented-reality/i-wore-an-android-tablet-around-my-neck-for-4-months-the-setup-only-clicked-when-i-added-a-keyboard-with-a-trackpad-built-right-into-the-keys",
+   "date": "2026-12-26T07:30:00+00:00",
+   "score": 9,
+   "topics": [
+    "password manager",
+    "antivirus",
+    "home network",
+    "scams/phishing"
+   ]
+  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -15,39 +30,15 @@
    ]
   },
   {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Why a 2.5GbE switch is a better upgrade than a Wi-Fi 7 router",
-   "url": "https://www.howtogeek.com/why-a-25gbe-switch-is-a-better-upgrade-than-a-wi-fi-7-router/",
-   "date": "2026-12-25T22:30:15+00:00",
-   "score": 2,
-   "topics": [
-    "home network"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-   "date": "2026-12-25T22:10:54+00:00",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "date": "2026-12-26T08:47:44+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "These 5 simple PowerShell commands revealed things I didn't know about my Windows 11 PC",
-   "url": "https://www.howtogeek.com/powershell-commands-revealed-things-didnt-know-windows-11/",
-   "date": "2026-12-25T21:00:15+00:00",
-   "score": 2,
-   "topics": [
-    "windows"
    ]
   }
  ],

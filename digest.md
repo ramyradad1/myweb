@@ -1,16 +1,15 @@
 # Technify monitor digest
 
-Run 53 at 2026-12-26 01:07 UTC. 4 matching items.
+Run 54 at 2026-12-26 09:50 UTC. 3 matching items.
 
 ## Trend articles (last 72 hours)
 
-- [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html) | The Hacker News | 2026-12-25 | scams/phishing | score 2 | rss
+- [Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html) | The Hacker News | 2026-12-26 | scams/phishing | score 2 | rss
 
 ## Competitor articles and page updates
 
+- [I wore an Android tablet around my neck for 4 months — the setup only clicked when I added a keyboard with a trackpad built right into the keys](https://www.tomsguide.com/computing/augmented-reality/i-wore-an-android-tablet-around-my-neck-for-4-months-the-setup-only-clicked-when-i-added-a-keyboard-with-a-trackpad-built-right-into-the-keys) | Tom's Guide | 2026-12-26 | password manager, antivirus, home network, scams/phishing | score 9 | rss
 - [Vpn / Ddos](https://www.security.org/vpn/ddos/) | security.org pages | 2022-04-22 | vpn | score 3 | sitemap: page updated
-- [Why a 2.5GbE switch is a better upgrade than a Wi-Fi 7 router](https://www.howtogeek.com/why-a-25gbe-switch-is-a-better-upgrade-than-a-wi-fi-7-router/) | How-To Geek | 2026-12-25 | home network | score 2 | rss
-- [These 5 simple PowerShell commands revealed things I didn't know about my Windows 11 PC](https://www.howtogeek.com/powershell-commands-revealed-things-didnt-know-windows-11/) | How-To Geek | 2026-12-25 | windows | score 2 | rss
 
 ## Source status
 
@@ -20,9 +19,9 @@ Run 53 at 2026-12-26 01:07 UTC. 4 matching items.
 - SecurityWeek: ok, 10 entries read, 0 matched
 - Malwarebytes Labs: ok, 20 entries read, 0 matched
 - Wired Security: ok, 20 entries read, 0 matched
-- How-To Geek: ok, 10 entries read, 2 matched
+- How-To Geek: ok, 10 entries read, 0 matched
 - Comparitech: ok, 10 entries read, 0 matched
 - PCMag: ok, 100 entries read, 0 matched
-- Tom's Guide: ok, 50 entries read, 0 matched
+- Tom's Guide: ok, 50 entries read, 1 matched
 - security.org pages: ok, 994 entries read, 1 matched
 - security.org resources: ok, 59 entries read, 0 matched
