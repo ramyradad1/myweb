@@ -1,7 +1,34 @@
 {
- "generated": "2026-12-27T05:37:25.193382+00:00",
- "run": 57,
+ "generated": "2026-12-27T13:06:16.196111+00:00",
+ "run": 58,
  "items": [
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "I strapped surround sound speakers to my gaming chair \u2014 and they finally fixed my biggest Xbox Series X gripe",
+   "url": "https://www.tomsguide.com/gaming/gaming-peripherals/i-strapped-surround-sound-speakers-to-my-gaming-chair-and-they-finally-fixed-my-biggest-xbox-series-x-gripe",
+   "date": "2026-12-27T11:00:00+00:00",
+   "score": 9,
+   "topics": [
+    "password manager",
+    "antivirus",
+    "home network",
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "How-To Geek",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "A reader jokingly suggested I try Kiri, so I set it up on Windows",
+   "url": "https://www.howtogeek.com/a-reader-jokingly-suggested-i-try-kiri-so-i-set-it-up-on-windows/",
+   "date": "2026-12-27T11:00:15+00:00",
+   "score": 3,
+   "topics": [
+    "password manager"
+   ]
+  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -12,6 +39,42 @@
    "score": 3,
    "topics": [
     "vpn"
+   ]
+  },
+  {
+   "source": "How-To Geek",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Task Manager doesn't show everything that auto-starts on Windows 11, but this free Microsoft tool does",
+   "url": "https://www.howtogeek.com/task-manager-doesnt-show-auto-starts-windows-11-but-microsoft-tool-does/",
+   "date": "2026-12-27T13:00:14+00:00",
+   "score": 2,
+   "topics": [
+    "windows"
+   ]
+  },
+  {
+   "source": "How-To Geek",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Windows 11 may have encrypted your SSD without asking, but there's a fix",
+   "url": "https://www.howtogeek.com/windows-11-may-have-encrypted-your-ssd-without-asking-but-theres-a-fix/",
+   "date": "2026-12-27T12:30:15+00:00",
+   "score": 2,
+   "topics": [
+    "windows"
+   ]
+  },
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "From Sora to GPT-4o, the AI tools and features we said goodbye to in 2026",
+   "url": "https://www.tomsguide.com/ai/from-sora-to-gpt-4o-the-ai-tools-and-features-we-said-goodbye-to-in-2026",
+   "date": "2026-12-27T08:30:00+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
    ]
   }
  ],
