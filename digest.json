@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T19:42:19.253601+00:00",
- "run": 59,
+ "generated": "2026-12-28T01:00:08.823555+00:00",
+ "run": 60,
  "items": [
   {
    "source": "security.org pages",
@@ -18,72 +18,12 @@
    "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "I thought my files were gone for good, until these free backup tools saved them",
-   "url": "https://www.howtogeek.com/thought-files-were-gone-for-good-until-these-backup-tools-saved-them/",
-   "date": "2026-12-27T18:30:15+00:00",
-   "score": 2,
-   "topics": [
-    "backup"
-   ]
-  },
-  {
-   "source": "Tom's Guide",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "How North Korean hackers allegedly tricked top US AI chatbots into powering a massive social engineering scam",
-   "url": "https://www.tomsguide.com/ai/how-north-korean-hackers-allegedly-tricked-top-us-ai-chatbots-into-powering-a-massive-social-engineering-scam",
-   "date": "2026-12-27T18:24:26+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Score Both Office 2024 and Windows 11 Pro for One $45 Payment",
-   "url": "https://www.pcmag.com/deals/score-both-office-2024-and-windows-11-pro-for-one-45-payment",
-   "date": "2026-12-27T18:00:00+00:00",
+   "title": "6 repetitive Windows 11 tasks you should start automating in 2027",
+   "url": "https://www.howtogeek.com/windows-11-repetitive-tasks-start-automating-in-2027/",
+   "date": "2026-12-28T00:00:14+00:00",
    "score": 2,
    "topics": [
     "windows"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "3 free apps that bring back Windows 10 features Windows 11 removed",
-   "url": "https://www.howtogeek.com/free-apps-that-bring-back-windows-10-features-windows-11-removed/",
-   "date": "2026-12-27T17:30:15+00:00",
-   "score": 2,
-   "topics": [
-    "windows"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Vodafone data breach exposes banking details of some UK customers",
-   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-   "date": "2026-12-27T16:40:59+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Rogers warns of data breach impacting internet and TV customers",
-   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-   "date": "2026-12-27T15:37:46+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
    ]
   }
  ],
