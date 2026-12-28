@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T01:00:08.823555+00:00",
- "run": 60,
+ "generated": "2026-12-28T11:17:32.658962+00:00",
+ "run": 61,
  "items": [
   {
    "source": "security.org pages",
@@ -15,15 +15,111 @@
    ]
   },
   {
-   "source": "How-To Geek",
+   "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "6 repetitive Windows 11 tasks you should start automating in 2027",
-   "url": "https://www.howtogeek.com/windows-11-repetitive-tasks-start-automating-in-2027/",
-   "date": "2026-12-28T00:00:14+00:00",
+   "title": "Rogue AI, an Alleged Spy, and a $6.3 Billion Heist: The 8 Biggest Breaches of 2026",
+   "url": "https://www.pcmag.com/news/rogue-ai-an-alleged-spy-and-a-63-billion-heist-the-8-biggest-breaches-of",
+   "date": "2026-12-28T11:00:00+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "date": "2026-12-28T09:04:53+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "Malwarebytes Labs",
+   "kind": "trend",
+   "how": "rss",
+   "title": "A week in security (December 21 \u2013 December 27)",
+   "url": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2",
+   "date": "2026-12-28T08:01:00+00:00",
+   "score": 2,
+   "topics": [
+    "antivirus"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "date": "2026-12-28T07:50:08+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "date": "2026-12-28T07:27:09+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "date": "2026-12-28T05:41:08+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "You're Missing Out on Helpful Windows 11 Features. 40 Tricks You Have to Try",
+   "url": "https://www.pcmag.com/explainers/youre-missing-out-on-helpful-windows-11-features-40-tricks-to-try",
+   "date": "2026-12-28T04:49:59+00:00",
    "score": 2,
    "topics": [
     "windows"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "date": "2026-12-28T04:34:56+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "I wanted ChatGPT Dots/Meta Muse to save me $100 a month. Here's which one delivered",
+   "url": "https://www.tomsguide.com/ai/chatgpt/i-wanted-chatgpt-dots-meta-muse-to-save-me-usd100-a-month-heres-which-one-delivered",
+   "date": "2026-12-28T05:45:00+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
    ]
   }
  ],
