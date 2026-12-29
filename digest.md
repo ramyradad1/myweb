@@ -1,33 +1,48 @@
 # Technify monitor digest
 
-Run 63 at 2026-12-29 06:59 UTC. 9 matching items.
+Run 64 at 2026-12-29 17:12 UTC. 24 matching items.
 
 ## Trend articles (last 72 hours)
 
-- [Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One](https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html) | The Hacker News | 2026-12-29 | vpn, scams/phishing | score 5 | rss
-- [What Happens When Security Teams Give AI a Goal Instead of a Task](https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html) | The Hacker News | 2026-12-29 | vpn, antivirus | score 5 | rss
-- [Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html) | The Hacker News | 2026-12-29 | zero-day/patch | score 2 | rss
-- [Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation](https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html) | The Hacker News | 2026-12-29 | scams/phishing | score 2 | rss
-- [PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution](https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html) | The Hacker News | 2026-12-29 | zero-day/patch | score 2 | rss
-- [Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens](https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html) | The Hacker News | 2026-12-29 | scams/phishing | score 2 | rss
-- [Japan suspends some online services after My Number Portal breach](https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/) | BleepingComputer | 2026-12-28 | scams/phishing | score 2 | rss
+- [Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html) | The Hacker News | 2026-12-29 | scams/phishing, ai tools, zero-day/patch | score 5 | rss
+- [Google confirms hackers stole Gemini 4 AI model code in breach](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/) | BleepingComputer | 2026-12-29 | scams/phishing, ai tools | score 3 | rss
+- [Red Hat Investigating Ansible Galaxy Hack](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/) | SecurityWeek | 2026-12-29 | zero-day/patch | score 2 | rss
+- [New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html) | The Hacker News | 2026-12-29 | zero-day/patch | score 2 | rss
+- [Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html) | The Hacker News | 2026-12-29 | zero-day/patch | score 2 | rss
+- [Red Hat takes Ansible Galaxy offline following security breach](https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/) | BleepingComputer | 2026-12-29 | scams/phishing | score 2 | rss
+- [CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html) | The Hacker News | 2026-12-29 | zero-day/patch | score 2 | rss
+- [Microsoft Defender fails to block malicious sites on iPhones](https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/) | BleepingComputer | 2026-12-29 | antivirus | score 2 | rss
+- [Citrix Cloud Service Hacked via Known Apache Vulnerability](https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/) | SecurityWeek | 2026-12-29 | zero-day/patch | score 2 | rss
+- [HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure](https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/) | SecurityWeek | 2026-12-29 | zero-day/patch | score 2 | rss
+- [The Worst Hacks of 2026](https://www.wired.com/story/the-worst-hacks-of-2026/) | Wired Security | 2026-12-29 | scams/phishing | score 2 | rss
+- [CISA confirms SonicWall auth bypass now exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/) | BleepingComputer | 2026-12-29 | zero-day/patch | score 2 | rss
+- [PaperCut Rolls Out Patches for Exploited Zero-Days](https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/) | SecurityWeek | 2026-12-29 | zero-day/patch | score 2 | rss
+- [Industrial Automation Giant Phoenix Contact Hit by Cyberattack](https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/) | SecurityWeek | 2026-12-29 | antivirus | score 2 | rss
+- [Citrix discloses breach, urges customers to rotate credentials](https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/) | BleepingComputer | 2026-12-29 | scams/phishing | score 2 | rss
+- [Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html) | The Hacker News | 2026-12-29 | zero-day/patch | score 2 | rss
+- [Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code](https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html) | The Hacker News | 2026-12-29 | ai tools | score 1 | rss
+- [Hidden Claude Code data collector used on less than 10% of users](https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/) | BleepingComputer | 2026-12-29 | ai tools | score 1 | rss
 
 ## Competitor articles and page updates
 
+- [Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data](https://www.pcmag.com/news/anthropic-rolls-back-claude-feature-that-secretly-collected-computer-data) | PCMag | 2026-12-29 | scams/phishing, ai tools | score 3 | rss
 - [Vpn / Ddos](https://www.security.org/vpn/ddos/) | security.org pages | 2022-04-22 | vpn | score 3 | sitemap: page updated
-- [This free tool lets you run Windows 11 on Windows XP-era hardware](https://www.howtogeek.com/free-tool-windows-11-windows-xp-era-hardware/) | How-To Geek | 2026-12-29 | windows | score 2 | rss
+- [How to enter the BIOS on your Windows 11 PC](https://www.howtogeek.com/765108/how-to-enter-the-bios-on-your-windows-11-pc/) | How-To Geek | 2026-12-29 | windows | score 2 | rss
+- [exFAT is the wrong format for a backup drive](https://www.howtogeek.com/exfat-is-the-wrong-format-for-a-backup-drive/) | How-To Geek | 2026-12-29 | backup | score 2 | rss
+- [I get Plex-style remote streaming for free with Jellyfin and Tailscale without opening router ports](https://www.howtogeek.com/i-get-plex-style-remote-streaming-for-free-with-jellyfin-and-tailscale-without-opening-router-ports/) | How-To Geek | 2026-12-29 | home network | score 2 | rss
+- [3 ways to repurpose an old Windows 10 PC](https://www.howtogeek.com/3-ways-to-repurpose-an-old-windows-10-pc/) | How-To Geek | 2026-12-29 | windows | score 2 | rss
 
 ## Source status
 
-- BleepingComputer: ok, 15 entries read, 1 matched
+- BleepingComputer: ok, 15 entries read, 6 matched
 - The Hacker News: ok, 50 entries read, 6 matched
 - Krebs on Security: ok, 10 entries read, 0 matched
-- SecurityWeek: ok, 10 entries read, 0 matched
+- SecurityWeek: ok, 10 entries read, 5 matched
 - Malwarebytes Labs: ok, 20 entries read, 0 matched
-- Wired Security: ok, 20 entries read, 0 matched
-- How-To Geek: ok, 10 entries read, 1 matched
+- Wired Security: ok, 20 entries read, 1 matched
+- How-To Geek: ok, 10 entries read, 4 matched
 - Comparitech: ok, 10 entries read, 0 matched
-- PCMag: ok, 100 entries read, 0 matched
+- PCMag: ok, 100 entries read, 1 matched
 - Tom's Guide: ok, 50 entries read, 0 matched
 - security.org pages: ok, 994 entries read, 1 matched
 - security.org resources: ok, 59 entries read, 0 matched
