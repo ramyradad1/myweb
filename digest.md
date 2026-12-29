@@ -1,38 +1,33 @@
 # Technify monitor digest
 
-Run 62 at 2026-12-28 22:22 UTC. 14 matching items.
+Run 63 at 2026-12-29 06:59 UTC. 9 matching items.
 
 ## Trend articles (last 72 hours)
 
-- [Blackboard confirms security breach behind global LMS outage](https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/) | BleepingComputer | 2026-12-28 | scams/phishing | score 2 | rss
-- [HaloPSA urges self-hosted users to go offline amid zero-day attacks](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/) | BleepingComputer | 2026-12-28 | zero-day/patch | score 2 | rss
-- [⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html) | The Hacker News | 2026-12-28 | scams/phishing | score 2 | rss
-- [CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo](https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html) | The Hacker News | 2026-12-28 | antivirus | score 2 | rss
-- [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/) | BleepingComputer | 2026-12-28 | scams/phishing | score 2 | rss
-- [Mistral AI Discloses Security Breach Affecting Vibe Users](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/) | SecurityWeek | 2026-12-28 | scams/phishing | score 2 | rss
-- [Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic](https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html) | The Hacker News | 2026-12-28 | ai tools | score 1 | rss
-- [Anthropic removes Claude app system scanner after privacy backlash](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/) | BleepingComputer | 2026-12-28 | ai tools | score 1 | rss
+- [Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One](https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html) | The Hacker News | 2026-12-29 | vpn, scams/phishing | score 5 | rss
+- [What Happens When Security Teams Give AI a Goal Instead of a Task](https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html) | The Hacker News | 2026-12-29 | vpn, antivirus | score 5 | rss
+- [Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html) | The Hacker News | 2026-12-29 | zero-day/patch | score 2 | rss
+- [Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation](https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html) | The Hacker News | 2026-12-29 | scams/phishing | score 2 | rss
+- [PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution](https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html) | The Hacker News | 2026-12-29 | zero-day/patch | score 2 | rss
+- [Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens](https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html) | The Hacker News | 2026-12-29 | scams/phishing | score 2 | rss
+- [Japan suspends some online services after My Number Portal breach](https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/) | BleepingComputer | 2026-12-28 | scams/phishing | score 2 | rss
 
 ## Competitor articles and page updates
 
 - [Vpn / Ddos](https://www.security.org/vpn/ddos/) | security.org pages | 2022-04-22 | vpn | score 3 | sitemap: page updated
-- [Stop digging through Windows 11 settings, use these 20 Run commands instead](https://www.howtogeek.com/stop-digging-through-windows-11-settings-use-these-run-commands-instead/) | How-To Geek | 2026-12-28 | windows | score 2 | rss
-- [Windows 11 Pro Is Under $10 for a Limited Time](https://www.pcmag.com/deals/windows-11-pro-is-under-10-for-a-limited-time) | PCMag | 2026-12-28 | windows | score 2 | rss
-- [How ChatGPT's scheduling function is helping me while I sleep](https://www.howtogeek.com/how-chatgpts-scheduling-function-is-helping-me-while-i-sleep/) | How-To Geek | 2026-12-28 | ai tools | score 1 | rss
-- [Google Adds Safeguards to Stop Gemini Models From Breaking Cryptography](https://www.pcmag.com/news/google-adds-safeguards-to-stop-gemini-models-from-breaking-cryptography) | PCMag | 2026-12-28 | ai tools | score 1 | rss
-- [Google warns Gemini may start refusing some prompts as new encryption guardrails roll out](https://www.tomsguide.com/ai/google-warns-gemini-may-start-refusing-some-prompts-as-new-encryption-guardrails-roll-out) | Tom's Guide | 2026-12-28 | ai tools | score 1 | rss
+- [This free tool lets you run Windows 11 on Windows XP-era hardware](https://www.howtogeek.com/free-tool-windows-11-windows-xp-era-hardware/) | How-To Geek | 2026-12-29 | windows | score 2 | rss
 
 ## Source status
 
-- BleepingComputer: ok, 15 entries read, 4 matched
-- The Hacker News: ok, 50 entries read, 3 matched
+- BleepingComputer: ok, 15 entries read, 1 matched
+- The Hacker News: ok, 50 entries read, 6 matched
 - Krebs on Security: ok, 10 entries read, 0 matched
-- SecurityWeek: ok, 10 entries read, 1 matched
+- SecurityWeek: ok, 10 entries read, 0 matched
 - Malwarebytes Labs: ok, 20 entries read, 0 matched
 - Wired Security: ok, 20 entries read, 0 matched
-- How-To Geek: ok, 10 entries read, 2 matched
+- How-To Geek: ok, 10 entries read, 1 matched
 - Comparitech: ok, 10 entries read, 0 matched
-- PCMag: ok, 100 entries read, 2 matched
-- Tom's Guide: ok, 50 entries read, 1 matched
+- PCMag: ok, 100 entries read, 0 matched
+- Tom's Guide: ok, 50 entries read, 0 matched
 - security.org pages: ok, 994 entries read, 1 matched
 - security.org resources: ok, 59 entries read, 0 matched
