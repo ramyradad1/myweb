@@ -1,45 +1,31 @@
 {
- "generated": "2026-12-29T17:12:33.596571+00:00",
- "run": 64,
+ "generated": "2026-12-29T23:30:32.447173+00:00",
+ "run": 65,
  "items": [
   {
-   "source": "The Hacker News",
-   "kind": "trend",
+   "source": "PCMag",
+   "kind": "competitor",
    "how": "rss",
-   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-   "date": "2026-12-29T16:11:48+00:00",
-   "score": 5,
+   "title": "AI Scams Are Harder to Spot Than Ever. A Bitdefender Expert Explains What to Watch For",
+   "url": "https://www.pcmag.com/articles/ai-scams-are-harder-to-spot-than-ever-a-bitdefender-expert-explains-what",
+   "date": "2026-12-29T19:23:40+00:00",
+   "score": 4,
    "topics": [
-    "scams/phishing",
-    "ai tools",
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-   "date": "2026-12-29T15:00:16+00:00",
-   "score": 3,
-   "topics": [
-    "scams/phishing",
-    "ai tools"
+    "antivirus",
+    "scams/phishing"
    ]
   },
   {
    "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data",
-   "url": "https://www.pcmag.com/news/anthropic-rolls-back-claude-feature-that-secretly-collected-computer-data",
-   "date": "2026-12-29T13:57:57+00:00",
+   "title": "Hacker Steals 'Copies of Code' From 2 Recent Google Gemini AI Models",
+   "url": "https://www.pcmag.com/news/hacker-steals-copies-of-code-from-2-recent-google-gemini-ai-models",
+   "date": "2026-12-29T19:51:21+00:00",
    "score": 3,
    "topics": [
-    "scams/phishing",
-    "ai tools"
+    "ai tools",
+    "zero-day/patch"
    ]
   },
   {
@@ -55,240 +41,72 @@
    ]
   },
   {
-   "source": "How-To Geek",
-   "kind": "competitor",
+   "source": "BleepingComputer",
+   "kind": "trend",
    "how": "rss",
-   "title": "How to enter the BIOS on your Windows 11 PC",
-   "url": "https://www.howtogeek.com/765108/how-to-enter-the-bios-on-your-windows-11-pc/",
-   "date": "2026-12-29T16:40:35+00:00",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "date": "2026-12-29T20:36:45+00:00",
    "score": 2,
    "topics": [
-    "windows"
+    "zero-day/patch"
    ]
   },
   {
    "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "exFAT is the wrong format for a backup drive",
-   "url": "https://www.howtogeek.com/exfat-is-the-wrong-format-for-a-backup-drive/",
-   "date": "2026-12-29T16:30:23+00:00",
-   "score": 2,
-   "topics": [
-    "backup"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "I get Plex-style remote streaming for free with Jellyfin and Tailscale without opening router ports",
-   "url": "https://www.howtogeek.com/i-get-plex-style-remote-streaming-for-free-with-jellyfin-and-tailscale-without-opening-router-ports/",
-   "date": "2026-12-29T15:30:20+00:00",
+   "title": "4 jobs your old Wi-Fi 6 router still does better than Wi-Fi 7",
+   "url": "https://www.howtogeek.com/jobs-an-old-router-still-does-better-than-a-new-one/",
+   "date": "2026-12-29T19:30:20+00:00",
    "score": 2,
    "topics": [
     "home network"
    ]
   },
   {
-   "source": "How-To Geek",
+   "source": "BleepingComputer",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "date": "2026-12-29T19:17:32+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "3 ways to repurpose an old Windows 10 PC",
-   "url": "https://www.howtogeek.com/3-ways-to-repurpose-an-old-windows-10-pc/",
-   "date": "2026-12-29T14:30:20+00:00",
+   "title": "17 Free and Easy Ways to Speed Up a Slow Windows 11 PC",
+   "url": "https://www.pcmag.com/explainers/17-free-and-easy-ways-to-speed-up-a-slow-windows-11-pc",
+   "date": "2026-12-29T17:01:20+00:00",
    "score": 2,
    "topics": [
     "windows"
    ]
   },
   {
-   "source": "SecurityWeek",
-   "kind": "trend",
+   "source": "How-To Geek",
+   "kind": "competitor",
    "how": "rss",
-   "title": "Red Hat Investigating Ansible Galaxy Hack",
-   "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-   "date": "2026-12-29T13:00:19+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-   "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-   "date": "2026-12-29T12:46:39+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-   "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-   "date": "2026-12-29T12:31:15+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Red Hat takes Ansible Galaxy offline following security breach",
-   "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-   "date": "2026-12-29T12:28:42+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-   "date": "2026-12-29T12:03:05+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Microsoft Defender fails to block malicious sites on iPhones",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-   "date": "2026-12-29T10:56:50+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-   "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-   "date": "2026-12-29T10:50:00+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-   "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-   "date": "2026-12-29T10:25:43+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "Wired Security",
-   "kind": "trend",
-   "how": "rss",
-   "title": "The Worst Hacks of 2026",
-   "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-   "date": "2026-12-29T10:00:00+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-   "date": "2026-12-29T09:16:32+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-   "date": "2026-12-29T08:42:00+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-   "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-   "date": "2026-12-29T08:22:46+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Citrix discloses breach, urges customers to rotate credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-   "date": "2026-12-29T08:14:58+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-   "date": "2026-12-29T07:50:25+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-   "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-   "date": "2026-12-29T16:11:45+00:00",
+   "title": "I had Claude, Codex, and Antigravity build the same Android app, and only one worked on the first try",
+   "url": "https://www.howtogeek.com/i-had-claude-codex-and-antigravity-build-the-same-android-app-and-only-one-worked-on-the-first-try/",
+   "date": "2026-12-29T20:00:21+00:00",
    "score": 1,
    "topics": [
     "ai tools"
    ]
   },
   {
-   "source": "BleepingComputer",
+   "source": "SecurityWeek",
    "kind": "trend",
    "how": "rss",
-   "title": "Hidden Claude Code data collector used on less than 10% of users",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-   "date": "2026-12-29T14:43:10+00:00",
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "date": "2026-12-29T17:58:28+00:00",
    "score": 1,
    "topics": [
     "ai tools"
