@@ -1,18 +1,20 @@
 {
- "generated": "2026-12-30T06:11:15.741935+00:00",
- "run": 66,
+ "generated": "2026-12-30T14:12:21.984840+00:00",
+ "run": 67,
  "items": [
   {
-   "source": "The Hacker News",
-   "kind": "trend",
+   "source": "Tom's Guide",
+   "kind": "competitor",
    "how": "rss",
-   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-   "date": "2026-12-30T05:18:45+00:00",
-   "score": 4,
+   "title": "Forget glossy screens \u2014 I switched every device to a matte display in 2026, and it completely ruined standard glass for me",
+   "url": "https://www.tomsguide.com/computing/forget-glossy-screens-i-switched-every-device-to-a-matte-display-in-2026-and-it-completely-ruined-standard-glass-for-me",
+   "date": "2026-12-30T09:55:39+00:00",
+   "score": 9,
    "topics": [
-    "scams/phishing",
-    "zero-day/patch"
+    "password manager",
+    "antivirus",
+    "home network",
+    "scams/phishing"
    ]
   },
   {
@@ -28,46 +30,101 @@
    ]
   },
   {
-   "source": "The Hacker News",
+   "source": "BleepingComputer",
    "kind": "trend",
    "how": "rss",
-   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-   "date": "2026-12-30T02:38:42+00:00",
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "date": "2026-12-30T13:58:29+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
    ]
   },
   {
-   "source": "How-To Geek",
+   "source": "PCMag",
    "kind": "competitor",
    "how": "rss",
-   "title": "4 apps still stop me from leaving Windows 11 for Linux",
-   "url": "https://www.howtogeek.com/apps-still-stop-me-from-leaving-windows-11-for-linux/",
-   "date": "2026-12-30T00:00:19+00:00",
+   "title": "Ditch the Subscriptions With Windows 11 Pro and Office 2021 for Only $31",
+   "url": "https://www.pcmag.com/deals/ditch-the-subscriptions-with-windows-11-pro-and-office-2021-for-only-31",
+   "date": "2026-12-30T13:00:00+00:00",
    "score": 2,
    "topics": [
     "windows"
    ]
   },
   {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "date": "2026-12-30T11:42:48+00:00",
+   "score": 2,
+   "topics": [
+    "antivirus"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "date": "2026-12-30T09:06:43+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "date": "2026-12-30T08:22:42+00:00",
+   "score": 2,
+   "topics": [
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "date": "2026-12-30T07:57:59+00:00",
+   "score": 2,
+   "topics": [
+    "antivirus"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "kind": "trend",
+   "how": "rss",
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "date": "2026-12-30T07:23:20+00:00",
+   "score": 2,
+   "topics": [
+    "scams/phishing"
+   ]
+  },
+  {
    "source": "Tom's Guide",
    "kind": "competitor",
    "how": "rss",
-   "title": "Five ChatGPT settings you should change right now to protect your privacy",
-   "url": "https://www.tomsguide.com/ai/chatgpt/five-chatgpt-settings-you-should-change-right-now-to-protect-your-privacy",
-   "date": "2026-12-30T05:15:00+00:00",
+   "title": "Are AI tools being turned on their creators? Google confirms hacker stole Gemini 4 Hydrogen and Gemini 4 Carbon code over Christmas using employee credentials",
+   "url": "https://www.tomsguide.com/ai/google-gemini/are-ai-tools-being-turned-on-their-creators-google-confirms-hacker-stole-gemini-4-hydrogen-and-gemini-4-carbon-code-over-christmas-using-employee-credentials",
+   "date": "2026-12-30T10:01:11+00:00",
    "score": 1,
    "topics": [
     "ai tools"
    ]
   }
  ],
- "errors": [
-  [
-   "PCMag",
-   "HTTP Error 403: Forbidden"
-  ]
- ]
+ "errors": []
 }
