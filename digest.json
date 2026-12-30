@@ -1,30 +1,17 @@
 {
- "generated": "2026-12-29T23:30:32.447173+00:00",
- "run": 65,
+ "generated": "2026-12-30T06:11:15.741935+00:00",
+ "run": 66,
  "items": [
   {
-   "source": "PCMag",
-   "kind": "competitor",
+   "source": "The Hacker News",
+   "kind": "trend",
    "how": "rss",
-   "title": "AI Scams Are Harder to Spot Than Ever. A Bitdefender Expert Explains What to Watch For",
-   "url": "https://www.pcmag.com/articles/ai-scams-are-harder-to-spot-than-ever-a-bitdefender-expert-explains-what",
-   "date": "2026-12-29T19:23:40+00:00",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "date": "2026-12-30T05:18:45+00:00",
    "score": 4,
    "topics": [
-    "antivirus",
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Hacker Steals 'Copies of Code' From 2 Recent Google Gemini AI Models",
-   "url": "https://www.pcmag.com/news/hacker-steals-copies-of-code-from-2-recent-google-gemini-ai-models",
-   "date": "2026-12-29T19:51:21+00:00",
-   "score": 3,
-   "topics": [
-    "ai tools",
+    "scams/phishing",
     "zero-day/patch"
    ]
   },
@@ -41,77 +28,46 @@
    ]
   },
   {
-   "source": "BleepingComputer",
+   "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-   "date": "2026-12-29T20:36:45+00:00",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "date": "2026-12-30T02:38:42+00:00",
    "score": 2,
    "topics": [
-    "zero-day/patch"
+    "scams/phishing"
    ]
   },
   {
    "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "4 jobs your old Wi-Fi 6 router still does better than Wi-Fi 7",
-   "url": "https://www.howtogeek.com/jobs-an-old-router-still-does-better-than-a-new-one/",
-   "date": "2026-12-29T19:30:20+00:00",
-   "score": 2,
-   "topics": [
-    "home network"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-   "date": "2026-12-29T19:17:32+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "17 Free and Easy Ways to Speed Up a Slow Windows 11 PC",
-   "url": "https://www.pcmag.com/explainers/17-free-and-easy-ways-to-speed-up-a-slow-windows-11-pc",
-   "date": "2026-12-29T17:01:20+00:00",
+   "title": "4 apps still stop me from leaving Windows 11 for Linux",
+   "url": "https://www.howtogeek.com/apps-still-stop-me-from-leaving-windows-11-for-linux/",
+   "date": "2026-12-30T00:00:19+00:00",
    "score": 2,
    "topics": [
     "windows"
    ]
   },
   {
-   "source": "How-To Geek",
+   "source": "Tom's Guide",
    "kind": "competitor",
    "how": "rss",
-   "title": "I had Claude, Codex, and Antigravity build the same Android app, and only one worked on the first try",
-   "url": "https://www.howtogeek.com/i-had-claude-codex-and-antigravity-build-the-same-android-app-and-only-one-worked-on-the-first-try/",
-   "date": "2026-12-29T20:00:21+00:00",
-   "score": 1,
-   "topics": [
-    "ai tools"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-   "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-   "date": "2026-12-29T17:58:28+00:00",
+   "title": "Five ChatGPT settings you should change right now to protect your privacy",
+   "url": "https://www.tomsguide.com/ai/chatgpt/five-chatgpt-settings-you-should-change-right-now-to-protect-your-privacy",
+   "date": "2026-12-30T05:15:00+00:00",
    "score": 1,
    "topics": [
     "ai tools"
    ]
   }
  ],
- "errors": []
+ "errors": [
+  [
+   "PCMag",
+   "HTTP Error 403: Forbidden"
+  ]
+ ]
 }
