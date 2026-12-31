@@ -1,20 +1,7 @@
 {
- "generated": "2026-12-30T23:46:01.811348+00:00",
- "run": 68,
+ "generated": "2026-12-31T06:10:05.332044+00:00",
+ "run": 69,
  "items": [
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-   "date": "2026-12-30T15:07:26+00:00",
-   "score": 4,
-   "topics": [
-    "home network",
-    "zero-day/patch"
-   ]
-  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -25,66 +12,6 @@
    "score": 3,
    "topics": [
     "vpn"
-   ]
-  },
-  {
-   "source": "PCMag",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Acer Predator Atlas 8 Review: A Ryzen-Beating Gaming Handheld for Deep Pockets",
-   "url": "https://www.pcmag.com/reviews/acer-predator-atlas-8",
-   "date": "2026-12-30T21:54:46+00:00",
-   "score": 2,
-   "topics": [
-    "windows"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "How to lock your Windows 11 PC",
-   "url": "https://www.howtogeek.com/757776/how-to-lock-your-windows-11-pc/",
-   "date": "2026-12-30T20:16:20+00:00",
-   "score": 2,
-   "topics": [
-    "windows"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "kind": "trend",
-   "how": "rss",
-   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
-   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
-   "date": "2026-12-30T17:34:33+00:00",
-   "score": 2,
-   "topics": [
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Princess Cruises phishing emails use real customer booking data",
-   "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-   "date": "2026-12-30T16:31:42+00:00",
-   "score": 2,
-   "topics": [
-    "scams/phishing"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-   "date": "2026-12-30T15:26:18+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
    ]
   }
  ],
