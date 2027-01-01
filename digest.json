@@ -1,18 +1,32 @@
 {
- "generated": "2027-01-01T06:44:38.880914+00:00",
- "run": 72,
+ "generated": "2027-01-01T17:19:56.414813+00:00",
+ "run": 73,
  "items": [
   {
    "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-   "date": "2027-01-01T02:03:26+00:00",
-   "score": 4,
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "date": "2027-01-01T07:02:29+00:00",
+   "score": 6,
    "topics": [
-    "antivirus",
-    "scams/phishing"
+    "windows",
+    "scams/phishing",
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "date": "2027-01-01T10:32:44+00:00",
+   "score": 3,
+   "topics": [
+    "scams/phishing",
+    "ai tools"
    ]
   },
   {
@@ -28,51 +42,39 @@
    ]
   },
   {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Not Sure Which Device to Connect to Your Apple HomeView? Here's Where to Start",
+   "url": "https://www.pcmag.com/explainers/not-sure-which-device-to-connect-to-your-apple-homeview-where-to-start",
+   "date": "2027-01-01T14:00:00+00:00",
+   "score": 2,
+   "topics": [
+    "windows"
+   ]
+  },
+  {
    "source": "The Hacker News",
    "kind": "trend",
    "how": "rss",
-   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-   "date": "2027-01-01T05:47:13+00:00",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "date": "2027-01-01T11:30:00+00:00",
    "score": 2,
    "topics": [
-    "zero-day/patch"
+    "antivirus"
    ]
   },
   {
-   "source": "How-To Geek",
-   "kind": "competitor",
+   "source": "The Hacker News",
+   "kind": "trend",
    "how": "rss",
-   "title": "System Informer is the free, open-source Task Manager Windows 11 should ship with",
-   "url": "https://www.howtogeek.com/system-informer-free-open-source-task-manager-windows-11-should-ship-with/",
-   "date": "2027-01-01T00:00:19+00:00",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "date": "2027-01-01T06:54:38+00:00",
    "score": 2,
    "topics": [
-    "windows"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "Windows 11 has a built-in SSD health check, and most people never find it",
-   "url": "https://www.howtogeek.com/windows-11-has-a-built-in-ssd-health-check-and-most-people-never-find-it/",
-   "date": "2026-12-31T22:30:20+00:00",
-   "score": 2,
-   "topics": [
-    "windows"
-   ]
-  },
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "I moved my 2FA codes to an old Android phone that stays offline with Aegis",
-   "url": "https://www.howtogeek.com/i-moved-my-2fa-codes-to-an-old-android-phone-that-stays-offline-with-aegis/",
-   "date": "2026-12-31T21:31:20+00:00",
-   "score": 2,
-   "topics": [
-    "2fa/authenticator"
+    "scams/phishing"
    ]
   }
  ],
