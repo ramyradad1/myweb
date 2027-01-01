@@ -1,32 +1,17 @@
 {
- "generated": "2027-01-01T17:19:56.414813+00:00",
- "run": 73,
+ "generated": "2027-01-01T23:32:10.960598+00:00",
+ "run": 74,
  "items": [
   {
-   "source": "The Hacker News",
-   "kind": "trend",
+   "source": "How-To Geek",
+   "kind": "competitor",
    "how": "rss",
-   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-   "date": "2027-01-01T07:02:29+00:00",
-   "score": 6,
-   "topics": [
-    "windows",
-    "scams/phishing",
-    "zero-day/patch"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
-   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
-   "date": "2027-01-01T10:32:44+00:00",
+   "title": "I tried replacing 344 passwords with passkeys \u2014 here's what still doesn't work",
+   "url": "https://www.howtogeek.com/tried-replacing-344-passwords-with-passkeys-what-still-doesnt-work/",
+   "date": "2027-01-01T22:00:20+00:00",
    "score": 3,
    "topics": [
-    "scams/phishing",
-    "ai tools"
+    "password manager"
    ]
   },
   {
@@ -42,36 +27,12 @@
    ]
   },
   {
-   "source": "PCMag",
+   "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "Not Sure Which Device to Connect to Your Apple HomeView? Here's Where to Start",
-   "url": "https://www.pcmag.com/explainers/not-sure-which-device-to-connect-to-your-apple-homeview-where-to-start",
-   "date": "2027-01-01T14:00:00+00:00",
-   "score": 2,
-   "topics": [
-    "windows"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
-   "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
-   "date": "2027-01-01T11:30:00+00:00",
-   "score": 2,
-   "topics": [
-    "antivirus"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "trend",
-   "how": "rss",
-   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-   "date": "2027-01-01T06:54:38+00:00",
+   "title": "Gaming headsets are a scam and no one should buy them",
+   "url": "https://www.howtogeek.com/gaming-headsets-are-a-scam-and-no-one-should-buy-them/",
+   "date": "2027-01-01T19:30:20+00:00",
    "score": 2,
    "topics": [
     "scams/phishing"
