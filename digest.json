@@ -1,19 +1,7 @@
 {
- "generated": "2027-01-01T23:32:10.960598+00:00",
- "run": 74,
+ "generated": "2027-01-02T05:59:43.869790+00:00",
+ "run": 75,
  "items": [
-  {
-   "source": "How-To Geek",
-   "kind": "competitor",
-   "how": "rss",
-   "title": "I tried replacing 344 passwords with passkeys \u2014 here's what still doesn't work",
-   "url": "https://www.howtogeek.com/tried-replacing-344-passwords-with-passkeys-what-still-doesnt-work/",
-   "date": "2027-01-01T22:00:20+00:00",
-   "score": 3,
-   "topics": [
-    "password manager"
-   ]
-  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -30,12 +18,12 @@
    "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "Gaming headsets are a scam and no one should buy them",
-   "url": "https://www.howtogeek.com/gaming-headsets-are-a-scam-and-no-one-should-buy-them/",
-   "date": "2027-01-01T19:30:20+00:00",
+   "title": "6 Windows 11 commands that reveal what's really wrong with your PC",
+   "url": "https://www.howtogeek.com/6-windows-11-commands-that-reveal-whats-really-wrong-with-your-pc/",
+   "date": "2027-01-02T00:00:19+00:00",
    "score": 2,
    "topics": [
-    "scams/phishing"
+    "windows"
    ]
   }
  ],
