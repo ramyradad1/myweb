@@ -1,7 +1,33 @@
 {
- "generated": "2027-01-02T05:59:43.869790+00:00",
- "run": 75,
+ "generated": "2027-01-02T13:35:17.515951+00:00",
+ "run": 76,
  "items": [
+  {
+   "source": "The Hacker News",
+   "kind": "trend",
+   "how": "rss",
+   "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+   "date": "2027-01-02T12:00:38+00:00",
+   "score": 4,
+   "topics": [
+    "scams/phishing",
+    "zero-day/patch"
+   ]
+  },
+  {
+   "source": "PCMag",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Anthropic: Oops! We Shared Your Claude Data by Accident",
+   "url": "https://www.pcmag.com/news/anthropic-oops-we-shared-your-claude-data-by-accident",
+   "date": "2027-01-02T12:46:36+00:00",
+   "score": 3,
+   "topics": [
+    "scams/phishing",
+    "ai tools"
+   ]
+  },
   {
    "source": "security.org pages",
    "kind": "competitor",
@@ -18,12 +44,48 @@
    "source": "How-To Geek",
    "kind": "competitor",
    "how": "rss",
-   "title": "6 Windows 11 commands that reveal what's really wrong with your PC",
-   "url": "https://www.howtogeek.com/6-windows-11-commands-that-reveal-whats-really-wrong-with-your-pc/",
-   "date": "2027-01-02T00:00:19+00:00",
+   "title": "Ditch the USB Wi-Fi dongle and use a travel router on your old desktop PC instead",
+   "url": "https://www.howtogeek.com/ditch-usb-wi-fi-dongle-use-travel-router-on-your-old-desktop-pc-instead/",
+   "date": "2027-01-02T12:30:20+00:00",
    "score": 2,
    "topics": [
-    "windows"
+    "home network"
+   ]
+  },
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "5 Claude settings you should change right now to protect your privacy",
+   "url": "https://www.tomsguide.com/ai/chatgpt/five-claude-settings-you-should-change-right-now-to-protect-your-privacy",
+   "date": "2027-01-02T08:00:00+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
+   ]
+  },
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "I asked Gemini and ChatGPT to help me improve my bench press one-rep max \u2014 and one did a much better job",
+   "url": "https://www.tomsguide.com/wellness/fitness/i-asked-gemini-and-chatgpt-to-help-me-improve-my-bench-press-one-rep-max-and-one-did-a-much-better-job",
+   "date": "2027-01-02T06:30:00+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
+   ]
+  },
+  {
+   "source": "Tom's Guide",
+   "kind": "competitor",
+   "how": "rss",
+   "title": "Gemini is the app on my phone that I\u2019ve leaned on the most this year \u2014 from staying organized to managing complex medical results",
+   "url": "https://www.tomsguide.com/phones/gemini-is-the-app-on-my-phone-that-ive-leaned-on-the-most-this-year-from-staying-organized-to-managing-complex-medical-results",
+   "date": "2027-01-02T06:00:00+00:00",
+   "score": 1,
+   "topics": [
+    "ai tools"
    ]
   }
  ],
